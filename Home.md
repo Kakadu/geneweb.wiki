@@ -1,1 +1,1 @@
-Welcome to the geneweb wiki!
+The documentation of GeneWeb is currently hosted at [opensource.geneanet.org](http://opensource.geneanet.org/projects/geneweb/wiki).
