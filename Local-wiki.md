@@ -62,9 +62,7 @@
 
 <a name="En_contribute"></a>
 
-# <a name="En_contribute">Contribute to GeneWeb</a>[¶](#Contribute-to-GeneWeb)
-
-<div style="float:right">![](http://opensource.geneanet.org/attachments/59/visuel_contribuer.png)</div>
+# <a name="En_contribute">Contribute to GeneWeb</a>(#Contribute-to-GeneWeb)
 
 GeneWeb is available with thanks to its [contributors](#contributors).
 
@@ -72,23 +70,19 @@ You can contribute to the development of GeneWeb by:
 
 1.  Translating the interface into your own language
 2.  Testing the software
-3.  Reporting a bug at [http://opensource.geneanet.org/projects/geneweb/issues](http://opensource.geneanet.org/projects/geneweb/issues)
-
-Please contact us at![](http://opensource.geneanet.org/attachments/84/mail_contributions.png)
+3.  Reporting a bug at https://github.com/geneanet/geneweb/issues
 
 * * *
 
 <a name="En_credits"></a>
 
-# <a name="En_credits">Credits</a>[¶](#Credits)
+# <a name="En_credits">Credits</a>(#Credits)
 
-[Click here](#Click here) if you want to contribute to GeneWeb.
+## Development(#Development)
 
-## Development[¶](#Development)
+Daniel de Rauglaudre - Inria, Didier Rémy (Relationship computing), Ludovic Ledieu, Louis Granboulan (Relationship), Dominique Deram, Geneanet
 
-Daniel de Rauglaudre - Inria, Didier Rémy (Relationship computing), Ludovic Ledieu, Louis Granboulan (Relationship), Dominique Deram, GeneaNet
-
-## Translation[¶](#Translation)
+## Translation(#Translation)
 
 <table>
 
@@ -322,7 +316,7 @@ Daniel de Rauglaudre - Inria, Didier Rémy (Relationship computing), Ludovic Led
 
 </table>
 
-## Documentation[¶](#Documentation)
+## Documentation(#Documentation)
 
 <table>
 
@@ -372,7 +366,7 @@ Daniel de Rauglaudre - Inria, Didier Rémy (Relationship computing), Ludovic Led
 
 </table>
 
-## Other contributors[¶](#Other-contributors)
+## Other contributors(#Other-contributors)
 
 <table>
 
@@ -434,65 +428,65 @@ Daniel de Rauglaudre - Inria, Didier Rémy (Relationship computing), Ludovic Led
 
 <a name="En_css"></a>
 
-# <a name="En_css">CSS Page Layout</a>[¶](#CSS-Page-Layout)
+# <a name="En_css">CSS Page Layout</a>(#CSS-Page-Layout)
 
-The GeneWeb page layout is designed using CSS. The default style sheet is **gw/css/default.css**. Edit the 'ma_base.gwf' file to use your own style sheet:  
+The GeneWeb page layout is designed using CSS. The default style sheet is **gw/css/default.css**. Edit the 'ma_base.gwf' file to use your own style sheet:
 
 <pre>css_prop=your_css_file
 </pre>
 
 The style sheet must be saved in **gw/css/**.
 
-HTML pages properties (all pages).  
+HTML pages properties (all pages).
 
-<pre>html 
-{ 
+<pre>html
+{
  background: url('/images/gwback.jpg');
  font-family: "Arial";
 }
 </pre>
 
-Text highlighting (all pages).  
+Text highlighting (all pages).
 
-<pre>.highlight 
+<pre>.highlight
 {
   color: #2f6400;
   font-weight: bold;
 }
 </pre>
 
-Links properties (all pages).  
+Links properties (all pages).
 
-<pre>a:link.highlight 
+<pre>a:link.highlight
 {
   color: #2f6400;
 }
 
-a:visited.highlight 
+a:visited.highlight
 {
   color: #2f6400;
 }
 
-a:hover.highlight 
+a:hover.highlight
 {
   color: #2f6400;
 }
 
-a:link.date 
+a:link.date
 {
   text-decoration: none;
   color: black;
   background-color: transparent;
 }
 
-a:visited.date 
+a:visited.date
 {
   text-decoration: none;
   color: black;
   background-color: transparent;
 }
 
-a:hover.date 
+a:hover.date
 {
   text-decoration: none;
   color: black;
@@ -500,99 +494,99 @@ a:hover.date
 }
 </pre>
 
-Page title (all pages).  
+Page title (all pages).
 
 <pre>h1
 {
- text-align: center; 
+ text-align: center;
  color: #303900;
 }
 </pre>
 
-Footer (all pages).  
+Footer (all pages).
 
-<pre>#footer 
-{ 
+<pre>#footer
+{
  background-color: #e7edb3;
 }
 </pre>
 
-'Title' section (all pages).  
+'Title' section (all pages).
 
-<pre>#title 
-{ 
+<pre>#title
+{
  padding-top: 10px;
  width: 100%%;
  background-color: #e7edb3;
 }
 </pre>
 
-'Language' section (page 'welcome.txt').  
+'Language' section (page 'welcome.txt').
 
-<pre>#lang 
-{ 
+<pre>#lang
+{
   text-align: center;
 }
 </pre>
 
-'Logo' section (page 'welcome.txt').  
+'Logo' section (page 'welcome.txt').
 
-<pre>#logo 
+<pre>#logo
 {
  float: left;
- width: 160px; 
+ width: 160px;
 }
 </pre>
 
-'Access' section (page 'welcome.txt').  
+'Access' section (page 'welcome.txt').
 
-<pre>#acces 
+<pre>#acces
 {
- float: right; 
- width: 160px; 
- height: 65px; 
+ float: right;
+ width: 160px;
+ height: 65px;
  border: solid 2px #6f8301;
  margin-right: 10px;
- text-align: center; 
+ text-align: center;
 }
 </pre>
 
-Title of the 'Access' section (page 'welcome.txt').  
+Title of the 'Access' section (page 'welcome.txt').
 
-<pre>#acces h3 
+<pre>#acces h3
 {
- text-align: left; 
- background-color: #6f8301; 
- color: white; 
+ text-align: left;
+ background-color: #6f8301;
+ color: white;
  margin: 0;
 }
 </pre>
 
-Search form (page 'welcome.txt').  
+Search form (page 'welcome.txt').
 
-<pre>#search 
+<pre>#search
 {
- width: 750px; 
+ width: 750px;
  border: solid 2px #6f8301;
- text-align: left; 
+ text-align: left;
  align: center;
  margin-left: auto;
  margin-right: auto;
 }
 </pre>
 
-Title of the search form (page 'welcome.txt').  
+Title of the search form (page 'welcome.txt').
 
-<pre>#search h3 
+<pre>#search h3
 {
- margin: 0; 
- text-align: left; 
- background-color: #6f8301; 
+ margin: 0;
+ text-align: left;
+ background-color: #6f8301;
  color: white;
 }
 </pre>
 
-Properties for the search form (page 'welcome.txt').  
+Properties for the search form (page 'welcome.txt').
 
 <pre>#search form
 {
@@ -601,31 +595,31 @@ Properties for the search form (page 'welcome.txt').
 }
 </pre>
 
-Display the 'Search by title/fief' form on a single line (page 'welcome.txt').  
+Display the 'Search by title/fief' form on a single line (page 'welcome.txt').
 
-<pre>#form-titles div 
+<pre>#form-titles div
 {
-  float: left; 
+  float: left;
   margin-right: 3px;
 }
 </pre>
 
-Properties for the 'Search by title/fief' form in the search form section (page 'welcome.txt').  
+Properties for the 'Search by title/fief' form in the search form section (page 'welcome.txt').
 
-<pre>#content fieldset 
+<pre>#content fieldset
 {
   border: 0;
 }
 </pre>
 
-'Option' section (page 'welcome.txt').  
-Tip: Add the following properties to easily center this section: align, margin-left, margin-right et l'astuce : overflow: auto.  
+'Option' section (page 'welcome.txt').
+Tip: Add the following properties to easily center this section: align, margin-left, margin-right et l'astuce : overflow: auto.
 
-<pre>#options 
+<pre>#options
 {
- width: 750px; 
+ width: 750px;
  border: solid 2px #6f8301;
- text-align: left; 
+ text-align: left;
  overflow: auto;
  align: center;
  margin-left: auto;
@@ -633,25 +627,25 @@ Tip: Add the following properties to easily center this section: align, margin-l
 }
 </pre>
 
-Properties for the title of the 'Option' section (page 'welcome.txt').  
+Properties for the title of the 'Option' section (page 'welcome.txt').
 
-<pre>#options h3 
+<pre>#options h3
 {
- margin: 0; 
- text-align: left; 
- background-color: #6f8301; 
+ margin: 0;
+ text-align: left;
+ background-color: #6f8301;
  color: white;
 }
 </pre>
 
-Properties for the 'Browse' section (page 'perso.txt').  
-Tip: Add the following properties to easily center this section: align, margin-left, margin-right et l'astuce : overflow: auto.  
+Properties for the 'Browse' section (page 'perso.txt').
+Tip: Add the following properties to easily center this section: align, margin-left, margin-right et l'astuce : overflow: auto.
 
-<pre>#navigation 
+<pre>#navigation
 {
- width: 750px; 
+ width: 750px;
  border: solid 2px #6f8301;
- text-align: left; 
+ text-align: left;
  overflow: auto;
  align: center;
  margin-left: auto;
@@ -659,32 +653,32 @@ Tip: Add the following properties to easily center this section: align, margin-l
 }
 </pre>
 
-Properties for the title of the 'Browse' section (page 'perso.txt').  
+Properties for the title of the 'Browse' section (page 'perso.txt').
 
-<pre>#navigation h3 
+<pre>#navigation h3
 {
- text-align: left; 
- background-color: #6f8301; 
- color: white; 
+ text-align: left;
+ background-color: #6f8301;
+ color: white;
  margin: 0;
 }
 </pre>
 
-Display lists in 2 columns: list_left and list_right.  
-These lists are used in the 'Other option' section of the 'welcome.txt' page, and in the 'Browse' section of the 'perso.txt' page.  
-'width': width of the column in the section.  
-'float': alignment of the column in the section.  
-The 'text-align' property is inherited from the parent section.  
+Display lists in 2 columns: list_left and list_right.
+These lists are used in the 'Other option' section of the 'welcome.txt' page, and in the 'Browse' section of the 'perso.txt' page.
+'width': width of the column in the section.
+'float': alignment of the column in the section.
+The 'text-align' property is inherited from the parent section.
 
 <pre>#list_left
 {
- width: 45%; 
+ width: 45%;
  float: left;
 }
 
 #list_right
 {
- width: 45%; 
+ width: 45%;
  float: right;
 }
 </pre>
@@ -719,7 +713,7 @@ Overview:
 *   [GEDCOM Import/Export](#GEDCOM Import/Export)
 *   [Sample Family Tree](#Sample Family Tree)
 
-## Web Interface[¶](#Web-Interface)
+## Web Interface(#Web-Interface)
 
 GeneWeb can be used on any web-browser including Firefox, Chrome, and Internet Explorer.
 
@@ -727,11 +721,11 @@ GeneWeb can be used on any web-browser including Firefox, Chrome, and Internet E
 
 *   **On a web server**: , You can install GeneWeb on a web server to publish and share your genealogy data. If you are not familiar with web server administration, you can upload your data on GeneaNet: [http://www.geneanet.org/](http://www.geneanet.org/)
 
-## Dynamic Browsing[¶](#Dynamic-Browsing)
+## Dynamic Browsing(#Dynamic-Browsing)
 
 GeneWeb does not create HTML pages. Pages are dynamic. They are created on the fly, when requested.
 
-## Relationship and Consanguinity Calculator[¶](#Relationship-and-Consanguinity-Calculator)
+## Relationship and Consanguinity Calculator(#Relationship-and-Consanguinity-Calculator)
 
 GeneWeb comes with an efficient relationship and consanguinity calculator.
 
@@ -741,13 +735,13 @@ The consanguinity rate is 25% for siblings, 6.25% for first cousins, etc. It can
 
 GeneWeb is one of the few genealogy softwares that can calculate relationship and consanguinity rate.
 
-## Multilingual Interface[¶](#Multilingual-Interface)
+## Multilingual Interface(#Multilingual-Interface)
 
 GeneWeb has a multilingual interface currently translated into the following languages: German, English, Danish, Spanish, Finnish, French, Italian, Dutch, Swedish.
 
 You can edit translations et you can translate the interface into your own language.
 
-## Spelling Variations[¶](#Spelling-Variations)
+## Spelling Variations(#Spelling-Variations)
 
 GeneWeb will find the spelling variations of the name you have entered in the search form, for example:
 
@@ -756,11 +750,11 @@ GeneWeb will find the spelling variations of the name you have entered in the se
 
 You can search a woman by her maiden name and her married name.
 
-## Titles of Nobility[¶](#Titles-of-Nobility)
+## Titles of Nobility(#Titles-of-Nobility)
 
 You can add a title of nobility and a year range, for example: Henry VII, king of England, 1485-1509\. It allows you to search individuals by title of nobility and to display a timeline.
 
-## Data Privacy[¶](#Data-Privacy)
+## Data Privacy(#Data-Privacy)
 
 Wizard Access Right allows your family and friend to view and edit all of your genealogy data. The password can be changed at any time.
 
@@ -768,23 +762,23 @@ Friend Access Right allows your family and friend to view your genealogy data bu
 
 You can allow anyone to view the living persons in your family tree or you can allow 'Wizard' and 'Friend' only.
 
-## User-Defined Interface[¶](#User-Defined-Interface)
+## User-Defined Interface(#User-Defined-Interface)
 
 You can change the background color, the background image, the text colour and the default language.
 
 You can create secondary pages to add information about an individual, a family or a place. These pages can be linked to individuals in your family tree.
 
-## Family Events[¶](#Family-Events)
+## Family Events(#Family-Events)
 
 GeneWeb displays the latest and upcoming birthdays, and the last ten deaths. This information can be viewed by 'Wizard' and 'Friend' users.
 
 Family pictures can be added to your family tree pages.
 
-## GEDCOM Import/Export[¶](#GEDCOM-ImportExport)
+## GEDCOM Import/Export(#GEDCOM-ImportExport)
 
 GeneWeb can import and export genealogy data in GEDCOM file format.
 
-## Sample Family Tree[¶](#Sample-Family-Tree)
+## Sample Family Tree(#Sample-Family-Tree)
 
 A sample family tree that contain more than 4 million individuals can be accessed at:
 
@@ -800,7 +794,7 @@ Back to [Home Page](#Home Page)
 
 <a name="En_Help"></a>
 
-# <a name="En_Help">Help</a>[¶](#Help)
+# <a name="En_Help">Help</a>(#Help)
 
 <div style="float:right">![](http://opensource.geneanet.org/attachments/61/visuel_demande_aide.png)</div>
 
@@ -810,34 +804,34 @@ Back to [Home Page](#Home Page)
 
 <a name="En_Home"></a>
 
-# <a name="En_Home">Home</a>[¶](#Home)
+# <a name="En_Home">Home</a>(#Home)
 
-## ![](http://opensource.geneanet.org/attachments/25/img_documentation.png)Documentation[¶](#Documentation)
+## ![](http://opensource.geneanet.org/attachments/25/img_documentation.png)Documentation(#Documentation)
 
 *   [Overview](# Overview)
 *   [Support](#Support)
 
-## ![](http://opensource.geneanet.org/attachments/26/img_download.png)Download[¶](#Download)
+## ![](http://opensource.geneanet.org/attachments/26/img_download.png)Download(#Download)
 
-### Current Development Version 6.xx[¶](#Current-Development-Version-6xx)
+### Current Development Version 6.xx(#Current-Development-Version-6xx)
 
-The source code can be browsed [here](http://opensource.geneanet.org/projects/geneweb/repository)  
-Download source code:   
-(install) svn co [http://opensource.geneanet.org/svn/geneweb/trunk](http://opensource.geneanet.org/svn/geneweb/trunk)  
+The source code can be browsed [here](http://opensource.geneanet.org/projects/geneweb/repository)
+Download source code:
+(install) svn co [http://opensource.geneanet.org/svn/geneweb/trunk](http://opensource.geneanet.org/svn/geneweb/trunk)
 (update/upgrade) svn update trunk
 
-### Version 6.07[¶](#Version-607)
+### Version 6.07(#Version-607)
 
 [![](http://opensource.geneanet.org/attachments/137/btn_caml.png)](http://opensource.geneanet.org/attachments/download/240/gw-6.07-src.tgz)[![](http://opensource.geneanet.org/attachments/31/btn_lin.png)](http://opensource.geneanet.org/attachments/download/238/gw-6.07-linux.tgz)[![](http://opensource.geneanet.org/attachments/32/btn_mac.png)](http://opensource.geneanet.org/attachments/download/239/gw-6.07-OSXLion.tgz)[![](http://opensource.geneanet.org/attachments/33/btn_win.png)](http://opensource.geneanet.org/attachments/download/241/gw-6.07-win.exe)
 
-**Source code:**   
+**Source code:**
 The current version of the source code can be found [here](http://opensource.geneanet.org/projects/geneweb/repository)
 
-### Other[¶](#Other)
+### Other(#Other)
 
 All downloadable files (templates, previous versions, etc.) can be found [here](http://opensource.geneanet.org/projects/geneweb/files)
 
-## ![](http://opensource.geneanet.org/attachments/21/img_support.png)Support[¶](#Support)
+## ![](http://opensource.geneanet.org/attachments/21/img_support.png)Support(#Support)
 
 *   Installation: [Windows](#Windows)
 *   Installation: [Windows (CGI mode)](#Windows (CGI mode))
@@ -846,7 +840,7 @@ All downloadable files (templates, previous versions, etc.) can be found [here](
 *   Personalize : [Build your family tree template (version >= GeneWeb 6.04)](#Build your family tree template (version >= GeneWeb 6.04))
 *   [Help](#Help)
 
-## ![](http://opensource.geneanet.org/attachments/60/contribuer.png)Contribute[¶](#Contribute)
+## ![](http://opensource.geneanet.org/attachments/60/contribuer.png)Contribute(#Contribute)
 
 *   [Contribute to GeneWeb](#Contribute to GeneWeb)
 *   [Credits](#Credits)
@@ -857,7 +851,7 @@ All downloadable files (templates, previous versions, etc.) can be found [here](
 
 <a name="En_Linux_FAI"></a>
 
-# <a name="En_Linux_FAI">Install GeneWeb on a shared hosting account</a>[¶](#Install-GeneWeb-on-a-shared-hosting-account)
+# <a name="En_Linux_FAI">Install GeneWeb on a shared hosting account</a>(#Install-GeneWeb-on-a-shared-hosting-account)
 
 A shared hosting account have some restrictions :
 
@@ -870,10 +864,10 @@ Download a GeneWeb package
 *   [![](http://opensource.geneanet.org/attachments/31/btn_lin.png)](http://opensource.geneanet.org/attachments/download/96/gw-6.00-linux.tgz)made for recent Linux distribution
 *   [Geneweb distribution](http://base.gennerat.net/pub/gw6.zip) made with Linux Debian Sarge, and currently running on 1&1 hosting.
 
-## Directories and files[¶](#Directories-and-files)
+## Directories and files(#Directories-and-files)
 
-The following applies to 1&1 hosting, and may differ on other hostings:  
-Under the root directory where CGI scripts may run, we have :  
+The following applies to 1&1 hosting, and may differ on other hostings:
+Under the root directory where CGI scripts may run, we have :
 ![](http://opensource.geneanet.org/attachments/123/captur477.jpg)
 
 The directories :
@@ -928,8 +922,8 @@ The directories :
 
     <td>gw</td>
 
-    <td>The gw directory of the Geneweb distribution  
-    No change, except give the "exec" permission on the files gw/gwd, gw/gwsetup, and files used by gwsetup (gw/gwc*, gw/gwu,gw/consang, gw/update_nldb)  
+    <td>The gw directory of the Geneweb distribution
+    No change, except give the "exec" permission on the files gw/gwd, gw/gwsetup, and files used by gwsetup (gw/gwc*, gw/gwu,gw/consang, gw/update_nldb)
     The gwd.arg file is **empty**.</td>
 
     </tr>
@@ -938,7 +932,7 @@ The directories :
 
     <td>gwenv</td>
 
-    <td>The gw directory of the Geneweb-5 distribution  
+    <td>The gw directory of the Geneweb-5 distribution
     On this web site, we can easily switch between the 2 last versions of GeneWeb.</td>
 
     </tr>
@@ -963,9 +957,9 @@ The directories :
 
     <td>pub</td>
 
-    <td>A directory where are readable copies of the CGI scripts (this website is a demo site) :  
-    [launch Geneweb-5](http://base.gennerat.net/pub/gw5.cgi.txt)  
-    [launch Geneweb-6](http://base.gennerat.net/pub/gw6.cgi.txt)  
+    <td>A directory where are readable copies of the CGI scripts (this website is a demo site) :
+    [launch Geneweb-5](http://base.gennerat.net/pub/gw5.cgi.txt)
+    [launch Geneweb-6](http://base.gennerat.net/pub/gw6.cgi.txt)
     [check if Geneweb-6 can be launched](http://base.gennerat.net/pub/issue6.cgi.txt)</td>
 
     </tr>
@@ -986,8 +980,8 @@ And the files :
 
     <td>issue6.cgi</td>
 
-    <td>A test script which   
-    - displays information about the environment in the server  
+    <td>A test script which
+    - displays information about the environment in the server
     - checks the gwd binary file : size and md5sum</td>
 
     </tr>
@@ -1020,10 +1014,10 @@ And the files :
 
     </table>
 
-## Parameters of the CGI script[¶](#Parameters-of-the-CGI-script)
+## Parameters of the CGI script(#Parameters-of-the-CGI-script)
 
     1 PWD=$(pwd)
-    2 LNG="fr" 
+    2 LNG="fr"
     3 GENEWEBSHARE=$PWD/gw
     4 GENEWEBDOC=$PWD/gw/doc
     5 GENEWEBDB=$PWD/../bases
@@ -1034,14 +1028,14 @@ Main settings :
 
 *   1 get the CGI working directory
 *   2-7 set the main parameters
-*   5 $GENEWEBDB does not need to be accessed by the HTTP server.   
+*   5 $GENEWEBDB does not need to be accessed by the HTTP server.
     It must be protected either by a .htaccess file, either by a location out of the HTTP server scope.
 *   7 a log file is useful when there are problems, but do not forget to delete it after downloading.
 
-    1 OPTIONS="-blang -robot_xcl 40,70 -max_clients 15 -conn_tmout 120 -min_disp_req 30 -images_url http://myserver.net/gw/images" 
+    1 OPTIONS="-blang -robot_xcl 40,70 -max_clients 15 -conn_tmout 120 -min_disp_req 30 -images_url http://myserver.net/gw/images"
     2 # -allowed_tags $GENEWEBDB/tags.txt
     3 cd $GENEWEBSHARE
-    4 $DAEMON -hd$GENEWEBSHARE -dd$GENEWEBDOC -bd$GENEWEBDB -lang$LNG -log$LOGFILE -cgi $OPTIONS  2>/dev/null 
+    4 $DAEMON -hd$GENEWEBSHARE -dd$GENEWEBDOC -bd$GENEWEBDB -lang$LNG -log$LOGFILE -cgi $OPTIONS  2>/dev/null
 
 Options and launching
 
@@ -1100,19 +1094,19 @@ Options and launching
 
 This manual is a work in progress. Thanks for your comprehension.</a>
 
-## <a name="En_mul">Getting Started</a>[¶](#Getting-Started)
+## <a name="En_mul">Getting Started</a>(#Getting-Started)
 
 *   [Wikitext](#Wikitext)
 
-## Going Further[¶](#Going-Further)
+## Going Further(#Going-Further)
 
-## Technical Appendices[¶](#Technical-Appendices)
+## Technical Appendices(#Technical-Appendices)
 
 * * *
 
 <a name="En_template"></a>
 
-## <a name="En_template">Build your Online Family Tree template</a>[¶](#Build-your-Online-Family-Tree-template)
+## <a name="En_template">Build your Online Family Tree template</a>(#Build-your-Online-Family-Tree-template)
 
 Available sections are:
 
@@ -1289,7 +1283,7 @@ By default, the following sections will be displayed:
 
 You must edit the 'gwf' file to personalize the individual page.
 
-See below the syntax for the default template:  
+See below the syntax for the default template:
 
 <pre>perso_module_0=etat_civil
 perso_module_1=parent_simple
@@ -1303,7 +1297,7 @@ perso_module_7=arbre_3gen_v_photo
 
 Syntax: 'perso_module_x' where 'x' is the rank of the section in the page (rank ranges from 0 to n).
 
-Add the following line to specify the number of sections to display (for example: 8 sections):  
+Add the following line to specify the number of sections to display (for example: 8 sections):
 
 <pre>perso_module_tplnb=8
 </pre>
@@ -1332,7 +1326,7 @@ Full list of available keywords:
 
 Of course, other templates (a, b, c, d, f, h, m) are still available.
 
-## More information[¶](#More-information)
+## More information(#More-information)
 
 You can go to the following websites for more (in French):
 
@@ -1344,45 +1338,45 @@ You can go to the following websites for more (in French):
 
 <a name="En_Wikitext"></a>
 
-# <a name="En_Wikitext">Wikitext</a>[¶](#Wikitext)
+# <a name="En_Wikitext">Wikitext</a>(#Wikitext)
 
 GeneWeb uses Wikitext, a markup language that offers a simplified alternative to HTML and is used to write pages in wiki websites such as Wikipedia.
 
-## Toolbar[¶](#Toolbar)
+## Toolbar(#Toolbar)
 
 ![](http://opensource.geneanet.org/attachments/30/barre-wiki.png)
 
 Select the text then click a button to modifiy the font and align properties.
 
-## Editing[¶](#Editing)
+## Editing(#Editing)
 
-### Title of the page:[¶](#Title-of-the-page)
+### Title of the page:(#Title-of-the-page)
 
 Add the ‘TITLE=’ tag before the text.
 
-### Table of contents:[¶](#Table-of-contents)
+### Table of contents:(#Table-of-contents)
 
 Behavior switches control the layout or behaviour of the page and can be used to create a table of contents:
 
-To hide the table of contents (TOC):  
+To hide the table of contents (TOC):
 
 <pre>__NOTOC__</pre>
 
-To place a table of contents at the word’s current position (overriding _NOTOC_):  
+To place a table of contents at the word’s current position (overriding _NOTOC_):
 
 <pre>__TOC__
 </pre>
 
 If this is used multiple times, the table of contents will appear at the first word’s position.
 
-To place a short table of contents at the word’s current position:  
+To place a short table of contents at the word’s current position:
 
 <pre>__SHORT_TOC__
 </pre>
 
-### Headings and subheadings:[¶](#Headings-and-subheadings)
+### Headings and subheadings:(#Headings-and-subheadings)
 
-Headings and subheadings are a way to improve the organization of an article. If you can see two or more distinct topics being discussed, with more than a couple paragraphs for each, you can make the article more readable by inserting a heading for each topic:  
+Headings and subheadings are a way to improve the organization of an article. If you can see two or more distinct topics being discussed, with more than a couple paragraphs for each, you can make the article more readable by inserting a heading for each topic:
 
 <pre>= Heading =
 == Subheading ==
@@ -1390,9 +1384,9 @@ Headings and subheadings are a way to improve the organization of an article. If
 
 If an article has at least four headings, a table of contents will automatically be generated.
 
-### Text formatting:[¶](#Text-formatting)
+### Text formatting:(#Text-formatting)
 
-You can format your text using wiki markup. This consists of normal characters like asterisks, single quotes or equation marks which have a special function in the wiki, sometimes depending on their position. For example, to format a word in italic, you include it in two single quotes like ''this'':  
+You can format your text using wiki markup. This consists of normal characters like asterisks, single quotes or equation marks which have a special function in the wiki, sometimes depending on their position. For example, to format a word in italic, you include it in two single quotes like ''this'':
 
 <pre>''Italic text''           : italic
 '''Bold text'''           : bold
@@ -1400,13 +1394,13 @@ You can format your text using wiki markup. This consists of normal characters l
 Indent text:              : indent text (only at the beginning of the line)
 </pre>
 
-### Paragraphs:[¶](#Paragraphs)
+### Paragraphs:(#Paragraphs)
 
 To start a new paragraph, leave an empty line. You can also start a new line with the HTML tags <br> or <br/>.
 
-### Bullet list:[¶](#Bullet-list)
+### Bullet list:(#Bullet-list)
 
-To create a bullet list simply start each line with an asterisk (*):  
+To create a bullet list simply start each line with an asterisk (*):
 
 <pre>* one
 * two
@@ -1415,16 +1409,16 @@ To create a bullet list simply start each line with an asterisk (*):
 ** three and two-thirds
 </pre>
 
-### Links:[¶](#Links)
+### Links:(#Links)
 
 You can create links to allow users to jump to information related to the article they are reading:
 
-- Internal link to other pages of your Family Book: To make a link to another page (called a wiki link), put it in triple square brackets, like this:  
+- Internal link to other pages of your Family Book: To make a link to another page (called a wiki link), put it in triple square brackets, like this:
 
 <pre>[[[Target_page]]]
 </pre>
 
-If you want to link to an article, but display some other text for the link, you can do so by adding / followed by the alternative name. For example:  
+If you want to link to an article, but display some other text for the link, you can do so by adding / followed by the alternative name. For example:
 
 <pre>[[[Target_page/display text]]]
 </pre>
@@ -1437,24 +1431,24 @@ If you want to link to an article, but display some other text for the link, you
 
 - Link to pages of your Family Book in your family tree: In your family tree, you can add links to pages of your family book by adding tags in your family book pages:
 
-<pre>HEAD=display_text: 
+<pre>HEAD=display_text:
  the link will be displayed below the name of the individual in your family tree
 </pre>
 
-<pre>DEATH=display_text: 
+<pre>DEATH=display_text:
  the link will be displayed below the date and place of death of the individual in your family tree
 </pre>
 
-<pre>OCCU=display_text: 
+<pre>OCCU=display_text:
  the link will be displayed below the occupation of the individual in your family tree
 </pre>
 
-<pre>BIBLIO=display_text: 
+<pre>BIBLIO=display_text:
  the link will be displayed at the bottom of the individual page in your family tree
 (not with all templates)
 </pre>
 
-<pre>BNOTE=display_text: 
+<pre>BNOTE=display_text:
 the link will be displayed in the notes of the individual in your family tree
 </pre>
 
@@ -1462,11 +1456,11 @@ the link will be displayed in the notes of the individual in your family tree
 
 <a name="En_Windows"></a>
 
-# <a name="En_Windows">Install GeneWeb on Windows</a>[¶](#Install-GeneWeb-on-Windows)
+# <a name="En_Windows">Install GeneWeb on Windows</a>(#Install-GeneWeb-on-Windows)
 
 <div class="wiking flash warning">
 
-<div id="red_warning">  
+<div id="red_warning">
 Screenshots may vary based on your Windows version.</div>
 
 </div>
@@ -1527,13 +1521,13 @@ Attached files
 
 </a><a name="Fr_32_64_bits"></a>
 
-# <a name="Fr_32_64_bits">Passer de GeneWeb 32 bits à GeneWeb 64 bits</a>[¶](#Passer-de-GeneWeb-32-bits-à-GeneWeb-64-bits)
+# <a name="Fr_32_64_bits">Passer de GeneWeb 32 bits à GeneWeb 64 bits</a>(#Passer-de-GeneWeb-32-bits-à-GeneWeb-64-bits)
 
 Depuis la version 5.01, GeneWeb prend en compte l'architecture 64 bits, et il **est dépendant** de l'architecture sur laquelle il est compilé.
 
-## Comment faire la mise à jour de GeneWeb ?[¶](#Comment-faire-la-mise-à-jour-de-GeneWeb-)
+## Comment faire la mise à jour de GeneWeb ?(#Comment-faire-la-mise-à-jour-de-GeneWeb-)
 
-Vous **ne pouvez pas** simplement copier votre dossier base de votre ancienne version 32 bits pour le mettre  
+Vous **ne pouvez pas** simplement copier votre dossier base de votre ancienne version 32 bits pour le mettre
 dans le dossier base de la nouvelle version 64 bits.
 
 Vous devez :
@@ -1547,7 +1541,7 @@ Tous ces programmes (sauvegarder/importer) sont disponibles dans Gwsetup ([Manue
 
 <a name="Fr_Acces"></a>
 
-# <a name="Fr_Acces">Restriction d'accès</a>[¶](#Restriction-daccès)
+# <a name="Fr_Acces">Restriction d'accès</a>(#Restriction-daccès)
 
 Si votre base de donnéees est visible sur le Web, vous voulez peut-être disposer de moyens pour restreindre l'accès aux informations qui s'y trouvent.
 
@@ -1564,7 +1558,7 @@ Les deux derniers points (accès globaux) ne fonctionnent qu'en mode serveur. En
 
 Puisqu'on est sur le sujet des restrictions d'accès, la section suivante concerne le problème des [robots](#robots) et les moyens de les empêcher de nuire. La dernière section indique une méthode encore plus brutale d'interdiction d'accès: la [liste noire](#liste noire).
 
-## Limitation des modifications: accès "magicien"[¶](#Limitation-des-modifications-accès-magicien)
+## Limitation des modifications: accès "magicien"(#Limitation-des-modifications-accès-magicien)
 
 Si vous ne voulez pas que n'importe qui puisse faire des modifications en ligne, il faut mettre un mot de passe "magicien" à votre base de données.
 
@@ -1588,7 +1582,7 @@ Après l'entrée du mot de passe, la page d'accueil doit s'afficher à nouveau. 
 
 Dans la navigation, dans les pages personnelles, vous aurez accès à "mise à jour".
 
-## Protection des informations privées: accès "ami"[¶](#Protection-des-informations-privées-accès-ami)
+## Protection des informations privées: accès "ami"(#Protection-des-informations-privées-accès-ami)
 
 Si vous voulez protéger les informations privées de votre base, il faut mettre un mot de passe "ami". Les données privées concernent uniquement les personnes nées depuis moins d'un siècle et sont:
 
@@ -1604,7 +1598,7 @@ S'il y a un mot de passe ami, seules les personnes ayant fourni ce mot de passe 
 
 Pour installer un mot de passe "ami", procédez comme pour le mot de passe "magicien" ci-dessus. Si vous passez par le fichier "toto.gwf", la variable s'appelle "friend_passwd".
 
-## Restriction globale d'accès à une base de données[¶](#Restriction-globale-daccès-à-une-base-de-données)
+## Restriction globale d'accès à une base de données(#Restriction-globale-daccès-à-une-base-de-données)
 
 Si vous voulez que votre base de données ne soit visible que par certaines personnes, vous pouvez mettre une restriction globale d'accès.
 
@@ -1629,7 +1623,7 @@ Dans l'exemple ci-dessus, il faudra mettre "dupont" dans la partie "utilisateur"
 
 Si votre entrée n'est pas validée, vous n'aurez aucun accès à la base de données.
 
-## Restriction globale d'accès au service gwd[¶](#Restriction-globale-daccès-au-service-gwd)
+## Restriction globale d'accès au service gwd(#Restriction-globale-daccès-au-service-gwd)
 
 Si vous voulez que le service gwd de votre site ne soit accessible que par certaines personnes, vous pouvez mettre une restriction globale d'accès au service. Cela s'applique à toutes les bases de données qu'il gère.
 
@@ -1641,7 +1635,7 @@ Il faut également constituer un fichier d'autorisations. Cela ne peut être gé
 
 L'autorisation globale d'accès se fait dans les paramètres de la commande "gwd". L'option s'appelle "-auth" et doit être suivie du nom du fichier d'autorisations.
 
-## Les robots[¶](#Les-robots)
+## Les robots(#Les-robots)
 
 Il arrive que certaines personnes envoient des "robots" sur votre site. Ces robots sont des programmes qui vont explorer votre site de manière systématique, par exemple en partant d'une certaine page et en "cliquant" sur tout ce qui est cliquable et en recommençant sur les pages obtenues.
 
@@ -1674,7 +1668,7 @@ S'il y a détection de plus de 100 connexions en 150 secondes provenant d'un mê
 
 Pour libérer les adresses interdites, le propriétaire du site doit simplement supprimer le fichier de nom "robot" qui se trouve dans le répertoire "cnt". Cela lui est d'ailleurs indiqué dans les traces d'accès.
 
-## La liste noire[¶](#La-liste-noire)
+## La liste noire(#La-liste-noire)
 
 La liste noire permet d'interdire l'accès à un site GeneWeb à des adresses internet ou à des groupes d'adresses internet.
 
@@ -1694,7 +1688,7 @@ Retour vers [Mode d'Emploi](#Mode d'Emploi)
 
 <a name="Fr_Calendrier"></a>
 
-# <a name="Fr_Calendrier">Saisie des dates</a>[¶](#Saisie-des-dates)
+# <a name="Fr_Calendrier">Saisie des dates</a>(#Saisie-des-dates)
 
 Les raccourcis en saisie Dans les formulaire familles & individus :
 
@@ -1711,7 +1705,7 @@ Et pour l'année de la date de la zone "décès":
 
 Calendrier républicain
 
-Vous pouvez utiliser les raccourcis suivant sur les fiches :   
+Vous pouvez utiliser les raccourcis suivant sur les fiches :
 VD, BR, FM, NI, PL, VT, GE, FL, PR, ME, TH, FT, JC, ou bien avec les numéros de 1 (pour Vendémiaire) jusqu'à 13.
 
 Le mois complémentaire peut donc s'entrer "JC" ou "13".
@@ -1722,7 +1716,7 @@ Astuce : privilégiez la saisie de la date au format républicain si les informa
 
 <a name="Fr_Cdrom"></a>
 
-# <a name="Fr_Cdrom">Créer un CDrom</a>[¶](#Créer-un-CDrom)
+# <a name="Fr_Cdrom">Créer un CDrom</a>(#Créer-un-CDrom)
 
 Vous pouvez créer un CDrom de votre base de données avec GeneWeb inclus dedans: cela vous permet de distribuer votre base de données directement utilisable.
 
@@ -1730,12 +1724,12 @@ Ce chapitre vous explique les étapes minimums pour y arriver. Cette installatio
 
 Voici les opérations à faire:
 
-**1.** Faites un nettoyage en profondeur de votre base. Si vous avez gwsetup, utilisez-le: regardez dans son "menu principal" comment faire cette opération.   
+**1.** Faites un nettoyage en profondeur de votre base. Si vous avez gwsetup, utilisez-le: regardez dans son "menu principal" comment faire cette opération.
 Cela peut se faire aussi intéractivement avec les commandes gwu et gwc (gwu extrait la base sous forme texte source et gwc la recrée).
 
 _Remarque: cette étape n'est pas absolument obligatoire mais vous permet de distribuer une base de données optimisée en mémoire et en vitesse d'accès. Cependant, si votre base de données vient d'un fichier GEDCOM ou d'un fichier source GeneWeb et que vous n'avez pas fait de modifications dedans, elle est inutile._
 
-**2.** Si vous voulez que les consanguinités s'affichent dans les pages personnelles et dans les calculs de parenté, passez le programme d'initialisation des consanguinités.   
+**2.** Si vous voulez que les consanguinités s'affichent dans les pages personnelles et dans les calculs de parenté, passez le programme d'initialisation des consanguinités.
 Sous gwsetup, voyez le "menu principal". Intéractivement, cela peut se faire avec la commande consang.
 
 _Remarque: étape facultative aussi. Si vous ne la faites pas, les calculs de parenté fonctionneront quand même mais les consanguinités ne s'afficheront pas._
@@ -1795,7 +1789,7 @@ Si c'est pour Unix ou MacOS X:
 /tmp/geneweb
 </pre>
 
-**11.** Si votre base de données a des images, mettez-les dans le répertoire "images", sous-répertoire portant le nom de votre base ("images/xyz" si votre base s'appelle "xyz"). **  
+**11.** Si votre base de données a des images, mettez-les dans le répertoire "images", sous-répertoire portant le nom de votre base ("images/xyz" si votre base s'appelle "xyz"). **
 12.** Après toutes ces étapes, vous disposez d'une installation minimum, obligeant l'utilisateur à lancer lui-même gwd et à ouvrir l'adresse URL pour accéder à la base. Vous pouvez améliorer cela en fournissant des fichiers HTML et/ou des scripts (shell, batch) qui lanceront tout cela tout seul. Vous pouvez aussi mettre plusieurs bases de données, d'autres fichiers HTML, etc, etc.
 
 Ne me demandez pas comment on fait un CDrom qui lance tout automatiquement quand on l'insère sur son support: ça doit pouvoir se faire mais je ne sais pas comment.
@@ -1816,7 +1810,7 @@ Cette partie explique comment sont calculées les notions de consanguinité et d
 
 </a>
 
-## <a name="Fr_Consang">Consanguinité et parenté</a>[¶](#Consanguinité-et-parenté)
+## <a name="Fr_Consang">Consanguinité et parenté</a>(#Consanguinité-et-parenté)
 
 Le génome d’un individu est constitué d’un grand nombre de gènes qui, si l’on ignore les mutations, se reproduisent de façon identique. Les gènes peuvent servir à mesurer l’identité d’une personne.
 
@@ -1826,7 +1820,7 @@ La **consanguinité** d’un individu **_x_** est la probabilité **_cg(x)_** de
 
 La **parenté** de deux individus **_x_** et **_y_** est la probabilité **_pr(x,y)_** de trouver à un même locus deux gènes identiques.
 
-## Calculs[¶](#Calculs)
+## Calculs(#Calculs)
 
 Un calcul de probabilité montre que :
 
@@ -1837,10 +1831,10 @@ Un calcul de probabilité montre que :
     ------- (1 + cg(a))
     2^(n+1)</pre>
 
-    où **_n_** est la longueur (distance **_x..a_** + distance **_a..y_**) du lien de parenté **_x..a..y_**.   
+    où **_n_** est la longueur (distance **_x..a_** + distance **_a..y_**) du lien de parenté **_x..a..y_**.
     La parenté de **_x_** et **_y_** est la somme des contributions de tous leurs liens de parenté minimaux.
 
-## GeneWeb[¶](#GeneWeb)
+## GeneWeb(#GeneWeb)
 
 GeneWeb affiche la consanguinité et la parenté sous forme d’un pourcentage.
 
@@ -1848,7 +1842,7 @@ Statistiquement, sur le grand nombre de locus d’un individu, la consanguinité
 
 Les algorithmes de consanguinité et de parenté ont été écrits par Didier Rémy, directeur de recherche à l’INRIA. Merci à lui.
 
-## Références[¶](#Références)
+## Références(#Références)
 
 *   Albert Jacquard, _Structures Génétiques des Populations_, Masson & Cie, 1970.
 
@@ -1858,7 +1852,7 @@ Les algorithmes de consanguinité et de parenté ont été écrits par Didier R�
 
 <a name="Fr_contribute"></a>
 
-# <a name="Fr_contribute">Contribuer au développement de GeneWeb</a>[¶](#Contribuer-au-développement-de-GeneWeb)
+# <a name="Fr_contribute">Contribuer au développement de GeneWeb</a>(#Contribuer-au-développement-de-GeneWeb)
 
 <div style="float:right">![](http://opensource.geneanet.org/attachments/59/visuel_contribuer.png)</div>
 
@@ -1874,25 +1868,26 @@ N’hésitez pas à nous contacter par email à l’adresse![](http://opensource
 
 <a name="Fr_Crédits"></a>
 
-# <a name="Fr_Crédits">Crédits</a>[¶](#Crédits)
+# <a name="Fr_Crédits">Crédits</a>(#Crédits)
 
 GeneWeb existe grâce a de nombreux contributeurs.
 
 Si vous souhaitez vous aussi contribuer, consulter notre [rubrique dédié](#rubrique dédié).
 
-## Développement[¶](#Développement)
+## Développement(#Développement)
 
 Daniel de Rauglaudre - Inria, Didier Rémy (consanguinité et parenté), Ludovic Ledieu, Louis Granboulan (parenté), Dominique Deram, GeneaNet
 
-## Traductions[¶](#Traductions)
+## Traductions(#Traductions)
 
-Daniel de Rauglaudre, GeneaNet, Louis Kruger (Afrikaans), Helge-Mari Loubser (Afrikaans), Paulo Francisco Sedrez (Brésilien), Tepod Gwilhmod (Breton), Gwenael Emilianoff (Breton), Bertrand Yeurc'h (Breton), Dimiter Skordev (Bulgare), Jaume Ramisa Elias (Catalan), Yang Xiao (Chinois), Hanus Adler (Tchèque), Petr Slansky (Tchèque), Hans Albeck (Danois), Joris Esch (Néerlandais), Wijnand J. Nijs (Néerlandais), Thomas Ailleret (Esperanto), Hanno Kuus (Estonien), Antti Alfthan (Finnois), Markus Mottl (Allemand), Falko Trojahn (Allemand), Thomas Omerzu (Allemand), Gerriet Backer (Allemand), Marcus Zelezny (Allemand), Jonathan Marder (Hébreu), Ruth Marder (Hébreu), Ólafur Sigurgeirsson (Islandais) , Raffaele Sena (Italien), Daniel Hirschkoff (Italien), Latino Imparato (Italien), Mauro Masseroni (Italien), Janeks Kamerovskis (Letton), Brynjulf Langballe (Norvégien), Sebastian Tuszynski (Polonais), Yves Guignard (Portugais), Oscar Filipe de Oliveira Barroso (Portugais), Jose Paulo Moitinho de Almeida (Portugais), Cristina Cornes (Espagnol), Micaela Mayero (Espagnol), Cesar Muñoz (Espagnol), Eduardo Gimenez (Espagnol), Luis Castro Guzman (Espagnol), Frank Komarek (Espagnol), Erich MÃeller (Roumain), Konstantin Abakumov (Russe), Mitja Iskric (Slovène), Lars Gustavsson (Suédois), Stig Petersson (Suédois), Bertil Englund (Suédois), Jens Arvidsson (Suédois), Claes Nordin (Suédois), Ondrej Blazo (Slovak), Jean-François BLANC (Occitan)
+Daniel de Rauglaudre, GeneaNet, Louis Kruger (Afrikaans), Helge-Mari Loubser (Afrikaans), Paulo Francisco Sedrez (Brésilien), Tepod Gwilhmod (Breton), Gwenael Emilianoff (Breton), Bertrand Yeurc'h (Breton), Dimiter Skordev (Bulgare), Jaume Ramisa Elias (Catalan), Yang Xiao (Chinois), Hanus Adler (Tchèque), Petr Slansky (Tchèque), Hans Albeck (Danois), Joris Esch (Néerlandais), Wijnand J. Nijs (Néerlandais), Thomas Ailleret (Esperanto), Hanno Kuus (Estonien), Antti Alfthan (Finnois), Markus Mottl (Allemand), Falko Trojahn (Allemand), Thomas Omerzu (Allemand), Gerriet Backer (Allemand), Marcus Zelezny (Allemand), Jonathan Marder (Hébreu), Ruth Marder (Hébreu), Ólafur Sigurgeirsson (Islandais) , Raffaele Sena (Italien), Daniel Hirschkoff (Italien), Latino Imparato (Italien), Mauro Masseroni (Italien), Janeks Kamerovskis (Letton), Brynjulf Langballe (Norvégien), Sebastian Tuszynski (Polonais), Yves Guignard (Portugais), Oscar Filipe de Oliveira Barroso (Portugais), Jose Paulo Moitinho de Almeida (Portugais), 
+Cristina Cornes (Espagnol), Micaela Mayero (Espagnol), Cesar Muñoz (Espagnol), Eduardo Gimenez (Espagnol), Luis Castro Guzman (Espagnol), Frank Komarek (Espagnol), Erich MÃeller (Roumain), Konstantin Abakumov (Russe), Mitja Iskric (Slovène), Lars Gustavsson (Suédois), Stig Petersson (Suédois), Bertil Englund (Suédois), Jens Arvidsson (Suédois), Claes Nordin (Suédois), Ondrej Blazo (Slovak), Jean-François BLANC (Occitan)
 
-## Documentation[¶](#Documentation)
+## Documentation(#Documentation)
 
 Daniel de Rauglaudre, Yann Corno, Falko Trojahn (Allemand), Joris Esch (Néerlandais), Lars Gustavsson (Suédois), GeneaNet
 
-## Autres contributions[¶](#Autres-contributions)
+## Autres contributions(#Autres-contributions)
 
 Dan Kegel (conception RPM), Scott E. Lee (conversions de calendriers), Rémy Pialat (conversions de calendriers), Emmanuelle Visseaux (conception graphique)
 
@@ -1900,65 +1895,65 @@ Dan Kegel (conception RPM), Scott E. Lee (conversions de calendriers), Rémy Pia
 
 <a name="Fr_css"></a>
 
-# <a name="Fr_css">Personnaliser la mise en page</a>[¶](#Personnaliser-la-mise-en-page)
+# <a name="Fr_css">Personnaliser la mise en page</a>(#Personnaliser-la-mise-en-page)
 
-La mise en page des pages de GeneWeb est assurée via une css. La feuille de style par défaut est **gw/css/default.css**. Si vous le souhaitez vous pouvez personnaliser cette mise en page pour chacune de vos bases. Pour cela, dans le fichier [ma_base.gwf](#ma_base.gwf), indiquez le nom de votre propre css :  
+La mise en page des pages de GeneWeb est assurée via une css. La feuille de style par défaut est **gw/css/default.css**. Si vous le souhaitez vous pouvez personnaliser cette mise en page pour chacune de vos bases. Pour cela, dans le fichier [ma_base.gwf](#ma_base.gwf), indiquez le nom de votre propre css :
 
 <pre>css_prop=mon_fichier_css
 </pre>
 
 Celle-ci devrait toujours se trouver dans le dossier **gw/css/** de GeneWeb.
 
-Propriétés de toutes les pages html.  
+Propriétés de toutes les pages html.
 
-<pre>html 
-{ 
+<pre>html
+{
  background: url('/images/gwback.jpg');
  font-family: "Arial";
 }
 </pre>
 
-Propriété pour mettre en avant certain mots dans les pages générées par GeneWeb. Toutes les pages.  
+Propriété pour mettre en avant certain mots dans les pages générées par GeneWeb. Toutes les pages.
 
-<pre>.highlight 
+<pre>.highlight
 {
   color: #2f6400;
   font-weight: bold;
 }
 </pre>
 
-Propriétés pour les liens non visités, visités, et lorsque l'on passe la souris au dessus de ce lien. Toutes les pages.  
+Propriétés pour les liens non visités, visités, et lorsque l'on passe la souris au dessus de ce lien. Toutes les pages.
 
-<pre>a:link.highlight 
+<pre>a:link.highlight
 {
   color: #2f6400;
 }
 
-a:visited.highlight 
+a:visited.highlight
 {
   color: #2f6400;
 }
 
-a:hover.highlight 
+a:hover.highlight
 {
   color: #2f6400;
 }
 
-a:link.date 
+a:link.date
 {
   text-decoration: none;
   color: black;
   background-color: transparent;
 }
 
-a:visited.date 
+a:visited.date
 {
   text-decoration: none;
   color: black;
   background-color: transparent;
 }
 
-a:hover.date 
+a:hover.date
 {
   text-decoration: none;
   color: black;
@@ -1966,99 +1961,99 @@ a:hover.date
 }
 </pre>
 
-Propriétés pour le titre principal d'une page. Toutes les pages.  
+Propriétés pour le titre principal d'une page. Toutes les pages.
 
 <pre>h1
 {
- text-align: center; 
+ text-align: center;
  color: #303900;
 }
 </pre>
 
-Propriétés pour le bloc footer. Toutes les pages.  
+Propriétés pour le bloc footer. Toutes les pages.
 
-<pre>#footer 
-{ 
+<pre>#footer
+{
  background-color: #e7edb3;
 }
 </pre>
 
-Propriétés pour le bloc titre. Toutes les pages.  
+Propriétés pour le bloc titre. Toutes les pages.
 
-<pre>#title 
-{ 
+<pre>#title
+{
  padding-top: 10px;
  width: 100%%;
  background-color: #e7edb3;
 }
 </pre>
 
-Propriétés pour le bloc lang. Page welcome.txt  
+Propriétés pour le bloc lang. Page welcome.txt
 
-<pre>#lang 
-{ 
+<pre>#lang
+{
   text-align: center;
 }
 </pre>
 
-Propriétés pour le bloc logo. Page welcome.txt  
+Propriétés pour le bloc logo. Page welcome.txt
 
-<pre>#logo 
+<pre>#logo
 {
  float: left;
- width: 160px; 
+ width: 160px;
 }
 </pre>
 
-Propriétés pour le bloc acces. Page welcome.txt  
+Propriétés pour le bloc acces. Page welcome.txt
 
-<pre>#acces 
+<pre>#acces
 {
- float: right; 
- width: 160px; 
- height: 65px; 
+ float: right;
+ width: 160px;
+ height: 65px;
  border: solid 2px #6f8301;
  margin-right: 10px;
- text-align: center; 
+ text-align: center;
 }
 </pre>
 
-Propriétés pour le titre du bloc acces. Page welcome.txt  
+Propriétés pour le titre du bloc acces. Page welcome.txt
 
-<pre>#acces h3 
+<pre>#acces h3
 {
- text-align: left; 
- background-color: #6f8301; 
- color: white; 
+ text-align: left;
+ background-color: #6f8301;
+ color: white;
  margin: 0;
 }
 </pre>
 
-Propriétés pour le bloc search. Page welcome.txt  
+Propriétés pour le bloc search. Page welcome.txt
 
-<pre>#search 
+<pre>#search
 {
- width: 750px; 
+ width: 750px;
  border: solid 2px #6f8301;
- text-align: left; 
+ text-align: left;
  align: center;
  margin-left: auto;
  margin-right: auto;
 }
 </pre>
 
-Propriétés pour le titre du bloc search. Page welcome.txt  
+Propriétés pour le titre du bloc search. Page welcome.txt
 
-<pre>#search h3 
+<pre>#search h3
 {
- margin: 0; 
- text-align: left; 
- background-color: #6f8301; 
+ margin: 0;
+ text-align: left;
+ background-color: #6f8301;
  color: white;
 }
 </pre>
 
-Propriétés pour le formulaire form contenu dans le bloc search. Page welcome.txt  
+Propriétés pour le formulaire form contenu dans le bloc search. Page welcome.txt
 
 <pre>#search form
 {
@@ -2067,31 +2062,31 @@ Propriétés pour le formulaire form contenu dans le bloc search. Page welcome.t
 }
 </pre>
 
-Pour afficher la recherche par "titre et domaine" sur une seule ligne. Page welcome.txt  
+Pour afficher la recherche par "titre et domaine" sur une seule ligne. Page welcome.txt
 
-<pre>#form-titles div 
+<pre>#form-titles div
 {
-  float: left; 
+  float: left;
   margin-right: 3px;
 }
 </pre>
 
-Propriétés de la recherche par "titre et domaine" contenu dans le bloc search. Page welcome.txt  
+Propriétés de la recherche par "titre et domaine" contenu dans le bloc search. Page welcome.txt
 
-<pre>#content fieldset 
+<pre>#content fieldset
 {
   border: 0;
 }
 </pre>
 
-Propriétés du bloc option. Page welcome.txt  
-Astuce : pour centrer facilement ce bloc, il faut ajouter les propriétés suivantes : align, margin-left, margin-right et l'astuce : overflow: auto.  
+Propriétés du bloc option. Page welcome.txt
+Astuce : pour centrer facilement ce bloc, il faut ajouter les propriétés suivantes : align, margin-left, margin-right et l'astuce : overflow: auto.
 
-<pre>#options 
+<pre>#options
 {
- width: 750px; 
+ width: 750px;
  border: solid 2px #6f8301;
- text-align: left; 
+ text-align: left;
  overflow: auto;
  align: center;
  margin-left: auto;
@@ -2099,25 +2094,25 @@ Astuce : pour centrer facilement ce bloc, il faut ajouter les propriétés suiva
 }
 </pre>
 
-Propriétés pour le titre du bloc option. Page welcome.txt  
+Propriétés pour le titre du bloc option. Page welcome.txt
 
-<pre>#options h3 
+<pre>#options h3
 {
- margin: 0; 
- text-align: left; 
- background-color: #6f8301; 
+ margin: 0;
+ text-align: left;
+ background-color: #6f8301;
  color: white;
 }
 </pre>
 
-Propriétés du bloc navigation. Page perso.txt  
-Astuce : pour centrer facilement ce bloc, il faut ajouter les propriétés suivantes : align, margin-left, margin-right et l'astuce : overflow: auto.  
+Propriétés du bloc navigation. Page perso.txt
+Astuce : pour centrer facilement ce bloc, il faut ajouter les propriétés suivantes : align, margin-left, margin-right et l'astuce : overflow: auto.
 
-<pre>#navigation 
+<pre>#navigation
 {
- width: 750px; 
+ width: 750px;
  border: solid 2px #6f8301;
- text-align: left; 
+ text-align: left;
  overflow: auto;
  align: center;
  margin-left: auto;
@@ -2125,32 +2120,32 @@ Astuce : pour centrer facilement ce bloc, il faut ajouter les propriétés suiva
 }
 </pre>
 
-Propriétés pour le titre du bloc navigation. Page perso.txt  
+Propriétés pour le titre du bloc navigation. Page perso.txt
 
-<pre>#navigation h3 
+<pre>#navigation h3
 {
- text-align: left; 
- background-color: #6f8301; 
- color: white; 
+ text-align: left;
+ background-color: #6f8301;
+ color: white;
  margin: 0;
 }
 </pre>
 
-list_left and list_right permet d'afficher deux listes dans deux colonnes.  
-Ces deux listes sont utilisées dans les pages welcome.txt page: bloc "other option" et dans la page perso.txt: bloc "navigation".  
-width spécifie que ce bloc fait la moitié de la taille de son bloc parent.  
-float spécifie la position de la liste (par rapport à son parent).  
-La propriété text-align est hérités du bloc parent.  
+list_left and list_right permet d'afficher deux listes dans deux colonnes.
+Ces deux listes sont utilisées dans les pages welcome.txt page: bloc "other option" et dans la page perso.txt: bloc "navigation".
+width spécifie que ce bloc fait la moitié de la taille de son bloc parent.
+float spécifie la position de la liste (par rapport à son parent).
+La propriété text-align est hérités du bloc parent.
 
 <pre>#list_left
 {
- width: 45%; 
+ width: 45%;
  float: left;
 }
 
 #list_right
 {
- width: 45%; 
+ width: 45%;
  float: right;
 }
 </pre>
@@ -2161,11 +2156,11 @@ La propriété text-align est hérités du bloc parent.
 
 <a name="Fr_Divide"></a>
 
-# <a name="Fr_Divide">Séparer les données dans une base</a>[¶](#Séparer-les-données-dans-une-base)
+# <a name="Fr_Divide">Séparer les données dans une base</a>(#Séparer-les-données-dans-une-base)
 
 Si vous avez reçu des fichiers GEDCOM ou des données d'autres chercheurs, ou si vous voulez que votre base de données soit séparée en plusieurs fichiers, mais que vous voulez n'avoir qu'une seule base de données, GeneWeb peut faire cela pour vous.
 
-## Fusionner des fichiers dans une base de données[¶](#Fusionner-des-fichiers-dans-une-base-de-données)
+## Fusionner des fichiers dans une base de données(#Fusionner-des-fichiers-dans-une-base-de-données)
 
 *   Si vous avez trois fichiers source "toto.gw" "dupont.gw" et "titi.gw" et que vous voulez qu'ils restent séparés, lancez une fenêtre de commandes intéractives et tapez:
 
@@ -2185,7 +2180,7 @@ Voir aussi [Fusion de bases de données](#Fusion de bases de données).
 
 Note: Cela ne fonctionne que sur les personnes ayant des familles.
 
-## Pour recréer les fichiers source à partir de la base fusionnée[¶](#Pour-recréer-les-fichiers-source-à-partir-de-la-base-fusionnée)
+## Pour recréer les fichiers source à partir de la base fusionnée(#Pour-recréer-les-fichiers-source-à-partir-de-la-base-fusionnée)
 
 *   Si le répertoire "outdir" n'existe pas, créez-le (avec la commande "mkdir")
 
@@ -2210,141 +2205,141 @@ Retour vers [Mode d'Emploi](#Mode d'Emploi)
 
 <a name="Fr_Doc"></a>
 
-# <a name="Fr_Doc">Ma page pour faire un nouveau manuel utilisateur GeneWeb</a>[¶](#Ma-page-pour-faire-un-nouveau-manuel-utilisateur-GeneWeb)
+# <a name="Fr_Doc">Ma page pour faire un nouveau manuel utilisateur GeneWeb</a>(#Ma-page-pour-faire-un-nouveau-manuel-utilisateur-GeneWeb)
 
-=> c'est plutôt un manuel d'utilisation, les installations en mode normal,  
+=> c'est plutôt un manuel d'utilisation, les installations en mode normal,
 serveur... seront expliquées dans une autre partie.
 
 (libre d'enrichissement par les contributeurs ![:)](/plugin_assets/redmine_wiki_extensions/images/smile.png))
 
-Le principe de cette page, c'est de préparer le nouveau manuel utilisateur GeneWeb.  
-GeneWeb est super, puissant, magique, programmé dans le meilleur langage du monde (OCaml),  
+Le principe de cette page, c'est de préparer le nouveau manuel utilisateur GeneWeb.
+GeneWeb est super, puissant, magique, programmé dans le meilleur langage du monde (OCaml),
 mais il n'est pas compris des utilisateurs.
 
-Qu'à cela ne tienne, on va pas changer GeneWeb, mais on va apprendre aux utilisateurs  
+Qu'à cela ne tienne, on va pas changer GeneWeb, mais on va apprendre aux utilisateurs
 la puissance qui se cache derrière ce soft !
 
-A chaque fois qu'on me parlera d'une fonctionnalité incomprise, bizarre ou autre,  
-j’essaierai d'ajouter ici un semblant de texte pour expliquer pourquoi c'est super top !  
+A chaque fois qu'on me parlera d'une fonctionnalité incomprise, bizarre ou autre,
+j’essaierai d'ajouter ici un semblant de texte pour expliquer pourquoi c'est super top !
 (on reprendra tout une fois que ce sera fini)
 
-## GeneWeb est installé et maintenant ?[¶](#GeneWeb-est-installé-et-maintenant-)
+## GeneWeb est installé et maintenant ?(#GeneWeb-est-installé-et-maintenant-)
 
-### Quelques informations importantes : individu et famille[¶](#Quelques-informations-importantes-individu-et-famille)
+### Quelques informations importantes : individu et famille(#Quelques-informations-importantes-individu-et-famille)
 
-Les arbres de GeneWeb comportent deux notions importantes: les personnes et les familles.  
-Les familles sont le cœur de GeneWeb. Ce qu'il faut comprendre, c'est qu'on ajoute des   
+Les arbres de GeneWeb comportent deux notions importantes: les personnes et les familles.
+Les familles sont le cœur de GeneWeb. Ce qu'il faut comprendre, c'est qu'on ajoute des
 familles, et pas des individus (plus de détails seront donnés après).
 
-**individu :**  
-Les individus contiennent les informations individuelles telles que le prénom,   
-le patronyme, les différentes dates et différents lieux de naissance, baptême, décès,   
+**individu :**
+Les individus contiennent les informations individuelles telles que le prénom,
+le patronyme, les différentes dates et différents lieux de naissance, baptême, décès,
 les éventuels titres de noblesse, etc, etc.
 
-**famille :**  
-Les familles contiennent des familles simples: le père, la mère et les enfants,   
-la date et le lieu de l'éventuel mariage, etc, etc. Notez que si un individu est marié   
+**famille :**
+Les familles contiennent des familles simples: le père, la mère et les enfants,
+la date et le lieu de l'éventuel mariage, etc, etc. Notez que si un individu est marié
 plusieurs fois, il y aura autant de "familles" différentes.
 
-### Différentiation des individus[¶](#Différentiation-des-individus)
+### Différentiation des individus(#Différentiation-des-individus)
 
-Chaque personne de la base est repérée de manière unique par son prénom, son patronyme   
-et un numéro, ce dernier servant à distinguer deux personnes ayant même prénom et même   
+Chaque personne de la base est repérée de manière unique par son prénom, son patronyme
+et un numéro, ce dernier servant à distinguer deux personnes ayant même prénom et même
 patronyme. Cet ensemble s'appelle la "référence" de la personne.
 
-_En savoir plus: dans la "référence" d'une personne, toutes les voyelles accentuées sont   
+_En savoir plus: dans la "référence" d'une personne, toutes les voyelles accentuées sont
 considérées comme leurs équivalentes non accentuées._
 
 _Ainsi, s'il y a deux "Jean Dupont" dans la base, vous pourrez les distinguer par le numéro._
 
-_Notez aussi que ce numéro n'a rien à voir avec un numéro de prénom des personnes nobles:   
-Louis XIV n'est pas obligé d'avoir le numéro 14\. Cependant, et ce n'est pas contradictoire,   
-il est conseillé de choisir le même numéro, quand c'est possible: vous verrez que c'est   
+_Notez aussi que ce numéro n'a rien à voir avec un numéro de prénom des personnes nobles:
+Louis XIV n'est pas obligé d'avoir le numéro 14\. Cependant, et ce n'est pas contradictoire,
+il est conseillé de choisir le même numéro, quand c'est possible: vous verrez que c'est
 plus pratique dans vos manipulations._
 
-### Ma première saisie[¶](#Ma-première-saisie)
+### Ma première saisie(#Ma-première-saisie)
 
-Maintenant que l'on sait que la base de GeneWeb est la famille, on va donc ajouter  
+Maintenant que l'on sait que la base de GeneWeb est la famille, on va donc ajouter
 notre première famille en cliquant sur "ajouter famille".
 
-Les modifications de la base sont simplement et exclusivement des mise à jour des   
+Les modifications de la base sont simplement et exclusivement des mise à jour des
 "individus" et des "familles": ajout, modification, suppression.
 
-Remplissez le formulaire, et une fois que vous le validez, cela ajoute à votre  
+Remplissez le formulaire, et une fois que vous le validez, cela ajoute à votre
 arbre toutes les personnes que dont vous avez remplis les informations.
 
-Dans les zones où se trouvent des personnes, remarquez la selection "Relier" et "Créer".   
-Suivant les cas, elle sera présélectionnée sur "Relier" ou sur "Créer". Vous pouvez changer   
+Dans les zones où se trouvent des personnes, remarquez la selection "Relier" et "Créer".
+Suivant les cas, elle sera présélectionnée sur "Relier" ou sur "Créer". Vous pouvez changer
 cette sélection en fonction de ce que vous cherchez à faire.
 
-"Relier" signifie que la personne existe déjà dans la base. Au moment de la validation, le   
-système vérifiera que cette personne existe bien, et pour un parent, qu'il est du bon sexe.  
-Notez que comme c'est une recherche par "clé" (voir premier paragraphe), il n'est pas   
+"Relier" signifie que la personne existe déjà dans la base. Au moment de la validation, le
+système vérifiera que cette personne existe bien, et pour un parent, qu'il est du bon sexe.
+Notez que comme c'est une recherche par "clé" (voir premier paragraphe), il n'est pas
 nécessaire de respecter les accents et les majuscules.
 
-"Créer" signifie que la personne n'existe pas dans la base et qu'on demande au système, au   
-moment de la validation, de la créer avec le prénom, le patronyme et le numéro indiqués.  
-Ici, contrairement à "Relier", il faudra mettre les accents et les majuscules correctement:   
+"Créer" signifie que la personne n'existe pas dans la base et qu'on demande au système, au
+moment de la validation, de la créer avec le prénom, le patronyme et le numéro indiqués.
+Ici, contrairement à "Relier", il faudra mettre les accents et les majuscules correctement:
 la personne sera créée avec l'orthographe que vous mettez là.
 
 **Comment remplir le numéro ?**
 
-N'importe quel numéro est valable et on n'est pas obligé de commencer à 0 ou à 1, ni   
-de compter de un en un. Par exemple, votre premier "Jean Dupont", vous pouvez lui   
-donner le numéro 7 et le second le numéro 4\. L'un sera repéré par "Jean", "Dupont", "7"   
+N'importe quel numéro est valable et on n'est pas obligé de commencer à 0 ou à 1, ni
+de compter de un en un. Par exemple, votre premier "Jean Dupont", vous pouvez lui
+donner le numéro 7 et le second le numéro 4\. L'un sera repéré par "Jean", "Dupont", "7"
 et l'autre par "Jean", "Dupont", "4".
 
-Ce numéro, c'est vous qui le choisissez, sauf si vous êtes parti d'un fichier GEDCOM,   
+Ce numéro, c'est vous qui le choisissez, sauf si vous êtes parti d'un fichier GEDCOM,
 auquel cas "ged2gwb" l'aura choisi pour vous, pour chaque personne de la base.
 
-Ce numéro n'apparait que dans les pages de mise à jour: on ne les voit pas dans les   
-pages normales. Ainsi, si on tape le nom "Jean Dupont" dans la page d'accueil,   
-GeneWeb donnera à choisir entre "Jean Dupont 7" et "Jean Dupont 4", mais sans   
+Ce numéro n'apparait que dans les pages de mise à jour: on ne les voit pas dans les
+pages normales. Ainsi, si on tape le nom "Jean Dupont" dans la page d'accueil,
+GeneWeb donnera à choisir entre "Jean Dupont 7" et "Jean Dupont 4", mais sans
 afficher explicitement les numéros.
 
-Mais la plupart du temps, il n'est pas besoin de spécifier un numéro.   
+Mais la plupart du temps, il n'est pas besoin de spécifier un numéro.
 Ne mettez rien: ce sera 0 par défaut et c'est bien.
 
-<div class="wiking flash tip">astuce pour les dates dans le formulaire famille :  
+<div class="wiking flash tip">astuce pour les dates dans le formulaire famille :
 
-Dans les formulaires "famille", il est possible d'ajouter directement des dates de naissance   
-et de décès pour les personnes créées. Cela permet d'aller plus vite quand on ajoute ces   
-personnes. Vous disposez également des raccourcis suivants concernant la précision des dates:  
+Dans les formulaires "famille", il est possible d'ajouter directement des dates de naissance
+et de décès pour les personnes créées. Cela permet d'aller plus vite quand on ajoute ces
+personnes. Vous disposez également des raccourcis suivants concernant la précision des dates:
 
 *   "?1912" veut dire "peut-être en 1912"
 *   ">1912" ou "1912/" veut dire: "après 1912"
 *   "<1912" ou "/1912" veut dire: "avant 1912"
 *   "/1912/" veut dire: "environ 1912"
-*   "?1912" pour dire "peut-être"   
-    Et pour l'année de la date de la zone "décès":  
+*   "?1912" pour dire "peut-être"
+    Et pour l'année de la date de la zone "décès":
 
 *   "+" tout seul veut dire: "décédé" (on ne sait pas quand)
-*   "-" tout seul veut dire: "vivant"  
+*   "-" tout seul veut dire: "vivant"
 
 </div>
 
-<div class="wiking flash tip">Le calendrier est de type Grégorien par défaut. Pour le type Julien, ajoutez "J" à la date,   
-"F" pour le type Français Républicain, et "H" pour l'Hébreu. Exemple : 10/9/5750H  
+<div class="wiking flash tip">Le calendrier est de type Grégorien par défaut. Pour le type Julien, ajoutez "J" à la date,
+"F" pour le type Français Républicain, et "H" pour l'Hébreu. Exemple : 10/9/5750H
 </div>
 
-<div class="wiking flash tip"><ins>Calendrier républicain</ins> :  
+<div class="wiking flash tip"><ins>Calendrier républicain</ins> :
 
-Vous pouvez utiliser les raccourcis suivant sur les fiches :   
-VD, BR, FM, NI, PL, VT, GE, FL, PR, ME, TH, FT, JC, ou bien avec les numéros de 1   
-(pour Vendémiaire) jusqu'à 13.  
+Vous pouvez utiliser les raccourcis suivant sur les fiches :
+VD, BR, FM, NI, PL, VT, GE, FL, PR, ME, TH, FT, JC, ou bien avec les numéros de 1
+(pour Vendémiaire) jusqu'à 13.
 
-Le mois complémentaire peut donc s'entrer "JC" ou "13".  
+Le mois complémentaire peut donc s'entrer "JC" ou "13".
 </div>
 
-<div class="wiking flash tip">Astuce : privilégiez la saisie de la date au format républicain si les informations que   
-vous avez sont données en républicain, car l'affichage indique automatiquement entre   
-parenthèses l'équivalent grégorien, tandis que si vous les mettez en grégorien, vous   
-ne verrez pas la date républicaine directement et ce sera donc moins informatif.  
+<div class="wiking flash tip">Astuce : privilégiez la saisie de la date au format républicain si les informations que
+vous avez sont données en républicain, car l'affichage indique automatiquement entre
+parenthèses l'équivalent grégorien, tandis que si vous les mettez en grégorien, vous
+ne verrez pas la date républicaine directement et ce sera donc moins informatif.
 </div>
 
-## L'affichage des dates courtes[¶](#Laffichage-des-dates-courtes)
+## L'affichage des dates courtes(#Laffichage-des-dates-courtes)
 
-Sur certain affichage, on affiche l'individu ainsi que l'année de naissance et l'année  
+Sur certain affichage, on affiche l'individu ainsi que l'année de naissance et l'année
 de décès (ce que j'appelle dates courtes). L'affichage se fait comme ceci :
 
 *   1700-1780 (année naissance - année décès)
@@ -2365,329 +2360,329 @@ Et enfin, pour les deux cas particuliers :
 *   1700/1710 => 1700 ou 1710
 *   1700..1710 => entre 1700 et 1710
 
-## Faire une recherche par patronyme dans GeneWeb[¶](#Faire-une-recherche-par-patronyme-dans-GeneWeb)
+## Faire une recherche par patronyme dans GeneWeb(#Faire-une-recherche-par-patronyme-dans-GeneWeb)
 
-L'affichage n'est surement pas celui attendu par l'utilisateur (à savoir un affichage  
-par ordre alphabétique), mais un affichage dit 'par branches'.  
-Cela fait peut être peur au début, mais très vite vous allez trouver cet affichage extrêmement  
+L'affichage n'est surement pas celui attendu par l'utilisateur (à savoir un affichage
+par ordre alphabétique), mais un affichage dit 'par branches'.
+Cela fait peut être peur au début, mais très vite vous allez trouver cet affichage extrêmement
 puissant.
 
-De plus, si jamais vous savez exactement qui vous cherché, vous pouvez toujours afficher les  
-résultats par ordre alphabétique.  
-Attention, vous allez avoir l'impression qu'il y a une perte d'information, mais c'est faux.  
-Si vous cherchez les dupont, on affiche par ordre alphabétique des prénoms puisqu'ils  
+De plus, si jamais vous savez exactement qui vous cherché, vous pouvez toujours afficher les
+résultats par ordre alphabétique.
+Attention, vous allez avoir l'impression qu'il y a une perte d'information, mais c'est faux.
+Si vous cherchez les dupont, on affiche par ordre alphabétique des prénoms puisqu'ils
 s'appellent tous dupont !
 
-<div class="wiking flash tip">trucs et astuce dans la recherche  
+<div class="wiking flash tip">trucs et astuce dans la recherche
 
-cliquez sur les <<  
-cliquez sur les o  
-...  
+cliquez sur les <<
+cliquez sur les o
+...
 </div>
 
-<div class="wiking flash tip">Dans une recherche par nom+prénom, si la personne que vous cherchez a une clé unique,  
-mais que vous ne vous souvenez plus du patronyme de cette personne mais uniquement de  
-celui de son conjoint, alors vous pouvez l'utiliser à la place.  
+<div class="wiking flash tip">Dans une recherche par nom+prénom, si la personne que vous cherchez a une clé unique,
+mais que vous ne vous souvenez plus du patronyme de cette personne mais uniquement de
+celui de son conjoint, alors vous pouvez l'utiliser à la place.
 
-La recherche aboutira sur la bonne personne.  
+La recherche aboutira sur la bonne personne.
 
-ex : Marie Renée Jeanne MARTIN & Jean Félix DUPOND  
-=> recherche : marie renée jeanne dupond => OK !  
+ex : Marie Renée Jeanne MARTIN & Jean Félix DUPOND
+=> recherche : marie renée jeanne dupond => OK !
 </div>
 
-### rechercher une personne précise[¶](#rechercher-une-personne-précise)
+### rechercher une personne précise(#rechercher-une-personne-précise)
 
-<ins>par sa référence</ins> :  
-Sachez que vous pouvez chercher une personne en mettant un "point" et le numéro entre   
-le prénom et le patronyme. Ainsi dans la page d'accueil, vous pouvez chercher "Jean.4 Dupont"   
+<ins>par sa référence</ins> :
+Sachez que vous pouvez chercher une personne en mettant un "point" et le numéro entre
+le prénom et le patronyme. Ainsi dans la page d'accueil, vous pouvez chercher "Jean.4 Dupont"
 et vous tomberez directement sur celui qui a le numéro 4.
 
 <ins>rechercher un sosa</ins> :
 
-Entrez le numéro du sosa que vous voulez voir. 1 pour la souche, 2 pour son père, 7 pour son  
+Entrez le numéro du sosa que vous voulez voir. 1 pour la souche, 2 pour son père, 7 pour son
 grand-mère paternelle ...
 
-<div class="wiking flash tip">Vous pouvez aussi vous servir de toutes ces astuces de recherche dans le calcul de parenté.  
-Tous ce qui marche dans la recherche de l'arbre marche aussi dans la recherche de personne  
-pour le calcul de parenté (en effet, c'est le même moteur de recherche qui est utilisé).  
+<div class="wiking flash tip">Vous pouvez aussi vous servir de toutes ces astuces de recherche dans le calcul de parenté.
+Tous ce qui marche dans la recherche de l'arbre marche aussi dans la recherche de personne
+pour le calcul de parenté (en effet, c'est le même moteur de recherche qui est utilisé).
 </div>
 
 Il faut aussi noter que:
 
-*   Les accents et les majuscules ne comptent pas dans cette différenciation entre personnes.   
+*   Les accents et les majuscules ne comptent pas dans cette différenciation entre personnes.
     Ainsi "therese", "dupont", "5" donne accès à la même personne que "Thérèse", "Dupont", "5".
 *   Quand il n'y a pas de numéro, il vaut en fait 0\. Ne pas le mettre ou mettre 0, c'est pareil.
 
-## Il n'y a pas de bouton retour, comment faire ?[¶](#Il-ny-a-pas-de-bouton-retour-comment-faire-)
+## Il n'y a pas de bouton retour, comment faire ?(#Il-ny-a-pas-de-bouton-retour-comment-faire-)
 
-En version local, sur la plus part des pages, il y a deux petites flèches.   
-? : permet de revenir à la page d'accueil (welcome)  
+En version local, sur la plus part des pages, il y a deux petites flèches.
+? : permet de revenir à la page d'accueil (welcome)
 ? : permet de revenir à la page précédente.
 
-La flèche de la page précédente à un défaut, c'est qu'on peut parfois tourner en rond. En  
+La flèche de la page précédente à un défaut, c'est qu'on peut parfois tourner en rond. En
 effet, la flèche précédent ne se souvient que de la dernière page vue.
 
-Pour autant, il existe une solution très puissante pour annuler, revenir en arrière,   
-revoir une page qu'on a vue parce qu'on est revenu en arrière mais qu'on ne voulait   
-pas ... (vous me suivez ?).  
-Utilisez votre navigateur. Une des force de GeneWeb, c'est qu'on l'utilise dans un navigateur.  
-Il faut donc se servir des fonctionnalités puissantes que votre navigateur vous propose.  
-Pour revenir sur une page précédente, annuler une action... cliquez sur la flèche ? de votre navigateur,  
-il vous ramènera dans le temps jusqu'à la page que vous souhaitez. Et si jamais vous êtes allé trop vite,  
+Pour autant, il existe une solution très puissante pour annuler, revenir en arrière,
+revoir une page qu'on a vue parce qu'on est revenu en arrière mais qu'on ne voulait
+pas ... (vous me suivez ?).
+Utilisez votre navigateur. Une des force de GeneWeb, c'est qu'on l'utilise dans un navigateur.
+Il faut donc se servir des fonctionnalités puissantes que votre navigateur vous propose.
+Pour revenir sur une page précédente, annuler une action... cliquez sur la flèche ? de votre navigateur,
+il vous ramènera dans le temps jusqu'à la page que vous souhaitez. Et si jamais vous êtes allé trop vite,
 un petit clic sur la flèche ? et vous revoilà de retour dans le 'furtur'.
 
-Vous avez cliquez sur modifier personne, puis finalement c'est pas cette personne que  
-vous voulez modifier. Un clic sur retour et vous re-voila sur la fiche sans avoir modifier  
+Vous avez cliquez sur modifier personne, puis finalement c'est pas cette personne que
+vous voulez modifier. Un clic sur retour et vous re-voila sur la fiche sans avoir modifier
 la première personne.
 
-## Valider rapidement un formulaire d’édition (individu/famille).[¶](#Valider-rapidement-un-formulaire-d’édition-individufamille)
+## Valider rapidement un formulaire d’édition (individu/famille).(#Valider-rapidement-un-formulaire-d’édition-individufamille)
 
-Lors de la modification/création, le bouton de validation du formulaire se situe à la  
-toute fin du formulaire. Cependant, parfois on ne modifie qu'une seule information en  
-tête du formulaire, et il faut alors dérouler tout le formulaire jusqu'à voir le bouton  
+Lors de la modification/création, le bouton de validation du formulaire se situe à la
+toute fin du formulaire. Cependant, parfois on ne modifie qu'une seule information en
+tête du formulaire, et il faut alors dérouler tout le formulaire jusqu'à voir le bouton
 de validation.
 
 Voici deux solutions pour valider plus vite votre formulaire :
 
-- utiliser les touches 'début' et 'fin' de votre clavier qui vous positionnera respectivement  
+- utiliser les touches 'début' et 'fin' de votre clavier qui vous positionnera respectivement
 en début et fin de page (i.e. haut ou bas de page). (début = ?, fin = Fin)
 
-- autre solution, si cliquez (si ce n'est pas déjà fait) dans n'importe quel champ de saisie  
-et taper sur 'entrée'. Cela aura pour action de valider le formulaire comme si vous aviez  
+- autre solution, si cliquez (si ce n'est pas déjà fait) dans n'importe quel champ de saisie
+et taper sur 'entrée'. Cela aura pour action de valider le formulaire comme si vous aviez
 cliquez sur le bouton 'valider'.
 
-## Faire un calcul de parenté c'est super puissant.[¶](#Faire-un-calcul-de-parenté-cest-super-puissant)
+## Faire un calcul de parenté c'est super puissant.(#Faire-un-calcul-de-parenté-cest-super-puissant)
 
-### Comment faire un calcul de parenté entre A et B ?[¶](#Comment-faire-un-calcul-de-parenté-entre-A-et-B-)
+### Comment faire un calcul de parenté entre A et B ?(#Comment-faire-un-calcul-de-parenté-entre-A-et-B-)
 
-A partir de la page d'accueil de l'arbre, on recherche A.  
-Une fois qu'on l'a trouvé, on va sur sa fiche (on clique dessus).  
-On va ensuite dans le menu "calcul de parenté".  
-Sur cette page, il y a plusieurs moteurs de recherche. Le moteur principale  
-qui permet de chercher dans toutes la base et un petit moteur qui vous affiche  
-vos proches.  
-A partir du moteur principale, cherchez B. Cliquez dessus et vous voilà avec  
+A partir de la page d'accueil de l'arbre, on recherche A.
+Une fois qu'on l'a trouvé, on va sur sa fiche (on clique dessus).
+On va ensuite dans le menu "calcul de parenté".
+Sur cette page, il y a plusieurs moteurs de recherche. Le moteur principale
+qui permet de chercher dans toutes la base et un petit moteur qui vous affiche
+vos proches.
+A partir du moteur principale, cherchez B. Cliquez dessus et vous voilà avec
 tous les résultats de parenté entre A et B
 
-### Pourquoi faire un calcul de parenté entre A et B ?[¶](#Pourquoi-faire-un-calcul-de-parenté-entre-A-et-B-)
+### Pourquoi faire un calcul de parenté entre A et B ?(#Pourquoi-faire-un-calcul-de-parenté-entre-A-et-B-)
 
-Parce que si A c'est vous et B un ancêtre, vous pouvez ainsi voir toutes les  
-branches par lesquelles vous descendez de cet ancêtre, ainsi que tous (enfin presque)  
+Parce que si A c'est vous et B un ancêtre, vous pouvez ainsi voir toutes les
+branches par lesquelles vous descendez de cet ancêtre, ainsi que tous (enfin presque)
 les chemins qui vous relie entre vous et cet ancêtre (chemin le plus court)...
 
 Bref, il faut abuser de cette fonction, c'est un des gros points fort de GeneWeb !
 
-### Faire un calcul de parenté personnalisé.[¶](#Faire-un-calcul-de-parenté-personnalisé)
+### Faire un calcul de parenté personnalisé.(#Faire-un-calcul-de-parenté-personnalisé)
 
 [http://groups.yahoo.com/group/GeneWeb/message/1102](http://groups.yahoo.com/group/GeneWeb/message/1102)
 
-1/ je récupère le n° de chaque personne à représenter  
-(moi, mon cousin  
-éloigné, tous les ancêtres les plus anciens qu'on a en  
-commun). Ce  
-numéro se  
-récupère en allant modifié la fiche individuelle de ces  
+1/ je récupère le n° de chaque personne à représenter
+(moi, mon cousin
+éloigné, tous les ancêtres les plus anciens qu'on a en
+commun). Ce
+numéro se
+récupère en allant modifié la fiche individuelle de ces
 personnes.
 
-2/ je commence par écrire le début de l'URL qui sera :  
+2/ je commence par écrire le début de l'URL qui sera :
 [http://localhost:2317/mabase?m=RLM;](http://localhost:2317/mabase?m=RLM;)
 
-3/ensuite je vais construire la suite de cette même URL avec les  
-n° de  
-chacunes des personnes de la façon suivante :  
-Je commence par moi par exemple et j'écris après le dernier ";"   
-de l'URL :  
-i1=873; (si 873 est mon nurméro dans la base. donc on obtient  
+3/ensuite je vais construire la suite de cette même URL avec les
+n° de
+chacunes des personnes de la façon suivante :
+Je commence par moi par exemple et j'écris après le dernier ";"
+de l'URL :
+i1=873; (si 873 est mon nurméro dans la base. donc on obtient
 [http://localhost:2317/mabase?m=RLM;i1=873;](http://localhost:2317/mabase?m=RLM;i1=873;)
 
-4/ Ensuite, je vais dessiner le lien vers un des ancêtres en  
-commun : il a  
-par exemple le n°2217\. J'écris alors :  
+4/ Ensuite, je vais dessiner le lien vers un des ancêtres en
+commun : il a
+par exemple le n°2217\. J'écris alors :
 [http://localhost:2317/mabase?m=RLM;i1=873;i2=2217;](http://localhost:2317/mabase?m=RLM;i1=873;i2=2217;)
 
-5/ Ensuite, je vais redescendre vers mon cousin qui porte le  
-n°4625, donc  
-mon URL sera : [http://localhost:2317/mabase?m=RLM;](http://localhost:2317/mabase?m=RLM;)  
+5/ Ensuite, je vais redescendre vers mon cousin qui porte le
+n°4625, donc
+mon URL sera : [http://localhost:2317/mabase?m=RLM;](http://localhost:2317/mabase?m=RLM;)
 i1=873;i2=2217;i3=4625;
 
-6/ensuite, je vais remonter vers un autre ancêtre en commun qui  
-celui-ci a  
-le n°1975\. L'URL va prendre la forme :  
+6/ensuite, je vais remonter vers un autre ancêtre en commun qui
+celui-ci a
+le n°1975\. L'URL va prendre la forme :
 [http://localhost:2317/mabase?m=RLM;i1=873;i2=2217;i3=4625;i4=1975;](http://localhost:2317/mabase?m=RLM;i1=873;i2=2217;i3=4625;i4=1975;)
 
-7/ je redescends vers moi pour remonter vers un 3ème ancêtre  
-n°3005 : on  
-obtient alors :  
-[http://localhost:2317/mabase?m=RLM;i1=873;i2=2217;](http://localhost:2317/mabase?m=RLM;i1=873;i2=2217;)  
+7/ je redescends vers moi pour remonter vers un 3ème ancêtre
+n°3005 : on
+obtient alors :
+[http://localhost:2317/mabase?m=RLM;i1=873;i2=2217;](http://localhost:2317/mabase?m=RLM;i1=873;i2=2217;)
 i3=4625;i4=1975;i5=873;i6=3005;
 
-NB : si je ne repasse pas par moi en i5, je vais dessiner le lien  
-entre les  
-personnes n°1975 et n°3005\. Or, à priori le lien entre ces  
-deux  
-ancêtres ne  
-m'intéresse pas. Donc, je ne le dessine pas. Ce qui m'intéresse  
-sont les  
-liens entre mon cousin et moi qui passent par nos ancêtres communs  
-les  
-plus  
+NB : si je ne repasse pas par moi en i5, je vais dessiner le lien
+entre les
+personnes n°1975 et n°3005\. Or, à priori le lien entre ces
+deux
+ancêtres ne
+m'intéresse pas. Donc, je ne le dessine pas. Ce qui m'intéresse
+sont les
+liens entre mon cousin et moi qui passent par nos ancêtres communs
+les
+plus
 anciens.
 
-On ne l'aura jamais assez dit : GENEWEB est fabuleux : peu importe  
-l'ordre  
-dans lequel on entre les ancêtres, GENEWEB construit l'arbre le  
-plus  
-optimisé qu'il puisse, même si les ancêtres ne sont pas  
-saisis dans l'URL  
+On ne l'aura jamais assez dit : GENEWEB est fabuleux : peu importe
+l'ordre
+dans lequel on entre les ancêtres, GENEWEB construit l'arbre le
+plus
+optimisé qu'il puisse, même si les ancêtres ne sont pas
+saisis dans l'URL
 dans l'ordre le plus avantageux pour la beauté du dessin.
 
-NB : si à mes côtés, je veux rajouter mres frères et  
-soeurs, il suffit que  
-je les rajoute une fois dans l'URL juste après moi pour qu'ils  
-apparaissent  
-partout sur le dessin là où j'apparais : si mes frères et  
-soeurs ont comme  
-n°874, 875, 876 il suffira d'écrire :  
-[http://localhost:2317/mabase?m=RLM;i1=873;i2=2217;](http://localhost:2317/mabase?m=RLM;i1=873;i2=2217;)  
-i3=4625;i4=1975;i5=873;i6=3005;i7=4625;i8=9562;i9=  
-873;i10=874;i11=875;i12=876;sans  
-avoir à répéter leurs n° à chaque fois que j'écris  
-mon numéro !!! ce qui  
+NB : si à mes côtés, je veux rajouter mres frères et
+soeurs, il suffit que
+je les rajoute une fois dans l'URL juste après moi pour qu'ils
+apparaissent
+partout sur le dessin là où j'apparais : si mes frères et
+soeurs ont comme
+n°874, 875, 876 il suffira d'écrire :
+[http://localhost:2317/mabase?m=RLM;i1=873;i2=2217;](http://localhost:2317/mabase?m=RLM;i1=873;i2=2217;)
+i3=4625;i4=1975;i5=873;i6=3005;i7=4625;i8=9562;i9=
+873;i10=874;i11=875;i12=876;sans
+avoir à répéter leurs n° à chaque fois que j'écris
+mon numéro !!! ce qui
 serait fastidieux.
 
 voici un lien peut-être plus facile à réaliser entre un cousin et un ancêtre commun avec une branche multiple :
 
-Depuis la fiche de l'ancêtre commun, ouvrir la page concernant le lien de parenté entre le cousin1 et l'ancêtre commun :  
+Depuis la fiche de l'ancêtre commun, ouvrir la page concernant le lien de parenté entre le cousin1 et l'ancêtre commun :
 [http://localhost/base?lang=fr;iz=1206;m=RL;p=jean;n=cornu;p1=jean;n1=cornu;p2=jean+georges;n2=charleux;l1=0;l2=7,8;dag=on](http://localhost/base?lang=fr;iz=1206;m=RL;p=jean;n=cornu;p1=jean;n1=cornu;p2=jean+georges;n2=charleux;l1=0;l2=7,8;dag=on)
 
-Ouvrir la page concernant le lien de parenté entre le cousin2 et l'ancêtre commun :  
+Ouvrir la page concernant le lien de parenté entre le cousin2 et l'ancêtre commun :
 [http://localhost/base?lang=fr;iz=1206;m=RL;p=jean;n=cornu;l1=0;p1=jean;n1=cornu;l2=9;p2=claude+francois;n2=lachenal+montagne](http://localhost/base?lang=fr;iz=1206;m=RL;p=jean;n=cornu;l1=0;p1=jean;n1=cornu;l2=9;p2=claude+francois;n2=lachenal+montagne)
 
-Avec ces deux adresses, il faut en fabriquer une nouvelle :  
+Avec ces deux adresses, il faut en fabriquer une nouvelle :
 [http://localhost/base?lang=fr;m=RL;p=jean;n=cornu;l1=9;p1=claude+francois;n1=lachenal+montagne;l2=7,8;p2=jean+georges;n2=charleux;dag=on;](http://localhost/base?lang=fr;m=RL;p=jean;n=cornu;l1=9;p1=claude+francois;n1=lachenal+montagne;l2=7,8;p2=jean+georges;n2=charleux;dag=on;)
 
-l1=9 et l2=7,8 indiquent le nombre de génération qui sépare l'ancêtre de la personne. Pour Jean Charleux, il descend à la 7 et 8 génération de Jean Cornu, d'où l2=7,8  
+l1=9 et l2=7,8 indiquent le nombre de génération qui sépare l'ancêtre de la personne. Pour Jean Charleux, il descend à la 7 et 8 génération de Jean Cornu, d'où l2=7,8
 On peut ajouter spouse=on image=on etc...
 
-## Utiliser l'historique de son navigateur[¶](#Utiliser-lhistorique-de-son-navigateur)
+## Utiliser l'historique de son navigateur(#Utiliser-lhistorique-de-son-navigateur)
 
-C'est super pratique parce qu'il vous garde en mémoire tout un tas de saisie  
-et vous permet de les re-saisir à l'identique, comme ça vous être sur de ne pas  
+C'est super pratique parce qu'il vous garde en mémoire tout un tas de saisie
+et vous permet de les re-saisir à l'identique, comme ça vous être sur de ne pas
 écrire deux fois différentes un lieu par exemple.
 
-Et quand vous n'utilisez plus une donnée de l'historique, vous pouvez simplement  
+Et quand vous n'utilisez plus une donnée de l'historique, vous pouvez simplement
 la supprimer.
 
-## Raccourcis clavier[¶](#Raccourcis-clavier)
+## Raccourcis clavier(#Raccourcis-clavier)
 
-Y'en a quelques uns, mais c'est pas forcement bien documenté. Il faudrait voir  
-s'ils sont utiles et si oui alors les ajouter.  
+Y'en a quelques uns, mais c'est pas forcement bien documenté. Il faudrait voir
+s'ils sont utiles et si oui alors les ajouter.
 Je penche plutôt pour des raccourcis à la pictogramme![:)](/plugin_assets/redmine_wiki_extensions/images/smile.png)
 
-## Pourquoi nettoyer sa base ?[¶](#Pourquoi-nettoyer-sa-base-)
+## Pourquoi nettoyer sa base ?(#Pourquoi-nettoyer-sa-base-)
 
-Cette partie vous indique quelques "trucs" importants pour la maintenance de   
+Cette partie vous indique quelques "trucs" importants pour la maintenance de
 votre base de données.
 
-### 1\. Nettoyage[¶](#1-Nettoyage)
+### 1\. Nettoyage(#1-Nettoyage)
 
-Au fur et à mesure que vous modifiez votre base de données avec votre navigateur,   
+Au fur et à mesure que vous modifiez votre base de données avec votre navigateur,
 quelques petits problèmes peuvent surgir:
 
-*   Si vous avez fait beaucoup de mises à jour, l'accès aux données devient petit à   
+*   Si vous avez fait beaucoup de mises à jour, l'accès aux données devient petit à
     petit plus lent.
-*   Si vous ajoutez de nouvelles familles ou que vous en modifiez, la consanguinité   
+*   Si vous ajoutez de nouvelles familles ou que vous en modifiez, la consanguinité
     ne s'affiche plus ou peut être incorrecte.
-*   Si vous supprimez des personnes et des familles, la place occupée n'est pas   
-    récupérée: ainsi, quand vous supprimez une personne, la page d'accueil affiche   
+*   Si vous supprimez des personnes et des familles, la place occupée n'est pas
+    récupérée: ainsi, quand vous supprimez une personne, la page d'accueil affiche
     toujours le même nombre de personnes.
 
 Il faut alors nettoyer la base.
 
-*   Un premier nettoyage peut se faire avec la commande "consang" qui recalcule la   
-    consanguinité pour toute la base et permet de rendre au temps d'accès à sa vitesse   
+*   Un premier nettoyage peut se faire avec la commande "consang" qui recalcule la
+    consanguinité pour toute la base et permet de rendre au temps d'accès à sa vitesse
     maximum.
 
-Cette commande peut prendre quelque secondes ou minutes, en fonction de la   
-taille de la base. Un compteur s'affiche pour passer le temps... Remarquez que   
-pendant cette opération, les mises-à-jour en ligne sont refusées: si vous   
+Cette commande peut prendre quelque secondes ou minutes, en fonction de la
+taille de la base. Un compteur s'affiche pour passer le temps... Remarquez que
+pendant cette opération, les mises-à-jour en ligne sont refusées: si vous
 faites "Ok" dans un formulaire, un message aimable vous invitera à réessayer plus tard.
 
-Sous Unix, vous pouvez interrompre cette commande à tout moment, en   
-tapant "control-C" dans la fenêtre interactive. Le calcul des consanguinités ne sera   
-pas terminé mais la base sera nettoyée. Vous pourrez recommencer "consang" plus tard,   
-il reprendra le calcul où il l'avait laissé (sauf si vous faites des modifications de   
+Sous Unix, vous pouvez interrompre cette commande à tout moment, en
+tapant "control-C" dans la fenêtre interactive. Le calcul des consanguinités ne sera
+pas terminé mais la base sera nettoyée. Vous pourrez recommencer "consang" plus tard,
+il reprendra le calcul où il l'avait laissé (sauf si vous faites des modifications de
 familles, auquel cas il reprendra depuis le début).
 
-*   Un nettoyage plus blanc que blanc (parce que le nettoyage précédent n'était que   
-    gris-clair) consiste à utiliser "gwu" et "gwc". Ce nettoyage-là repart d'une base   
+*   Un nettoyage plus blanc que blanc (parce que le nettoyage précédent n'était que
+    gris-clair) consiste à utiliser "gwu" et "gwc". Ce nettoyage-là repart d'une base
     toute neuve ou la place des personnes supprimées a été récupérée.
 
-Il est recommandé de ne pas recréer une base du même nom, car si "gwu" ou "gwc"   
+Il est recommandé de ne pas recréer une base du même nom, car si "gwu" ou "gwc"
 a mal fonctionné, vous risquez de tout perdre. Ici, on l'a appelé "titi".
 
-Vérifiez que "titi" est correct, et s'il l'est, supprimez ensuite la base "toto"   
-(en supprimant le répertoire "toto.gwb"), puis renommez "titi" en "toto" (en renommant   
+Vérifiez que "titi" est correct, et s'il l'est, supprimez ensuite la base "toto"
+(en supprimant le répertoire "toto.gwb"), puis renommez "titi" en "toto" (en renommant
 "titi.gwb" en "toto.gwb"). Voyez cette manipulation à la section suivante.
 
-Après le passage de "gwc", il reste des fichiers avec l'extension ".gwo". Vous   
-pouvez les supprimer. Supprimez aussi les fichiers ".gw" à moins que vous vouliez les   
+Après le passage de "gwc", il reste des fichiers avec l'extension ".gwo". Vous
+pouvez les supprimer. Supprimez aussi les fichiers ".gw" à moins que vous vouliez les
 garder pour avoir des sauvegardes.
 
-Si vous voulez que la consanguinité fonctionne, il vous faut aussi repasser   
+Si vous voulez que la consanguinité fonctionne, il vous faut aussi repasser
 "consang" sur cette base toute neuve.
 
-## le langage des templates[¶](#le-langage-des-templates)
+## le langage des templates(#le-langage-des-templates)
 
-## un calcul puissant : la consanguinité[¶](#un-calcul-puissant-la-consanguinité)
+## un calcul puissant : la consanguinité(#un-calcul-puissant-la-consanguinité)
 
 GeneWeb affiche la consanguinité et la parenté sous forme d'un pourcentage.
 
-Statistiquement, sur le grand nombre de locus d'un individu, la consanguinité correspond   
+Statistiquement, sur le grand nombre de locus d'un individu, la consanguinité correspond
 en gros au pourcentage de ses locus contenant des gènes identiques.
 
-Les algorithmes de consanguinité et de parenté ont été écrits par Didier Rémy, directeur   
+Les algorithmes de consanguinité et de parenté ont été écrits par Didier Rémy, directeur
 de recherche à l'INRIA. Merci à lui.
 
 **Références**
 
 Albert Jacquard. _Structures Génétiques des Populations_. Masson & Cie, 1970.
 
-<div class="wiking flash notice">**Consanguinité et Parenté**  
+<div class="wiking flash notice">**Consanguinité et Parenté**
 
-Le génome d'un individu est constitué d'un grand nombre de gènes qui, si l'on ignore les mutations, se reproduisent de façon identique. Les gènes peuvent servir à mesurer l'identité d'une personne.  
+Le génome d'un individu est constitué d'un grand nombre de gènes qui, si l'on ignore les mutations, se reproduisent de façon identique. Les gènes peuvent servir à mesurer l'identité d'une personne.
 
-Les gènes sont disposés à des emplacements précis appelés "locus". Chaque individu possède pour chaque locus deux gènes, l'un transmis par sa mère, l'autre par son père,et transmet à ses enfants un copie de l'un de ses gènes.  
+Les gènes sont disposés à des emplacements précis appelés "locus". Chaque individu possède pour chaque locus deux gènes, l'un transmis par sa mère, l'autre par son père,et transmet à ses enfants un copie de l'un de ses gènes.
 
-La **Consanguinité** d'un individu **_x_** est la probabilité **_cg(x)_** de trouver à un locus donné deux gènes identiques.  
+La **Consanguinité** d'un individu **_x_** est la probabilité **_cg(x)_** de trouver à un locus donné deux gènes identiques.
 
-La **Parenté** de deux individus **_x_** et **_y_** est la probabilité **_pr(x,y)_** de trouver à un même locus deux gènes identiques.  
+La **Parenté** de deux individus **_x_** et **_y_** est la probabilité **_pr(x,y)_** de trouver à un même locus deux gènes identiques.
 
-**Calculs**  
+**Calculs**
 
-Un calcul de probabilité montre que:  
+Un calcul de probabilité montre que:
 
 *   La consanguinité **_cg(x)_** est égale à la parenté **_pr(px,mx)_** des parents **_px_** et **_mx_** de **_x_**.
-*   Si **_x..a..y_** est un lien de parenté minimal entre **_x_** et **_y_** (c'est-à-dire tel que les branches **_x..a_** et **_a..y_** n'ont que **_a_** comme personne commune), alors il contribue à la parenté de **_x_** et **_y_** d'un facteur:  
+*   Si **_x..a..y_** est un lien de parenté minimal entre **_x_** et **_y_** (c'est-à-dire tel que les branches **_x..a_** et **_a..y_** n'ont que **_a_** comme personne commune), alors il contribue à la parenté de **_x_** et **_y_** d'un facteur:
 
     <pre> 1
     ---- (1 + cg a)
      n+1
-    2 
+    2
     </pre>
 
-    où **_n_** est la longueur (distance **_x..a_** + distance **_a..y_**) du lien de parenté **_x..a..y_**.   
-    La parenté de **_x_** et **_y_** est la somme des contributions de tous leurs liens de parenté minimaux.  
+    où **_n_** est la longueur (distance **_x..a_** + distance **_a..y_**) du lien de parenté **_x..a..y_**.
+    La parenté de **_x_** et **_y_** est la somme des contributions de tous leurs liens de parenté minimaux.
 
 </div>
 
-## le wiki[¶](#le-wiki)
+## le wiki(#le-wiki)
 
 [http://opensource.geneanet.org/projects/geneweb/wiki/Fr_links](http://opensource.geneanet.org/projects/geneweb/wiki/Fr_links)
 
 [http://opensource.geneanet.org/projects/geneweb/wiki/Fr_SyntaxeWiki](http://opensource.geneanet.org/projects/geneweb/wiki/Fr_SyntaxeWiki)
 
-## personnalisation des pages[¶](#personnalisation-des-pages)
+## personnalisation des pages(#personnalisation-des-pages)
 
 [http://opensource.geneanet.org/projects/geneweb/wiki/Fr_Personnalisation](http://opensource.geneanet.org/projects/geneweb/wiki/Fr_Personnalisation)
 
@@ -2695,11 +2690,11 @@ Un calcul de probabilité montre que:
 
 [http://opensource.geneanet.org/projects/geneweb/wiki/Fr_Template](http://opensource.geneanet.org/projects/geneweb/wiki/Fr_Template)
 
-## configurer les options de sa base (fichier gwf)[¶](#configurer-les-options-de-sa-base-fichier-gwf)
+## configurer les options de sa base (fichier gwf)(#configurer-les-options-de-sa-base-fichier-gwf)
 
 [http://opensource.geneanet.org/projects/geneweb/wiki/Fr_Options_Base](http://opensource.geneanet.org/projects/geneweb/wiki/Fr_Options_Base)
 
-## localhost en attente sous Windows[¶](#localhost-en-attente-sous-Windows)
+## localhost en attente sous Windows(#localhost-en-attente-sous-Windows)
 
 Il semblerait qu'il existe quelques astuces pour optimiser le temps qui peut parfois être long
 
@@ -2707,21 +2702,21 @@ Il semblerait qu'il existe quelques astuces pour optimiser le temps qui peut par
 *   utiliser le nom de l'ordinateur au lieu de 127.0.0.1 ou localhost
 *   ajouter dans les options internet/sécurité/intranet local/sites/avancés les deux adresses : [http://localhost](http://localhost) et [http://127.0.0.1](http://127.0.0.1)
 
-## signification des puces "li"[¶](#signification-des-puces-li)
+## signification des puces "li"(#signification-des-puces-li)
 
 Pour les parents :
 
-<ul>  
- <li style="liste-style-type:disc">has parent</li>  
- <li style="liste-style-type:circle">does not have parent</li>  
+<ul>
+ <li style="liste-style-type:disc">has parent</li>
+ <li style="liste-style-type:circle">does not have parent</li>
 </ul>
 
 Pour les enfants
 
-<ul>  
- <li style="liste-style-type:square">has family and children</li>  
- <li style="liste-style-type:disc">has family and no children</li>  
- <li style="liste-style-type:circle">does not have family</li>  
+<ul>
+ <li style="liste-style-type:square">has family and children</li>
+ <li style="liste-style-type:disc">has family and no children</li>
+ <li style="liste-style-type:circle">does not have family</li>
 </ul>
 
 * * *
@@ -2757,7 +2752,7 @@ Avant d'entrer dans le vif du sujet, il est important de comprendre les notions 
     *   [Entrée des données](#Entrée-des-données)
     *   [Affichage, documentation](#Affichage-documentation)
 
-## Prénoms, patronymes, numéros[¶](#Prénoms-patronymes-numéros)
+## Prénoms, patronymes, numéros(#Prénoms-patronymes-numéros)
 
 Chaque personne de la base est repérée de manière unique par son prénom, son patronyme et un numéro, ce dernier servant à distinguer deux personnes ayant même prénom et même patronyme. Cet ensemble s'appelle la "clé" de la personne (note).
 
@@ -2785,7 +2780,7 @@ Notez aussi que ce numéro n'a rien à voir avec un numéro de prénom des perso
 
 Mais la plupart du temps, il n'est pas besoin de spécifier un numéro. Ne mettez rien: ce sera 0 par défaut et c'est bien.
 
-## Personnes et Familles[¶](#Personnes-et-Familles)
+## Personnes et Familles(#Personnes-et-Familles)
 
 Les bases de données GeneWeb, en interne, comportent deux notions principales: les personnes et les familles:
 
@@ -2794,7 +2789,7 @@ Les bases de données GeneWeb, en interne, comportent deux notions principales: 
 
 Les modifications de la base sont simplement et exclusivement des mise à jour des "personnes" et des "familles": ajout, modification, suppression.
 
-## Accès aux mises à jour[¶](#Accès-aux-mises-à-jour)
+## Accès aux mises à jour(#Accès-aux-mises-à-jour)
 
 Si vous êtes bien sûrs d'avoir compris les deux sections précécentes, vous allez pouvoir commencer.
 
@@ -2811,7 +2806,7 @@ Dans une fiche personnelle, en cliquant sur "Mise à jour" vous verrez apparaît
 
 *   Dans tous les cas, vous aurez les choix "Modifier" et "Supprimer": il s'agit de la modification ou de la suppression de la personne. Reportez-vous aux sections:
     *   Modifier une Personne
-    *   Supprimer une Personne   
+    *   Supprimer une Personne
         *Si le propriétaire de la base l'a autorisé, (voir fichier de configuration), vous aurez le choix "Envoyer image" et éventuellement "Supprimer image". Reportez-vous aux sections:
     *   Envoyer une Image
     *   Supprimer une Image
@@ -2828,17 +2823,17 @@ Dans une fiche personnelle, en cliquant sur "Mise à jour" vous verrez apparaît
 
 Remarques:
 
-*   Tous ces choix vous conduisent soit à des formulaires à remplir, soit à des demandes de confirmation: vous ne ferez rien de définitif en cliquant dans cette page: vous pourrez toujours vous rétracter.  
+*   Tous ces choix vous conduisent soit à des formulaires à remplir, soit à des demandes de confirmation: vous ne ferez rien de définitif en cliquant dans cette page: vous pourrez toujours vous rétracter.
     Ainsi "Supprimer" (choix numéro 1) ne supprimera la personne que si vous faites "Ok" dans la page suivante qui vous sera proposée.
 
-*   Dans les formulaires, il arrive que certains champs soient pré-remplis. Cela ne signifie nullement que vous ne pouvez pas changer leur contenu.  
+*   Dans les formulaires, il arrive que certains champs soient pré-remplis. Cela ne signifie nullement que vous ne pouvez pas changer leur contenu.
     Ainsi dans "Ajouter/Parents" (choix numéro 6), le nom de famille du père est pré-rempli. Mais cela est juste une commodité dû au fait qu'il est fréquent qu'un père et son enfant aient le même patronyme: mais si le père porte un autre patronyme, vous pouvez parfaitement le changer.
 
-## Quelques points particuliers[¶](#Quelques-points-particuliers)
+## Quelques points particuliers(#Quelques-points-particuliers)
 
 Ces points sont mis en avant parce que ce sont des pièges possibles: suivez bien la procédure indiquée.
 
-### Comment modifier le prénom ou le patronyme d'un enfant[¶](#Comment-modifier-le-prénom-ou-le-patronyme-dun-enfant)
+### Comment modifier le prénom ou le patronyme d'un enfant(#Comment-modifier-le-prénom-ou-le-patronyme-dun-enfant)
 
 Exemple: dans la famille de "Jean Dupont" et "Christine Durand", un des enfants a été nommé "Robert", alors qu'il s'appelle en fait "Philippe":
 
@@ -2853,7 +2848,7 @@ Ce qu'il ne faut surtout pas faire:
     *   Cela mettra "Philippe Dupont", s'il existe et n'a pas déjà des parents, comme enfant du couple.
     *   Mais si ce "Philippe Dupont" n'existe pas dans la base ou bien s'il existe mais a déjà des parents, il y aura un message d'erreur, et rien ne sera modifié (heureusement).
 
-### Comment ajouter un enfant dans une famille[¶](#Comment-ajouter-un-enfant-dans-une-famille)
+### Comment ajouter un enfant dans une famille(#Comment-ajouter-un-enfant-dans-une-famille)
 
 Par exemple, dans la famille de "Jean Dupont" et de "Christine Durand", vous voulez ajouter "Hubert", comme enfant:
 
@@ -2864,12 +2859,12 @@ Ce qu'il faut faire:
 Ce qu'il ne faut surtout pas faire:
 
 *   Il ne faut surtout pas utiliser "Ajouter/Famille" (numéro 4 de la section 3) qui ne signifie pas "ajouter un enfant dans une famille" mais bien "ajouter un nouveau mariage", créant une nouvelle entité "famille" pour un nouvel époux ou une nouvelle épouse.
-*   D'autre part, si l'enfant existe déjà dans la base, et qu'on veut l'ajouter dans la liste des enfants d'un couple déjà existant aussi, il ne faut pas non plus utiliser "Ajouter/Parents" (choix numéro 6 de la section 3).  
+*   D'autre part, si l'enfant existe déjà dans la base, et qu'on veut l'ajouter dans la liste des enfants d'un couple déjà existant aussi, il ne faut pas non plus utiliser "Ajouter/Parents" (choix numéro 6 de la section 3).
     Le choix "Ajouter/Parents" est plutôt destiné à ajouter des parents à un de vos ancêtres, pour remonter un peu plus haut. Ce choix crée aussi une nouvelle famille.
 
-## Formulaires[¶](#Formulaires)
+## Formulaires(#Formulaires)
 
-### Ajouter une Famille[¶](#Ajouter-une-Famille)
+### Ajouter une Famille(#Ajouter-une-Famille)
 
 Vous tomberez sur ce formulaire intitulé "Ajouter/Famille":
 
@@ -2883,7 +2878,7 @@ Ce qui veut dire que si vous vous rendez compte que êtes trompé après avoir v
 
 Reportez-vous donc au paragraphe suivant pour le fonctionnement du formulaire.
 
-### Modifier une Famille[¶](#Modifier-une-Famille)
+### Modifier une Famille(#Modifier-une-Famille)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Modifier/Famille". Le formulaire sera pré-rempli du "patronyme", "prénom", "numéro" du père, de la mère, et des enfants, ainsi que de toutes les autres éventuelles informations relatives à cette famille.
 
@@ -2895,10 +2890,10 @@ Toutes les zones (pré-remplies ou non) peuvent être remplies, effacées ou mod
 
 Dans les zones où se trouvent des personnes, remarquez la selection "Relier" et "Créer". Suivant les cas, elle sera présélectionnée sur "Relier" ou sur "Créer". Vous pouvez changer cette sélection en fonction de ce que vous cherchez à faire.
 
-*   "Relier" signifie que la personne existe déjà dans la base. Au moment de la validation, le système vérifiera que cette personne existe bien, et pour un parent, qu'il est du bon sexe.  
+*   "Relier" signifie que la personne existe déjà dans la base. Au moment de la validation, le système vérifiera que cette personne existe bien, et pour un parent, qu'il est du bon sexe.
     Notez que comme c'est une recherche par "clé" (voir premier paragraphe), il n'est pas nécessaire de respecter les accents et les majuscules.
-*   "Créer" signifie que la personne n'existe pas dans la base et qu'on demande au système, au moment de la validation, de la créer avec le prénom, le patronyme et le numéro indiqués.  
-    Ici, contrairement à "Relier", il faudra mettre les accents et les majuscules correctement: la personne sera créée avec l'orthographe que vous mettez là.  
+*   "Créer" signifie que la personne n'existe pas dans la base et qu'on demande au système, au moment de la validation, de la créer avec le prénom, le patronyme et le numéro indiqués.
+    Ici, contrairement à "Relier", il faudra mettre les accents et les majuscules correctement: la personne sera créée avec l'orthographe que vous mettez là.
     Vous avez la possibilité d'entrer le sexe de l'enfant et sa date de naissance. Pour les autres indications personnelles, il vous faudra faire "mise à jour" plus tard à partir de sa page personnelle.
 
 Au moment de la validation, les cases "enfants" dont la zone "prénom" est vide sont ignorées, quel que soit le contenu des autres champs. C'est donc comme si elles n'existaient pas.
@@ -2909,13 +2904,13 @@ Pour les enfants, le champ "patronyme" est facultatif: s'il est absent, c'est le
 
 Voici différentes modifications que vous allez pouvoir faire:
 
-*   Pour ajouter un enfant, s'il n'y a pas de zone libre pour lui, cliquez d'abord sur le ou les boutons "Insérer/Enfant" en fonction de la place que vous voulez leur mettre dans la famille. Puis cliquez sur "Ok" en fin de formulaire.  
-    Remarque: cela ne validera pas le formulaire tout de suite. Le système se contentera de vous proposer un nouveau formulaire avec une place réservée pour le ou les enfants que vous voulez ajouter.  
-    Donc attention: tant que vous cliquerez sur "Insérer/Enfant", en faisant "Ok", il n'y aura pas de validation: juste encore un nouveau formulaire, plus gros. Il ne faut donc pas interpréter ce bouton comme "ajoute-moi cet enfant que je viens de mettre": le système le verra bien, ne vous en faites pas.  
+*   Pour ajouter un enfant, s'il n'y a pas de zone libre pour lui, cliquez d'abord sur le ou les boutons "Insérer/Enfant" en fonction de la place que vous voulez leur mettre dans la famille. Puis cliquez sur "Ok" en fin de formulaire.
+    Remarque: cela ne validera pas le formulaire tout de suite. Le système se contentera de vous proposer un nouveau formulaire avec une place réservée pour le ou les enfants que vous voulez ajouter.
+    Donc attention: tant que vous cliquerez sur "Insérer/Enfant", en faisant "Ok", il n'y aura pas de validation: juste encore un nouveau formulaire, plus gros. Il ne faut donc pas interpréter ce bouton comme "ajoute-moi cet enfant que je viens de mettre": le système le verra bien, ne vous en faites pas.
     L'enfant que vous allez mettre dans la zone que vous venez de lui allouer est peut-être une personne qui existe déjà dans la base. Dans ce cas, sélectionnez "Relier" à la place de "Créer".
 *   Pour supprimer un enfant, effacez simplement son prénom. Comme dit plus haut, les cases dont la zone "prénom" est vide sont ignorées au moment de la validation. Remarquez que cela ne supprimera pas la personne: elle sera simplement supprimée de la liste des enfants et se retrouvera elle-même sans parents.
 *   Pour changer la place d'un enfant, le plus simple est de cliquer sur "Insérer/Enfant" à l'endroit où vous voulez le mettre, et faire "Ok". Dans le nouveau formulaire proposé, mettez l'enfant dans la case vide, sélectionnez "Relier" à la place du "Créer" qui est proposé, et effacez son prénom dans l'ancienne case.
-*   Pour intervertir la place de deux enfants, vous pouvez procéder de la même façon, en passant par une nouvelle case pour pouvoir simplement faire du couper-coller (sans oublier d'y selectionner "Relier"); n'oubliez pas non plus l'éventuel numéro.  
+*   Pour intervertir la place de deux enfants, vous pouvez procéder de la même façon, en passant par une nouvelle case pour pouvoir simplement faire du couper-coller (sans oublier d'y selectionner "Relier"); n'oubliez pas non plus l'éventuel numéro.
     Vous pouvez aussi le faire directement, sans passer par "Insérer/Enfant": l'ennui, c'est qu'il vous faudra alors vous rappeler du nom d'un des deux quand vous l'effacerez pour mettre l'autre à la place.
 
 **Validation**
@@ -2926,19 +2921,19 @@ Remarquez bien aussi, comme il est dit plus haut, que si vous avez sélectionné
 
 Quand la validation est vraiment faite, vous devez voir apparaître une nouvelle page, dont le titre va être:
 
-*   Soit: Famille ajoutée ou modifiée  
-    Vous devez y voir alors les noms des parents sur lesquels vous pouvez cliquer.  
-    Vous y verrez peut-être également des remarques. Elles concernent des incohérences de dates ou d'ordre entre les enfants. La modification sera faite tout de même, mais il est préférable de les corriger, s'il y a lieu.  
+*   Soit: Famille ajoutée ou modifiée
+    Vous devez y voir alors les noms des parents sur lesquels vous pouvez cliquer.
+    Vous y verrez peut-être également des remarques. Elles concernent des incohérences de dates ou d'ordre entre les enfants. La modification sera faite tout de même, mais il est préférable de les corriger, s'il y a lieu.
     En cliquant sur un des parents, vous verrez apparaître sa fiche personnelle. Mais votre mise à jour ne sera pas forcément visible. Les navigateurs Web conservent fréquemment en mémoire les pages déjà vues, et vous donneront probablement l'ancienne version. Faites alors "recharger la page" dans votre navigateur pour voir réellement vos modifications.
-*   Soit: Erreur  
-    La page indiquera l'erreur rencontrée. Revenez alors en arrière et corrigez. Vous pouvez aussi abandonner la modification... en ne faisant rien et en vous contentant de vous remettre à naviguer dans la base.  
-    Si l'erreur vous indique qu'une certaine personne existe déjà, c'est que vous avez voulu créer une personne dont la combinaison "prénom", "patronyme", "numéro" est déjà présente dans la base.  
-     Solution:  
-     Si vous vouliez effectivement créer une nouvelle personne, revenez en arrière et changez son numéro. Remarquez que la page d'erreur vous a indiqué le premier numéro libre, donc disponible: choisissez celui-là ou un autre. S'il y a plusieurs personnes ayant ce même nom, leur liste est donnée.  
-     Si c'est bien de cette personne-là dont vous vouliez parler, revenez en arrière et changez le "Créer" en "Relier".   
+*   Soit: Erreur
+    La page indiquera l'erreur rencontrée. Revenez alors en arrière et corrigez. Vous pouvez aussi abandonner la modification... en ne faisant rien et en vous contentant de vous remettre à naviguer dans la base.
+    Si l'erreur vous indique qu'une certaine personne existe déjà, c'est que vous avez voulu créer une personne dont la combinaison "prénom", "patronyme", "numéro" est déjà présente dans la base.
+     Solution:
+     Si vous vouliez effectivement créer une nouvelle personne, revenez en arrière et changez son numéro. Remarquez que la page d'erreur vous a indiqué le premier numéro libre, donc disponible: choisissez celui-là ou un autre. S'il y a plusieurs personnes ayant ce même nom, leur liste est donnée.
+     Si c'est bien de cette personne-là dont vous vouliez parler, revenez en arrière et changez le "Créer" en "Relier".
     Si l'erreur vous indique qu'une certaine personne n'existe pas, c'est que vous avez fait "Relier" en regard d'une personne non existante. Peut-être vous-êtes vous trompé sur son numéro? Ou bien vouliez-vous en fait créer une nouvelle personne?
 
-### Supprimer une Famille[¶](#Supprimer-une-Famille)
+### Supprimer une Famille(#Supprimer-une-Famille)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Supprimer/Famille".
 
@@ -2948,7 +2943,7 @@ Si vous faites "Ok", une nouvelle page apparait avec juste le titre "Famille sup
 
 La famille est supprimée de la base: le père, la mère est les enfants s'éparpillent dans la nature. Cependant, aucun d'entre eux n'est supprimé de la base: Le père et la mère ne sont plus mariés, ils n'ont plus ces enfants-là (ils peuvent en avoir d'autres avec d'autres mariages, lesquels persistent), les enfants n'ont plus de parents. Il peut être nécessaire de supprimer aussi les personnes qui sont ainsi devenues isolées.
 
-### Modifier une Personne[¶](#Modifier-une-Personne)
+### Modifier une Personne(#Modifier-une-Personne)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Modifier". Le formulaire sera pré-rempli de toutes les informations individuelles de cette personne.
 
@@ -2968,60 +2963,60 @@ Si, donc, après un "Ok", vous voyez encore un formulaire de modification, c'est
 
 Remarquez bien le sens des différents champs, en particulier l'usage de "nom public", "qualificatif", "alias", etc qui ont chacun des sens bien précis.
 
-*   Prénom et patronyme ont les sens habituels qu'on leur donne. Avec numéro, la personne a une "clé d'accès" unique comme indiqué au début de ce chapitre.  
-    Il est conseillé de mettre le prénom d'usage dans la zone prénom. Les autres prénoms (prénoms complets, autres prénoms possibles, autres orthographes de prénoms, surnoms pour les proches) doivent plutôt aller dans les zones "alias" ou "autre(s) prénom(s)" (voir ci-dessous). Les noms avec numéro des personnes nobles et royales doivent aller plutôt dans la zone "nom public".  
+*   Prénom et patronyme ont les sens habituels qu'on leur donne. Avec numéro, la personne a une "clé d'accès" unique comme indiqué au début de ce chapitre.
+    Il est conseillé de mettre le prénom d'usage dans la zone prénom. Les autres prénoms (prénoms complets, autres prénoms possibles, autres orthographes de prénoms, surnoms pour les proches) doivent plutôt aller dans les zones "alias" ou "autre(s) prénom(s)" (voir ci-dessous). Les noms avec numéro des personnes nobles et royales doivent aller plutôt dans la zone "nom public".
     Ceci parce que le prénom est comptabilisé dans la liste des prénoms. On peut ainsi savoir quel est le prénom le plus fréquent, voir quelles sont les personnes portant le même prénom etc. Les autres sortes de prénoms risqueraient là de se trouver en un seul exemplaire et dépareilleraient l'ensemble.
-*   Nom public est le nom par lequel la personne est la plus connue. Exemple: "Louis XIV" (son prénom étant "Louis" et son patronyme "de Bourbon").  
-    Les personnes ayant un nom public sont accessibles dans la navigation par ce nom.  
+*   Nom public est le nom par lequel la personne est la plus connue. Exemple: "Louis XIV" (son prénom étant "Louis" et son patronyme "de Bourbon").
+    Les personnes ayant un nom public sont accessibles dans la navigation par ce nom.
     S'il y a un nom public, il sera affiché comme titre de sa fiche personnelle, à la place du "prénom patronyme", lesquels sont relégués en plus petit, en dessous.
-*   Image est un fichier ".gif", ".jpg" ou ".png" associé à la personne et qui sera affiché dans sa fiche personnelle. Ce peut être une adresse URL (commençant par "http://...") ou juste un nom de fichier, que le système cherchera dans le répertoire "images", sous-répertoire "base" (où "base" est le nom de la base) au moment de l'affichage.  
-    Si vous ne précisez pas de nom de fichier, il y a un nom par défaut.  
-    Ce nom est constitué: du prénom, d'un point, du numéro, d'un autre point, du nom de famille, tout en minuscules, sans accents et tous les caractères qui ne sont pas des lettres sont convertis en caractère souligné ("_").  
-    Exemple, la personne nommée "Anne-Cécile Dupont de Nemours" aura pour nom de image par défaut:  
+*   Image est un fichier ".gif", ".jpg" ou ".png" associé à la personne et qui sera affiché dans sa fiche personnelle. Ce peut être une adresse URL (commençant par "http://...") ou juste un nom de fichier, que le système cherchera dans le répertoire "images", sous-répertoire "base" (où "base" est le nom de la base) au moment de l'affichage.
+    Si vous ne précisez pas de nom de fichier, il y a un nom par défaut.
+    Ce nom est constitué: du prénom, d'un point, du numéro, d'un autre point, du nom de famille, tout en minuscules, sans accents et tous les caractères qui ne sont pas des lettres sont convertis en caractère souligné ("_").
+    Exemple, la personne nommée "Anne-Cécile Dupont de Nemours" aura pour nom de image par défaut:
 
     <pre>   anne_cecile.0.dupont_de_nemours
     </pre>
 
     GeneWeb cherchera un fichier portant ce nom suivi de ".gif", ".jpg" ou ".png" dans le répertoire des images de la base cité ci-dessus.
-*   Qualificatif est un sobriquet attaché aux personnes célèbres. Ainsi "le Gros" dans "Louis VI le Gros".  
-    Les personnes sont accessibles par ce qualificatif en lieu et place de leur nom de famille. Ainsi "Louis VI le Gros" est accessible par "Louis VI" (nom public), "Louis VI le Gros", "Louis le Gros", "Louis Capet", etc. Notons que "le Gros" n'est néanmoins pas considéré comme un nom de famille en soi.  
-    Il peut y avoir plusieurs qualificatifs: ainsi "Guillaume le Conquérant" est dit aussi "Guillaume le Bâtard". Il y faudra donc une zone "qualificatif" contenant "le Conquérant" et une autre contenant "le Bâtard". D'où l'utilité de "Insérer/Qualificatif".  
+*   Qualificatif est un sobriquet attaché aux personnes célèbres. Ainsi "le Gros" dans "Louis VI le Gros".
+    Les personnes sont accessibles par ce qualificatif en lieu et place de leur nom de famille. Ainsi "Louis VI le Gros" est accessible par "Louis VI" (nom public), "Louis VI le Gros", "Louis le Gros", "Louis Capet", etc. Notons que "le Gros" n'est néanmoins pas considéré comme un nom de famille en soi.
+    Il peut y avoir plusieurs qualificatifs: ainsi "Guillaume le Conquérant" est dit aussi "Guillaume le Bâtard". Il y faudra donc une zone "qualificatif" contenant "le Conquérant" et une autre contenant "le Bâtard". D'où l'utilité de "Insérer/Qualificatif".
     S'il y a un qualificatif, le nom public (ou le prénom s'il n'y a pas de nom public) suivi du qualificatif seront affichés comme titre dans sa fiche personnelle, à la place du "prénom patronyme", qui seront relégués en plus petit en dessous.
-*   Alias est un nom par lequel la personne est connue mais sans que cela lui tienne lieu de prénom alternatif (comme le "nom public" par exemple).  
-    Ainsi "Aurore Dupin" est connue sous le nom "George Sand". De même, "Anne-Marie d'Orléans", fille de "Philippe Ier" et nièce de "Louis XIV" est dite "Mademoiselle de Valois".  
-    Notons que l'alias forme un tout: il n'est pas question d'accepter des combinaisons telles que "George Dupin" ou "Aurore Sand", "Anne-Marie de Valois" ou "Mademoiselle d'Orléans".  
+*   Alias est un nom par lequel la personne est connue mais sans que cela lui tienne lieu de prénom alternatif (comme le "nom public" par exemple).
+    Ainsi "Aurore Dupin" est connue sous le nom "George Sand". De même, "Anne-Marie d'Orléans", fille de "Philippe Ier" et nièce de "Louis XIV" est dite "Mademoiselle de Valois".
+    Notons que l'alias forme un tout: il n'est pas question d'accepter des combinaisons telles que "George Dupin" ou "Aurore Sand", "Anne-Marie de Valois" ou "Mademoiselle d'Orléans".
     S'il y a un ou plusieurs alias, ils sont affichés en lettres grasses en dessous du titre, mais en plus petit.
 *   Prénom alias peut avoir plusieurs usages:
     *   Ce peut être les prénoms complets de l'état civil.
     *   Ce peut être les petits noms utilisés parmi les proches. Ainsi "Bobby" à la place de "Robert".
-    *   Ce peut-être un autre prénom ou le même prénom avec une orthographe différente, dans le cas de personnes très anciennes dont on n'est pas sûr du prénom, ou dont le prénom a été ecrit differemment selon les sources.   
-        Il peut y avoir plusieurs "prénom alias".  
-        Les "autres prénoms" peuvent être utilisés en lieu et place du prénom dans les requêtes, mais ne sont pas considérés comme des prénoms en soi, c'est-à-dire qu'ils ne sont pas comptabilisés dans les listes par prénoms.  
+    *   Ce peut-être un autre prénom ou le même prénom avec une orthographe différente, dans le cas de personnes très anciennes dont on n'est pas sûr du prénom, ou dont le prénom a été ecrit differemment selon les sources.
+        Il peut y avoir plusieurs "prénom alias".
+        Les "autres prénoms" peuvent être utilisés en lieu et place du prénom dans les requêtes, mais ne sont pas considérés comme des prénoms en soi, c'est-à-dire qu'ils ne sont pas comptabilisés dans les listes par prénoms.
         S'il y a des "autres prénoms", ils sont affichés dans la fiche personnelle, en petites lettres sous le titre.
 *   Nom alias peut servir de patronyme alternatif, si on veut mettre une autre version du patronyme, par exemple, avec une autre orthographe. Son usage n'est pas fréquent.
 *   Naissance permet d'indiquer dates et lieux de naissance et de baptême. Il ne présente pas de problème particulier.
-*   Décès permet d'indiquer les informations sur le décès. Pas de problème particulier à part la notion de "choix automatique" que nous allons expliciter.  
-    Le "choix automatique" est présent quand la selection du premier menu de la zone "décès" affiche un "-". Il indique qu'on ne sait pas si cette personne est décédée ou non.  
-    Dans ce cas, si vous n'indiquez pas de date ni de lieu de décès, le système choisira pour vous le fait que la personne est décédée ou non en fonction de sa date de naissance: si elle a moins de 80 ans, il décidera "non décédé", entre 81 et 120 ans, il décidera "ne sais pas", et à plus de 120 ans, il décidera "décédé".  
-    Si ce choix automatique ne correspond pas, vous pouvez sélectionner vous-même le bon cas dans ce premier menu, à la place du "-" affiché.  
+*   Décès permet d'indiquer les informations sur le décès. Pas de problème particulier à part la notion de "choix automatique" que nous allons expliciter.
+    Le "choix automatique" est présent quand la selection du premier menu de la zone "décès" affiche un "-". Il indique qu'on ne sait pas si cette personne est décédée ou non.
+    Dans ce cas, si vous n'indiquez pas de date ni de lieu de décès, le système choisira pour vous le fait que la personne est décédée ou non en fonction de sa date de naissance: si elle a moins de 80 ans, il décidera "non décédé", entre 81 et 120 ans, il décidera "ne sais pas", et à plus de 120 ans, il décidera "décédé".
+    Si ce choix automatique ne correspond pas, vous pouvez sélectionner vous-même le bon cas dans ce premier menu, à la place du "-" affiché.
     Remarquez que les personnes dont le décès est "ne sais pas" ne verront pas leur âge calculé dans leur page personnelle ni dans les anniversaires. Donc si une personne a entre 80 et 120 ans et n'est pas décédée, sélectionnez "non décédé".
 *   Occupation contient la profession. Si vous voulez mettre un titre de noblesse, utilisez plutôt les champs "titre", qui suivent.
-*   Titres contient les titres de noblesse. Il peut y en avoir plusieurs. Pour avoir un formulaire avec d'autres places pour les titres, cliquez sur un ou plusieurs "Insérer/Titre", allez en bas du formulaire et faites "Ok".  
-    Les titres sont décomposés en deux parties: le titre lui-même et le lieu. Le titre lui-même contient la dénomination: "comte", "duc", "roi", etc. Le lieu contient le complément: "d'Anjou", "de Bourgogne", "de France", et. etc.  
-    Notez la particule: à l'affichage, on verra une combinaison de la dénomination et du lieu: "comte d'Anjou", "duc de Bourgogne", "roi de France" qui seront des zones cliquables, permettant de voir toutes les personnes de la base ayant ce titre.  
-    Mais la séparation entre ces notions permettra de sélectionner, par exemple tous les "comte", tous les "duc", tous les "roi", et inversement, tous les titres finissant par "d'Anjou", "de Bourgogne", "de France", etc.  
-    Le champ "nom" permet de mettre un nom public associé au titre. Ainsi "Charles Quint" s'appelle "Charles Ier" en tant que "roi d'Espagne", "Charles IV" en tant que "roi de Sicile", etc.  
-    Le champ "N-ième" est utilisé pour les titres dénommés avec leur numéro. Exemple: pour le "3ème comte de Warwick", on pourra mettre "3". Ne pas confondre avec "Louis XIV" dont le numéro indique que c'est le 14ème "Louis" de la lignée, et non pas le 14ème "roi de France".  
-    Le bouton "Titre principal" permet d'indiquer, quand on affiche cette personne de façon simplifiée (dans la page de son épouse, par exemple, ou dans celles de ses enfants), quel titre doit être affiché. Cela n'a d'importance que s'il y en a plusieurs.  
-    Les deux champs suivants donnent les dates de début et de fin de règne.  
+*   Titres contient les titres de noblesse. Il peut y en avoir plusieurs. Pour avoir un formulaire avec d'autres places pour les titres, cliquez sur un ou plusieurs "Insérer/Titre", allez en bas du formulaire et faites "Ok".
+    Les titres sont décomposés en deux parties: le titre lui-même et le lieu. Le titre lui-même contient la dénomination: "comte", "duc", "roi", etc. Le lieu contient le complément: "d'Anjou", "de Bourgogne", "de France", et. etc.
+    Notez la particule: à l'affichage, on verra une combinaison de la dénomination et du lieu: "comte d'Anjou", "duc de Bourgogne", "roi de France" qui seront des zones cliquables, permettant de voir toutes les personnes de la base ayant ce titre.
+    Mais la séparation entre ces notions permettra de sélectionner, par exemple tous les "comte", tous les "duc", tous les "roi", et inversement, tous les titres finissant par "d'Anjou", "de Bourgogne", "de France", etc.
+    Le champ "nom" permet de mettre un nom public associé au titre. Ainsi "Charles Quint" s'appelle "Charles Ier" en tant que "roi d'Espagne", "Charles IV" en tant que "roi de Sicile", etc.
+    Le champ "N-ième" est utilisé pour les titres dénommés avec leur numéro. Exemple: pour le "3ème comte de Warwick", on pourra mettre "3". Ne pas confondre avec "Louis XIV" dont le numéro indique que c'est le 14ème "Louis" de la lignée, et non pas le 14ème "roi de France".
+    Le bouton "Titre principal" permet d'indiquer, quand on affiche cette personne de façon simplifiée (dans la page de son épouse, par exemple, ou dans celles de ses enfants), quel titre doit être affiché. Cela n'a d'importance que s'il y en a plusieurs.
+    Les deux champs suivants donnent les dates de début et de fin de règne.
     Pour supprimer un titre, il suffit d'effacer le contenu du premier champ "Titre".
 *   Accès permet de préciser l'accès aux informations personnelles. Ceci s'applique aux personnes "actuelles", c'est-à-dire dont les dates (naissance, décès, etc.) sont inférieures à 100 ans:
     *   Par défaut, les personnes ayant un titre de noblesse ou dont un des parents a un titre de noblesse sont considérées comme des personnes "publiques" et leurs informations personnelles sont toujours affichées.
     *   Si on sélectionne "public", les informations personnelles sont toujours affichées, que la personne ait des titres de noblesse ou non.
-    *   Si on sélectionne "privé", les informations personnelles ne sont pas affichées, même si la personne a des titres de noblesse.   
+    *   Si on sélectionne "privé", les informations personnelles ne sont pas affichées, même si la personne a des titres de noblesse.
         Par l'entrée "magicien" ou "amis" (par mots de passe), les informations personnelles sont toujours affichées.
 *   Notes contient les notes sur la personne. Á l'affichage, le texte sera affiché en continu, même si vous mettez des sauts de ligne. Pour qu'il y ait un passage à la ligne, mettez "<br>" là où vous voulez des sauts de ligne.
-*   Sources permet de noter des informations courtes sur l'origine de vos informations: un nom, un sigle, un titre de livre, un code à vous. Vous saurez ainsi d'où vous tenez vos informations.  
+*   Sources permet de noter des informations courtes sur l'origine de vos informations: un nom, un sigle, un titre de livre, un code à vous. Vous saurez ainsi d'où vous tenez vos informations.
     Il n'est pas prévu pour des informations longues, style "recopie du document trouvé à la mairie": il faudra pour cela utiliser plutôt le champ "Notes" ci-dessus.
 
 **Validation**
@@ -3032,16 +3027,16 @@ Remarquez bien aussi, comme il est dit plus haut, que si vous avez sélectionné
 
 Quand la validation est vraiment effectuée, vous devez voir apparaître une nouvelle page, dont le titre sera:
 
-*   Soit: Personne modifiée  
-    Vous devez y voir le nom de la personne sur laquelle vous allez pouvoir cliquer.  
-    Vous y verrez peut-être également des remarques. Elles concernent des incohérences de dates. La modification sera faite tout de même, mais il est préférable de les corriger.  
+*   Soit: Personne modifiée
+    Vous devez y voir le nom de la personne sur laquelle vous allez pouvoir cliquer.
+    Vous y verrez peut-être également des remarques. Elles concernent des incohérences de dates. La modification sera faite tout de même, mais il est préférable de les corriger.
     En cliquant sur la personne, vous verrez apparaître sa fiche personnelle. Mais votre mise à jour ne sera pas forcément visible. Les navigateurs Web conservent fréquemment en mémoire les pages déjà vues, et vous donneront probablement l'ancienne version. Faites alors "recharger la page" dans votre navigateur pour voir réellement vos modifications.
-*   Soit: Erreur  
-    La page indiquera l'erreur rencontrée. Revenez alors en arrière et corrigez. Vous pouvez aussi abandonner la modification... en ne faisant rien et en vous contentant de vous remettre à naviguer dans la base.  
-    Si l'erreur vous indique que la personne existe déjà, c'est que vous avez modifié le prénom, le patronyme ou le numéro (vous avez parfaitement le droit de le faire), mais que votre nouveau choix entre en conflit avec une autre personne de la base.  
+*   Soit: Erreur
+    La page indiquera l'erreur rencontrée. Revenez alors en arrière et corrigez. Vous pouvez aussi abandonner la modification... en ne faisant rien et en vous contentant de vous remettre à naviguer dans la base.
+    Si l'erreur vous indique que la personne existe déjà, c'est que vous avez modifié le prénom, le patronyme ou le numéro (vous avez parfaitement le droit de le faire), mais que votre nouveau choix entre en conflit avec une autre personne de la base.
     Solution: revenez en arrière et changez le numéro. Remarquez que la page d'erreur vous a indiqué le premier numéro libre, donc disponible. Vous pouvez choisir celui-là ou un autre. S'il y a plusieurs personnes ayant ce même nom, leur liste est donnée.
 
-### Supprimer une Personne[¶](#Supprimer-une-Personne)
+### Supprimer une Personne(#Supprimer-une-Personne)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Supprimer".
 
@@ -3053,7 +3048,7 @@ La personne n'est en fait pas tout à fait supprimée. Ses informations personne
 
 Mais il subsiste toujours une "entité personne" reliée à son éventuel conjoint et à ses éventuels enfants.
 
-### Envoyer une Image[¶](#Envoyer-une-Image)
+### Envoyer une Image(#Envoyer-une-Image)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Envoyer image", à condition que le propriétaire de la base en ait donné l'autorisation, et que le champ "image" de la personne soit vide.
 
@@ -3061,13 +3056,13 @@ Il s'agit d'envoyer un fichier "gif", "jpeg" ou "png" qui sera associé à la pe
 
 Note: si le champ "Image" de la personne n'est pas vide, vous n'aurez pas accès à "envoyer image". Si vous voulez le faire, faites "Mise à jour" et "Modifier personne" et effacez le contenu du champ "image".
 
-### Supprimer une Image[¶](#Supprimer-une-Image)
+### Supprimer une Image(#Supprimer-une-Image)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Supprimer image", à condition que le propriétaire de la base en ait donné l'autorisation.
 
 Si vous cliquez sur "Ok", la image associée à la personne est supprimée.
 
-### Changer les noms des enfants[¶](#Changer-les-noms-des-enfants)
+### Changer les noms des enfants(#Changer-les-noms-des-enfants)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Changer noms des enfants".
 
@@ -3079,7 +3074,7 @@ Cela peut être commode pour changer le nom de famille de toute une branche: on 
 
 On peut s'en servir aussi pour corriger le prénom d'un enfant d'une famille. Mais si c'est juste pour un enfant, cela peut se faire simplement avec "modifier personne".
 
-### Raccourcis dans les dates[¶](#Raccourcis-dans-les-dates)
+### Raccourcis dans les dates(#Raccourcis-dans-les-dates)
 
 Dans les formulaires "famille", il est possible d'ajouter directement des dates de naissance et de décès pour les personnes créées. Cela permet d'aller plus vite quand on ajoute ces personnes. Vous disposez également des raccourcis suivants concernant la précision des dates :
 
@@ -3094,7 +3089,7 @@ Et pour l'année de la date dans la zone "décès" :
 *   "+" tout seul signifie: "décédé" (on ne sait pas quand)
 *   "-" tout seul signifie: "vivant"
 
-## Comment fusionner deux personnes[¶](#Comment-fusionner-deux-personnes)
+## Comment fusionner deux personnes(#Comment-fusionner-deux-personnes)
 
 Cette section décrit le moyen de fusionner deux personnes dans une base de données, dans le cas où vous auriez mis deux fois la même personne.
 
@@ -3134,13 +3129,13 @@ Remarquez que dans les formulaires de fusion de personnes ou de familles, les pe
 
 Notez également que vous pouvez vous arrêter à tout moment: votre base reste cohérente et les fusions que vous avez déjà faites sont enregistrées. Vous pouvez redemander plus tard la fusion de vos deux personnes du début, cela continuera la fusion là où vous l'avez laissée.
 
-## Comment fusionner deux familles[¶](#Comment-fusionner-deux-familles)
+## Comment fusionner deux familles(#Comment-fusionner-deux-familles)
 
 Pour fusionner deux familles, fusionnez d'abord les pères (s'ils sont différents) et les mères (si elles sont différentes) en suivant les directives de la section précédente.
 
 Ensuite, à partir de la page du père ou de la mère, faites "Mise à jour". Si les deux familles sont contiguës, vous verrez qu'il y a un "Fusionner" entre les deux. Cliquez dessus. Si elles ne sont pas contiguës, utilisez "Intervertir" autant de fois que nécessaire.
 
-## Langues avec déclinaisons[¶](#Langues-avec-déclinaisons)
+## Langues avec déclinaisons(#Langues-avec-déclinaisons)
 
 Certaines langues ont des déclinaisons, c'est à dire que les noms propres et les noms communs s'écrivent différemment suivant la place qu'ils ont dans la phrase. C'est le cas du tchèque, une des langues fournies par GeneWeb.
 
@@ -3158,7 +3153,7 @@ se traduisent en tchèque par:
 
 Le prénom tchèque "Vladana" a donc plusieurs formes: "Vladana" est le nominatif, "Vladanu" l'accusatif, "Vladany" le génitif.
 
-### Entrée des données[¶](#Entrée-des-données)
+### Entrée des données(#Entrée-des-données)
 
 Dans le lexique de la langue et dans les données, les cas sont indiqués par une lettre entourée de deux ":".
 
@@ -3182,7 +3177,7 @@ La forme avec '-' peut s'utiliser pour "Vladana":
 <pre>Vladana:a:-u:g:-y
 </pre>
 
-### Affichage, documentation[¶](#Affichage-documentation)
+### Affichage, documentation(#Affichage-documentation)
 
 À l'affichage, seul le nominatif est habituellement visible. Les autres formes ne seront utilisées que si les expressions de la langue les demandent.
 
@@ -3198,65 +3193,65 @@ Note: dans la "clé" d'une personne, toutes les voyelles accentuées sont consid
 
 <a name="Fr_Exploit"></a>
 
-# <a name="Fr_Exploit">Fr Exploitation  
-h2\. Mots de passe</a>[¶](#Fr-Exploitationh2-Mots-de-passe)
+# <a name="Fr_Exploit">Fr Exploitation
+h2\. Mots de passe</a>(#Fr-Exploitationh2-Mots-de-passe)
 
-Pour chaque base, il y a 3 niveaux d'accès :`  
--l'accès **public**, ou accès par défaut  
--l'accès **ami**, qui permet de voir toutes les fiches, même celles des contemporains  
+Pour chaque base, il y a 3 niveaux d'accès :`
+-l'accès **public**, ou accès par défaut
+-l'accès **ami**, qui permet de voir toutes les fiches, même celles des contemporains
 -l'accès **magicien** qui permet de modifier, ajouter, supprimer des fiches
 
-Dans GeneaNet, ces niveaux d'accès sont gérés par l'interface GeneaNet.  
+Dans GeneaNet, ces niveaux d'accès sont gérés par l'interface GeneaNet.
 Dans un hébergement banalisé, c'est l'administrateur du site qui gère ces accès, en modifiant le fichier _mabase_.gwf, et en créant les fichiers complémentaires
 
 Les mots de passe associés aux niveaux **ami** et **magicien** peuvent être uniques ou personnalisés.
 
-### Mots de passe uniques[¶](#Mots-de-passe-uniques)
+### Mots de passe uniques(#Mots-de-passe-uniques)
 
 Un mot de passe unique est indiqué directement dans le fichier _mabase_.gwf
 
 1.  Friend can see all dates
 2.  Choose a password or leave it empty
-3.  Form: "user_id:password" or just "password"   
+3.  Form: "user_id:password" or just "password"
     friend_passwd=
 
 1.  Wizard can see all dates and update the base
 2.  Choose a password or leave it empty
-3.  Form: "user_id:password" or just "password"   
+3.  Form: "user_id:password" or just "password"
     wizard_passwd=
 
-### Mots de passe personnalisés[¶](#Mots-de-passe-personnalisés)
+### Mots de passe personnalisés(#Mots-de-passe-personnalisés)
 
 Une liste de mots de passe personnalisés est indiqué par le nom du fichier contenant la liste dans le fichier _mabase_.gwf
 
 1.  Alternative way for friend entry: authorization file.
-2.  The file must hold lines of the form "user:password".  
+2.  The file must hold lines of the form "user:password".
     friend_passwd_file=
 
 1.  Alternative way for wizard entry: authorization file.
 2.  The file must hold lines of the form either:
 3.  user:password
 4.  user:password:comment
-5.  user:password:complete name:comment  
+5.  user:password:complete name:comment
     wizard_passwd_file=
 
-Dans la liste des mots de passe de magiciens, le _complete name_ est affiché sur la page des magiciens de la base, qui est triée dans l'ordre alphabétique.  
+Dans la liste des mots de passe de magiciens, le _complete name_ est affiché sur la page des magiciens de la base, qui est triée dans l'ordre alphabétique.
 La position du caractère * / * sert à préciser l'argument du tri.
 
 * * *
 
 <a name="Fr_Geneweb"></a>
 
-# <a name="Fr_Geneweb">Présentation du logiciel</a>[¶](#Présentation-du-logiciel)
+# <a name="Fr_Geneweb">Présentation du logiciel</a>(#Présentation-du-logiciel)
 
 ![](http://opensource.geneanet.org/attachments/35/logo_main.png)
 
 GeneWeb est un logiciel de généalogie doté d’une interface Web, utilisable aussi bien sur un ordinateur non connecté au réseau qu’en service Web. La version courante est la version 6.05.
 
-<div id="resize_picture">  
+<div id="resize_picture">
 Quelques captures d’écran :![](http://opensource.geneanet.org/attachments/91/welcome.jpg)![](http://opensource.geneanet.org/attachments/92/perso.jpg)</div>
 
-## Historique[¶](#Historique)
+## Historique(#Historique)
 
 GeneWeb est un logiciel de généalogie doté d’une interface Web, utilisable aussi bien sur un ordinateur non connecté au réseau qu’en service Web.
 
@@ -3264,7 +3259,7 @@ Initialement conçu en 1998 par **Daniel de Rauglaudre** ([http://cristal.inria.
 
 Retrouvez l’ensemble des contributeurs sur notre page [crédits](#crédits)
 
-## Présentation[¶](#Présentation)
+## Présentation(#Présentation)
 
 Les points forts de GeneWeb sont les suivants :
 
@@ -3281,7 +3276,7 @@ Les points forts de GeneWeb sont les suivants :
 
 Si vous avez installé GeneWeb sur votre ordinateur, ou si vous voulez savoir « comment ça marche », voyez le [mode d’emploi](#mode d’emploi).
 
-## Interface Web[¶](#Interface-Web)
+## Interface Web(#Interface-Web)
 
 L’interface se fait par n’importe quel navigateur Web : Mozilla Firefox, Google Chrome, Internet Explorer, etc.
 
@@ -3292,7 +3287,7 @@ Vous pouvez utiliser GeneWeb de deux façons :
 *   **Logiciel de généalogie classique**, sans être connecté sur aucun réseau. Vous avez juste besoin d’un navigateur, et vous n’avez besoin d’aucune installation spéciale.
 *   **Service Web**, si votre ordinateur est sur le réseau Internet. Vous pouvez alors rendre visible l’accès à vos données au monde extérieur, et les gens le consulteront comme n’importe quel service Web. Vous pourrez mettre un lien vers ce service dans votre page personnelle. Le plus simple reste néanmoins d’utiliser un site tel que [http://www.geneanet.org](http://www.geneanet.org) proposant l’hébergement d’arbre au format GeneWeb
 
-## Calculs de parenté et de consanguinité[¶](#Calculs-de-parenté-et-de-consanguinité)
+## Calculs de parenté et de consanguinité(#Calculs-de-parenté-et-de-consanguinité)
 
 Le programme est spécialisé dans le calcul de parenté et de consanguinité.
 
@@ -3306,14 +3301,14 @@ Il est ainsi possible de comprendre les problèmes de consanguinité connus de p
 
 Il y a peu de logiciels sachant faire ce genre de calcul. Il suppose la manipulation de nombres gigantesques et des méthodes de calcul spécifiques et très efficaces.
 
-## Polyglotte[¶](#Polyglotte)
+## Polyglotte(#Polyglotte)
 
-GeneWeb parle plusieurs langues. Il peut afficher des pages en allemand, anglais, danois, espagnol, finnois, français, italien, néerlandais, suédois.   
+GeneWeb parle plusieurs langues. Il peut afficher des pages en allemand, anglais, danois, espagnol, finnois, français, italien, néerlandais, suédois.
 Bien sûr, vos données ne sont pas traduites et resteront dans la langue que vous utiliserez, mais l’affichage des en-têtes, des dates, etc. se fera dans la langue choisie.
 
 Vous pouvez même traduire le logiciel dans la langue de votre choix ! En outre, si la traduction de tel ou tel terme ne vous plait pas, il vous est tout à fait possible de la changer.
 
-## Correction d’orthographe[¶](#Correction-d’orthographe)
+## Correction d’orthographe(#Correction-d’orthographe)
 
 Pour accéder à une fiche personnelle, on peut taper son prénom et son nom dans la page d’accueil. Vous avez le droit de vous tromper, dans une certaine mesure : GeneWeb va trouver votre personne, ou éventuellement vous en proposer plusieurs.
 
@@ -3329,11 +3324,11 @@ Il est possible de chercher une femme par son nom de jeune fille ou par son nom 
 
 S’il y a des titres de noblesse, on peut substituer le nom de famille par le lieu d’un titre de la personne ou de ses parents. Ainsi, Juan Carlos, roi d’Espagne peut être accédé par Juan Carlos d’Espagne
 
-## Titres de noblesse[¶](#Titres-de-noblesse)
+## Titres de noblesse(#Titres-de-noblesse)
 
 Il est possible d’attribuer un ou plusieurs titres de noblesse aux personnes qui en ont, avec les dates de début et de fin. On peut alors faire une sélection par titre et avoir ainsi tous les rois de France dans l’ordre chronologique, etc.
 
-## Mise à jour et protection des informations[¶](#Mise-à-jour-et-protection-des-informations)
+## Mise à jour et protection des informations(#Mise-à-jour-et-protection-des-informations)
 
 La mise à jour des informations (ajout, modification, suppression des personnes et des familles) peut se faire sous votre navigateur, comme le reste.
 
@@ -3345,7 +3340,7 @@ D’autre part, vous voulez peut-être que les informations personnelles des per
 
 Ce second mot de passe, vous le communiquerez aux personnes dont vous estimez qu’elles peuvent connaître les informations personnelles, sans pour autant leur donner le droit de faire des modifications.
 
-## Personnalisation[¶](#Personnalisation)
+## Personnalisation(#Personnalisation)
 
 Il est possible de personnaliser la page d’accueil et les autres pages, en changeant la couleur ou le motif de fond, les couleurs des polices et la langue par défaut.
 
@@ -3353,7 +3348,7 @@ Vous pouvez aussi fabriquer des pages secondaires contenant des informations par
 
 Pour avoir plus d’informations, consultez le chapitre « [Personnaliser la mise en page (template et mise en page)](#Personnaliser la mise en page (template et mise en page)) »
 
-## Gadgets : anniversaires, dernières naissances, etc.[¶](#Gadgets -anniversaires-dernières-naissances-etc)
+## Gadgets : anniversaires, dernières naissances, etc.(#Gadgets -anniversaires-dernières-naissances-etc)
 
 GeneWeb propose l’affichage des anniversaires du jour et des deux jours à venir, les dix dernières naissances, et les dix derniers décès.
 
@@ -3361,13 +3356,13 @@ Ces indications ne sont affichées que si l’éventuel mot de passe protégeant
 
 Il est possible d’afficher des images dans les fiches personnelles.
 
-## Importation et exportation de fichiers GEDCOM[¶](#Importation-et-exportation-de-fichiers-GEDCOM)
+## Importation et exportation de fichiers GEDCOM(#Importation-et-exportation-de-fichiers-GEDCOM)
 
 Un programme spécifique permet la fabrication d’une base GeneWeb à partir d’un fichier GEDCOM. Quelques options permettent d’ajuster les paramètres.
 
 Inversement, on peut recréer un fichier GEDCOM à partir d’une base GeneWeb.
 
-## Rien ne vaut un exemple[¶](#Rien-ne-vaut-un-exemple)
+## Rien ne vaut un exemple(#Rien-ne-vaut-un-exemple)
 
 Le plus simple reste encore de tester !
 
@@ -3380,7 +3375,7 @@ Le plus simple reste encore de tester !
 
 <a name="Fr_Gwformat"></a>
 
-# <a name="Fr_Gwformat">Le format GW</a>[¶](#Le-format-GW)
+# <a name="Fr_Gwformat">Le format GW</a>(#Le-format-GW)
 
 Le format GW est celui d'un fichier texte qui peut être affiché par GeneWeb en utilisant la commande **gwu**. Il contient toutes les informations d'une base de données GeneWeb de façon que celles-ci puissent aisément être traitées par d'autres programmes, ou modifiées manuellement dans son éditeur de texte favori. Vous pouvez alors reconstruire une base de données en utilisant la commande **gwc**. Le format GW permet aussi de faire facilement des sauvegardes de votre base de données, d'échanger ces données avec d'autres programmes, etc.
 
@@ -3396,7 +3391,7 @@ Le format GW est celui d'un fichier texte qui peut être affiché par GeneWeb en
 
 Ce chapitre a été écrit en anglais par Yann Corno. Traduction française de Melchior de Contades.
 
-## 1\. Guide des styles[¶](#1-Guide-des-styles)
+## 1\. Guide des styles(#1-Guide-des-styles)
 
 *   Le texte devant apparaître 'tel quel' est écrit en caractères **gras**.
 *   Les mots en **_italique_** seront remplacés par leur valeur actuelle. La première lettre de ces noms est une majuscule, e.g. **_HusbandLastName_**
@@ -3413,7 +3408,7 @@ produit les lignes suivantes valides:
 fam CORNO Alain.1 +25/11/1728 #mp Ile-aux-Moines CAUZIC Marie
 </pre>
 
-## 2\. Dates[¶](#2-Dates)
+## 2\. Dates(#2-Dates)
 
 Les formats de dates sont les suivants: dd/mm/yyyy, yyyy, mm/yyyy. Dans certains cas, si vous devez donner une date mais que vous ne la connaissiez pas, entrez seulement 0.
 
@@ -3499,28 +3494,28 @@ Les modificateurs de date utilisent des caractères spéciaux pour préfixes, af
 
 Le calendrier est de type Grégorien par défaut. Pour le type Julien, ajoutez "J" à la date, "F" pour le type Français Républicain, et "H" pour l'Hébreu. Exemple : 10/9/5750H
 
-Pour obtenir une date en texte simple, mettez le chiffre 0 et placez des parenthèses de cette façon :  
+Pour obtenir une date en texte simple, mettez le chiffre 0 et placez des parenthèses de cette façon :
 
 <pre>0(5_Mai_1990)
 </pre>
 
-## 3\. Chaînes de caractères[¶](#3-Chaînes-de-caractères)
+## 3\. Chaînes de caractères(#3-Chaînes-de-caractères)
 
 Les espaces dans les chaînes de caractères sont remplacés par des '_' soulignements (sauf dans les notes et dans certains commentaires) : Marie_Julienne
 
 Les capitales ASCII correspondent à la norme iso-8859-1.
 
-## 4\. Référencement des individus[¶](#4-Référencement-des-individus)
+## 4\. Référencement des individus(#4-Référencement-des-individus)
 
 Une même personne peut être référencée plusieurs fois dans un fichier; en tant que parent, ou enfant, ou encore dans une note. Nom de famille, Prénom et numéro (si il existe) doivent correspondre exactement, sans cela le programme ne pourra pas déterminer un même individu et lier ses références ensemble.
 
-## 5\. Principale structure : la Famille[¶](#5-Principale-structure-la-Famille)
+## 5\. Principale structure : la Famille(#5-Principale-structure-la-Famille)
 
 Le format du fichier est basé sur les **Familles**. Une famille comprend l'époux et sa femme, et liste les enfants. L'information personnelle (DoB, etc.) est située au niveau enfant. Si un individu n'a aucun parent, ses informations personnelles sont alors inséréees directement après son nom dans la rubrique famille.
 
 En conséquence, il faut bien noter que les personnes considérées "isolées" dans la base de données GeneWeb **ne** seront **pas** exportées dans le fichier GW. C'est aussi de cette façon que les individus supprimés de la base sont effacés lors d'une séquence **gwu/gwc**: ils ne sont tout simplement pas exportés.
 
-1er cas: L'époux et sa femme sont tous les deux listés quelquepart en tant qu'enfants d'une famille parente.  
+1er cas: L'époux et sa femme sont tous les deux listés quelquepart en tant qu'enfants d'une famille parente.
 
 <pre>fam HusbandLastName FirstName[.Number] +[WeddingDate] [#sep | - DivorceDate] [#nm | #eng] [#mp WeddingPlace] [#ms WeddingSource] WifeLastName FirstName[.Number]
 [src Family source]
@@ -3537,28 +3532,28 @@ end
 *   Les étiquettes **src**, **comm** et **wit** suivent sur des lignes séparées, après l'étiquette **fam**. Ils sont optionnels.
 *   Si le sexe de l'enfant n'est pas connu, ne mettez rien (pas de 'h' ni de 'f') après le '-' tiret.
 
-Si une famille n'a pas d'enfants, vous pouvez sauter toute la séquence des étiquettes **beg/end** :  
+Si une famille n'a pas d'enfants, vous pouvez sauter toute la séquence des étiquettes **beg/end** :
 
 <pre>fam HEYDENREICH Gaspard +1719 TRESCH Rosine_Catherine
 </pre>
 
 2ème cas : L'époux ou sa femme ne sont listés nulle part en tant qu'enfants d'une autre famille. Entrez simplement leurs informations personnelles, comme vous le feriez pour un enfant. Voir la section Informations sur la personne ci-dessous pour plus de détails sur [les informations personnelles](#les informations personnelles).
 
-Exemple : John Corno (o 1935 at Soisy, +1997) L'information est directement mise dans la rubrique famille, car cette personne n'est listée nulle part ailleurs:  
+Exemple : John Corno (o 1935 at Soisy, +1997) L'information est directement mise dans la rubrique famille, car cette personne n'est listée nulle part ailleurs:
 
 <pre>fam Corno John 1935 #bp Soisy 1997 + Rempp Zabeth
 </pre>
 
-Si vous ne possédez réellement aucune autre information que son nom sur une personne, ajoutez alors le chiffre 0 à son nom, ce qui servira comme une DoB nulle et comme l'indicateur que cette personne ne figure nulle part ailleurs :  
+Si vous ne possédez réellement aucune autre information que son nom sur une personne, ajoutez alors le chiffre 0 à son nom, ce qui servira comme une DoB nulle et comme l'indicateur que cette personne ne figure nulle part ailleurs :
 
 <pre>fam Diemer Patrick 0 + Heidenreich Sylvie 0
 </pre>
 
-## 6\. Informations sur la personne[¶](#6-Informations-sur-la-personne)
+## 6\. Informations sur la personne(#6-Informations-sur-la-personne)
 
 Les informations sur la personne peuvent figurer aussi bien sur la rubrique enfant dans une famille, ou dans la rubrique famille si la personne n'est pas mentionnée en tant qu'enfant quelquepart ailleurs.
 
-Le strict minimum d'informations pour un parent sont ses patronyme et prénom(s), avec le chiffre 0 comme Date de Naissance (DoB) :  
+Le strict minimum d'informations pour un parent sont ses patronyme et prénom(s), avec le chiffre 0 comme Date de Naissance (DoB) :
 
 <pre>Corno Yann 0
 </pre>
@@ -3567,12 +3562,12 @@ Pour un enfant, la DoB n'est pas obligatoire (le nom de famille peut aussi être
 
 Pour résumer, la DoB (Date de naissance) est seulement obligatoire si la personne est un Parent, ou si la personne a une date de décès (DoD). Dans ce dernier cas, si la DoB est inconnue, attribuez lui simplement le chiffre 0.
 
-Exemple : Maurice, DoB inconnue, décédé en 1935 à Caen :  
+Exemple : Maurice, DoB inconnue, décédé en 1935 à Caen :
 
 <pre>Corno Maurice 0 1935 #dp Caen
 </pre>
 
-Le format complet pour une personne suit ci-dessous :  
+Le format complet pour une personne suit ci-dessous :
 
 <pre>LastName FirstName [{FirstNameAlias}] [#salias SurnameAlias] [(PublicName)] [#image ImageFilePath] [#nick Qualifier] [#alias Alias] [Titles (see Title section)] [#apubl | #apriv] [#occu Occupation] [#src PersonSource] DateOfBirth [#bs BirthSource] [#bp PlaceOfBirth] [!BaptizeDate] [#pp BaptizePlace] [#ps BaptizeSource] [DateOfDeath] [#dp PlaceOfDeath] [#ds DeathSource] [#buri | #crem [BurialDate]] [#rp BurialPlace] [#rs BurialSource]
 </pre>
@@ -3645,9 +3640,9 @@ Pour spécifier différentes catégories de décès, utilisez ces caractères sp
 
 Utilisez l'étiquette **#buri** pour spécifier l'enterrement d'une personne, ou **#crem** pour une crémation. La date correspondante est optionnelle.
 
-## 7\. Titres[¶](#7-Titres)
+## 7\. Titres(#7-Titres)
 
-Bien que les titres apparaissent simplement comme une autre étiquette dans la rubrique Personne, ils sont décrits séparément dans cette section pour une meilleure compréhension. les Titres sont inclus entre crochets **[]** (Ooops, désolé de se servir de crochets en tant que descripteur de format...). Si il y en a plusieurs, ils sont simplement ajoutés les uns après les autres, en répétant les paires de crochets.  
+Bien que les titres apparaissent simplement comme une autre étiquette dans la rubrique Personne, ils sont décrits séparément dans cette section pour une meilleure compréhension. les Titres sont inclus entre crochets **[]** (Ooops, désolé de se servir de crochets en tant que descripteur de format...). Si il y en a plusieurs, ils sont simplement ajoutés les uns après les autres, en répétant les paires de crochets.
 
 <pre>[ TitleName:Title:TitlePlace:StartDate:EndDate:Nth]
 </pre>
@@ -3655,9 +3650,9 @@ Bien que les titres apparaissent simplement comme une autre étiquette dans la r
 *   Chaque item est séparé par un caractère ':'. Si l'information correspondante n'est pas disponible, laisser l'item vide.
 *   Le titre principal est entré en utilisant le signe '*' pour le Nom du Titre.
 
-## 8\. Notes[¶](#8-Notes)
+## 8\. Notes(#8-Notes)
 
-Les notes sont stockées séparémment dans le fichier, entre les marqueurs **notes** et **end notes** :  
+Les notes sont stockées séparémment dans le fichier, entre les marqueurs **notes** et **end notes** :
 
 <pre>notes LastName FirstName[.Number]
 beg
@@ -3665,7 +3660,7 @@ Notes go here in a free format
 end notes
 </pre>
 
-## 9\. Relations[¶](#9-Relations)
+## 9\. Relations(#9-Relations)
 
 Les relations sont aussi stockées séparément, comme les notes. Elles font référence aux individus de la même façon qu'un enfant à une famille. Dans la liste qui suit, tous les marqueurs sont mentionnés, ce qui n'arrive en fait jamais bien sûr.
 
@@ -3695,7 +3690,7 @@ end
 
 <a name="Fr_Gwsetup"></a>
 
-# <a name="Fr_Gwsetup">gwsetup</a>[¶](#gwsetup)
+# <a name="Fr_Gwsetup">gwsetup</a>(#gwsetup)
 
 **gwsetup** est un programme qui vous permet de faire des opérations sur vos bases de données dans GeneWeb sans avoir besoin de taper des commandes.
 
@@ -3713,7 +3708,7 @@ Une fois lancé, gwsetup vous permet, en utilisant votre navigateur Web, de cré
 
 <a name="Fr_help"></a>
 
-# <a name="Fr_help">Comment obtenir de l’aide ?</a>[¶](#Comment-obtenir-de-l’aide )
+# <a name="Fr_help">Comment obtenir de l’aide ?</a>(#Comment-obtenir-de-l’aide )
 
 <div style="float:right">![](http://opensource.geneanet.org/attachments/61/visuel_demande_aide.png)</div>
 
@@ -3730,30 +3725,30 @@ Pour soumettre un bug ou suggérer une amélioration du logiciel aux développeu
 
 <a name="Fr_home"></a>
 
-# <a name="Fr_home">![](http://opensource.geneanet.org/attachments/25/img_documentation.png)Documentation</a>[¶](#Documentation)
+# <a name="Fr_home">![](http://opensource.geneanet.org/attachments/25/img_documentation.png)Documentation</a>(#Documentation)
 
 *   [Présentation du logiciel](#Présentation du logiciel)
 *   [Manuel utilisateur](#Manuel utilisateur)
 
-# ![](http://opensource.geneanet.org/attachments/26/img_download.png)Geneweb 7.00 alpha[¶](#Geneweb-700-alpha)
+# ![](http://opensource.geneanet.org/attachments/26/img_download.png)Geneweb 7.00 alpha(#Geneweb-700-alpha)
 
 La version 7.00 ajoute principalement la gestion des événements, elle est encore en développement.
 
-# ![](http://opensource.geneanet.org/attachments/26/img_download.png)Téléchargement de Geneweb 6.08[¶](#Téléchargement-de-Geneweb-608)
+# ![](http://opensource.geneanet.org/attachments/26/img_download.png)Téléchargement de Geneweb 6.08(#Téléchargement-de-Geneweb-608)
 
 [![](http://opensource.geneanet.org/attachments/137/btn_caml.png)](https://github.com/geneanet/geneweb/archive/distrib-6-08.tar.gz)
 
-# ![](http://opensource.geneanet.org/attachments/26/img_download.png)Téléchargements de Geneweb 6.07[¶](#Téléchargements-de-Geneweb-607)
+# ![](http://opensource.geneanet.org/attachments/26/img_download.png)Téléchargements de Geneweb 6.07(#Téléchargements-de-Geneweb-607)
 
 [![](http://opensource.geneanet.org/attachments/137/btn_caml.png)](http://opensource.geneanet.org/attachments/download/240/gw-6.07-src.tgz)[![](http://opensource.geneanet.org/attachments/31/btn_lin.png)](http://opensource.geneanet.org/attachments/download/238/gw-6.07-linux.tgz)[![](http://opensource.geneanet.org/attachments/32/btn_mac.png)](http://opensource.geneanet.org/attachments/download/239/gw-6.07-OSXLion.tgz)[![](http://opensource.geneanet.org/attachments/33/btn_win.png)](http://opensource.geneanet.org/attachments/download/241/gw-6.07-win.exe)
 
-# ![](http://opensource.geneanet.org/attachments/26/img_download.png)Autres systèmes d'exploitation et sources des versions antérieures[¶](#Autres-systèmes-dexploitation-et-sources-des-versions-antérieures)
+# ![](http://opensource.geneanet.org/attachments/26/img_download.png)Autres systèmes d'exploitation et sources des versions antérieures(#Autres-systèmes-dexploitation-et-sources-des-versions-antérieures)
 
 *   [Autres systèmes d’exploitation et versions antérieures](http://opensource.geneanet.org/projects/geneweb/files)
 *   [Sources des anciennes versions de Geneweb sur GitHub](https://github.com/geneanet/geneweb/releases)
 *   [Dépôt complet des sources de Geneweb sur GitHub](https://github.com/geneanet/geneweb)
 
-# ![](http://opensource.geneanet.org/attachments/21/img_support.png)Support[¶](#Support)
+# ![](http://opensource.geneanet.org/attachments/21/img_support.png)Support(#Support)
 
 *   Guides d’installation sous [GNU/Linux](#GNU/Linux), [Mac OS X](#Mac OS X) et [Microsoft Windows](#Microsoft Windows)
 *   [Changer de version « majeure » de GeneWeb](#Changer de version « majeure » de GeneWeb)
@@ -3764,7 +3759,7 @@ La version 7.00 ajoute principalement la gestion des événements, elle est enco
 *   [Problèmes fréquemment rencontrés](#Problèmes fréquemment rencontrés) (FAQ)
 *   [Obtenir plus d’aide en ligne](#Obtenir plus d’aide en ligne)
 
-# ![](http://opensource.geneanet.org/attachments/60/contribuer.png)Contribuez ![¶](#Contribuez-)
+# ![](http://opensource.geneanet.org/attachments/60/contribuer.png)Contribuez !(#Contribuez-)
 
 *   Vous voulez participer à l’amélioration de GeneWeb, voyez comment [contribuer au projet](#contribuer au projet)
 
@@ -3774,7 +3769,7 @@ La version 7.00 ajoute principalement la gestion des événements, elle est enco
 
 <a name="Fr_Initial"></a>
 
-# <a name="Fr_Initial">Démarrer avec GeneWeb</a>[¶](#Démarrer-avec-GeneWeb)
+# <a name="Fr_Initial">Démarrer avec GeneWeb</a>(#Démarrer-avec-GeneWeb)
 
 Vous avez deux façons de démarrer avec GeneWeb:
 
@@ -3788,14 +3783,14 @@ Retour vers [Mode d'Emploi](#Mode d'Emploi)
 
 <a name="Fr_lexicon"></a>
 
-# <a name="Fr_lexicon">Modifier les textes de Geneweb</a>[¶](#Modifier-les-textes-de-Geneweb)
+# <a name="Fr_lexicon">Modifier les textes de Geneweb</a>(#Modifier-les-textes-de-Geneweb)
 
 Vous pouvez si vous le souhaiter modifier les textes de GeneWeb.
 
 Un fichier de "lexique" contient l'ensemble des textes utilisés par l'arbre en ligne. Celui-ci se trouve dans le dossier **lang** de geneweb.
 
 <pre>
- lex_utf8.txt --> contient l'ensemble des textes 
+ lex_utf8.txt --> contient l'ensemble des textes
  start_utf8.txt --> contient les textes de la page d'accueil
 
 </pre>
@@ -3812,13 +3807,13 @@ La description complète de ces macros est donnée [ici](#ici).
 
 <a name="Fr_Links"></a>
 
-# <a name="Fr_Links">Liens vers une base</a>[¶](#Liens-vers-une-base)
+# <a name="Fr_Links">Liens vers une base</a>(#Liens-vers-une-base)
 
 Cette page indique comment mettre des liens vers des pages GeneWeb. Elle s'adresse aussi bien aux utilisateurs de GeneWeb qu'à ceux qui, sans connaître GeneWeb, désirent mettre des liens directs vers des pages GeneWeb trouvées sur la toile.
 
 Lisez la bien, parce qu'il y a un petit piège à éviter et une solution prévue.
 
-## Liens avec numéros[¶](#Liens-avec-numéros)
+## Liens avec numéros(#Liens-avec-numéros)
 
 Il est tout à fait possible de mettre des liens vers des pages GeneWeb dans vos signets ou dans des pages HTML.
 
@@ -3836,7 +3831,7 @@ Pour les responsables de bases GeneWeb, sachez que cela peut se produire:
 *   Par la commande "ged2gwb" si vous partez d'un nouveau fichier GEDCOM.
 *   Par la commande "gwc" si vous faites un nettoyage de la base.
 
-## Remède[¶](#Remède)
+## Remède(#Remède)
 
 Pour évitez cela, ajoutez à l'adresse la séquence suivante: " _;opt=no_index_ ", c'est-à-dire, pour l'exemple ci-dessus:
 
@@ -3863,31 +3858,31 @@ Retour vers [Mode d'Emploi](#Mode d'Emploi)
 
 <a name="Fr_linux"></a>
 
-# <a name="Fr_linux">Installer GeneWeb sous Linux selon les distributions</a>[¶](#Installer-GeneWeb-sous-Linux-selon-les-distributions)
+# <a name="Fr_linux">Installer GeneWeb sous Linux selon les distributions</a>(#Installer-GeneWeb-sous-Linux-selon-les-distributions)
 
-Une liste des packages RPM est disponible [ici](http://rpms.doutreleau.fr/)  
+Une liste des packages RPM est disponible [ici](http://rpms.doutreleau.fr/)
 Les mises à jour sont faites régulièrement.
 
 * * *
 
 <a name="Fr_MAC"></a>
 
-# <a name="Fr_MAC">Utiliser GeneWeb sous MAC</a>[¶](#Utiliser-GeneWeb-sous-MAC)
+# <a name="Fr_MAC">Utiliser GeneWeb sous MAC</a>(#Utiliser-GeneWeb-sous-MAC)
 
 <div class="wiking flash warning">
 
-<div id="red_warning">  
+<div id="red_warning">
 Attention, pour ceux qui ont une base GeneWeb crée en 32bits et qui veulent la lire avec GeneWeb 64bits, vous devez extraire un fichier gw avec votre ancienne version puis l'importer avec gwc2 de la nouvelle version.</div>
 
 </div>
 
-La version Mac OS X de GeneWeb a été compilée sous un Mac Lion 64 bits intel, ocaml v3.11, camlp5 6.03.  
+La version Mac OS X de GeneWeb a été compilée sous un Mac Lion 64 bits intel, ocaml v3.11, camlp5 6.03.
 Elle a été testée sur snow leopard et sous os lion.
 
 Après avoir [téléchargé](#téléchargé) le programme, décompressez l'archive
 
 *   soit en double-cliquant dessus (elle sera extraite là où se trouve votre fichier)
-*   soit en ligne de commande :  
+*   soit en ligne de commande :
 
     <pre>tar xvfz gw-6.07-OSXLion.tgz
     </pre>
@@ -3904,13 +3899,13 @@ Vous devez arriver alors sur cette page (vous pouvez ensuite utiliser GeneWeb)
 
 <a name="Fr_Maint"></a>
 
-# <a name="Fr_Maint">Maintenance</a>[¶](#Maintenance)
+# <a name="Fr_Maint">Maintenance</a>(#Maintenance)
 
 Cette partie vous indique quelques "trucs" importants pour la maintenance de votre base de données.
 
 Si vous utilisez [gwsetup](#), vous pouvez faire ces opérations avec. La méthode ci-dessous ne concerne que l'approche par des commandes intéractives.
 
-## 1\. Nettoyage[¶](#1-Nettoyage)
+## 1\. Nettoyage(#1-Nettoyage)
 
 Au fur et à mesure que vous modifiez votre base de données avec votre navigateur, quelques petits problèmes peuvent surgir:
 
@@ -3920,7 +3915,7 @@ Au fur et à mesure que vous modifiez votre base de données avec votre navigate
 
 Il faut alors nettoyer la base.
 
-*   Un premier nettoyage peut se faire avec la commande "consang" qui recalcule la consanguinité pour toute la base et permet de rendre au temps d'accès à sa vitesse maximum. Si votre base s'appelle "toto", prenez une fenêtre interactive (voir la partie "Comment [démarrer](#démarrer) avec GeneWeb") et tapez:  
+*   Un premier nettoyage peut se faire avec la commande "consang" qui recalcule la consanguinité pour toute la base et permet de rendre au temps d'accès à sa vitesse maximum. Si votre base s'appelle "toto", prenez une fenêtre interactive (voir la partie "Comment [démarrer](#démarrer) avec GeneWeb") et tapez:
 
     <pre>consang toto
     </pre>
@@ -3929,12 +3924,12 @@ Cette commande peut prendre quelque secondes ou minutes, en fonction de la taill
 
 Sous Unix, vous pouvez interrompre cette commande à tout moment, en tapant "control-C" dans la fenêtre interactive. Le calcul des consanguinités ne sera pas terminé mais la base sera nettoyée. Vous pourrez recommencer "consang" plus tard, il reprendra le calcul où il l'avait laissé (sauf si vous faites des modifications de familles, auquel cas il reprendra depuis le début).
 
-*   Un nettoyage plus blanc que blanc (parce que le nettoyage précédent n'était que gris-clair) consiste à utiliser "gwu" et "gwc". Ce nettoyage-là repart d'une base toute neuve ou la place des personnes supprimées a été récupérée. Dans une fenêtre interactive, tapez, pour la base "toto":  
+*   Un nettoyage plus blanc que blanc (parce que le nettoyage précédent n'était que gris-clair) consiste à utiliser "gwu" et "gwc". Ce nettoyage-là repart d'une base toute neuve ou la place des personnes supprimées a été récupérée. Dans une fenêtre interactive, tapez, pour la base "toto":
 
     <pre>gwu toto > toto.gw
     </pre>
 
-    puis:  
+    puis:
 
     <pre>gwc toto.gw -o titi
     </pre>
@@ -3947,7 +3942,7 @@ Après le passage de "gwc", il reste des fichiers avec l'extension ".gwo". Vous 
 
 Si vous voulez que la consanguinité fonctionne, il vous faut aussi repasser "consang" sur cette base toute neuve.
 
-## 2\. Renommage[¶](#2-Renommage)
+## 2\. Renommage(#2-Renommage)
 
 Les bases de données GeneWeb sont des répertoires avec l'extension ".gwb". Si vous changez simplement le nom du répertoire "titi.gwb" en "toto.gwb", votre base qui s'appelait "titi" s'appellera "toto".
 
@@ -3958,20 +3953,20 @@ Pour faire cette manipulation, vous avez le choix entre les fenêtres d'icônes,
     *   Mettez "toto.gwb", s'il existe, à la poubelle.
 *   Renommez "titi.gwb" en "toto.gwb".
 *   Avec une fenêtre de commandes interactives:
-    *   Sous Unix:  
+    *   Sous Unix:
 
         <pre>rm -rf toto.gwb
         mv titi.gwb toto.gwb
         </pre>
 
-    *   Sous Windows:  
+    *   Sous Windows:
 
         <pre>del toto.gwb\*.*
         rmdir toto.gwb
         move titi.gwb toto.gwb
         </pre>
 
-## 3\. Sauvegarde[¶](#3-Sauvegarde)
+## 3\. Sauvegarde(#3-Sauvegarde)
 
 Les ordinateurs ne sont pas des machines fiables à 100%. Vous avez tout intérêt à sauvegarder vos données de temps en temps, en les recopiant sur un autre support (des disquettes par exemple).
 
@@ -4005,7 +4000,7 @@ Retour vers [Mode d'Emploi](#Mode d'Emploi)
 
 <a name="Fr_Man"></a>
 
-# <a name="Fr_Man">Utilisez Geneweb en ligne de commandes</a>[¶](#Utilisez-Geneweb-en-ligne-de-commandes)
+# <a name="Fr_Man">Utilisez Geneweb en ligne de commandes</a>(#Utilisez-Geneweb-en-ligne-de-commandes)
 
 *   [Utilisez Geneweb en ligne de commandes](#Utilisez-Geneweb-en-ligne-de-commandes)
     *   [Présentation](#Présentation)
@@ -4017,7 +4012,7 @@ Retour vers [Mode d'Emploi](#Mode d'Emploi)
         *   [Calculer les taux de consanguinité (consang)](#Calculer-les-taux-de-consanguinité-consang)
         *   [Indexation des notes diverses (update_nldb)](#Indexation-des-notes-diverses-update_nldb)
 
-## Présentation[¶](#Présentation)
+## Présentation(#Présentation)
 
 L'utilisation de GeneWeb en ligne de commande suppose que vous êtes à l'aise avec la notion de "fichier" et de "répertoire" et que vous n'avez pas peur de taper des commandes; sinon, utilisez plutôt le programme [gwsetup](#gwsetup).
 
@@ -4025,24 +4020,24 @@ Pour configurer et démarrer GeneWeb, vous devez utiliser des commandes interact
 
 Dans cette fenêtre, tapez la commande pour aller dans le répertoire où vous avez installé GeneWeb:
 
-*   Sous Unix, si vous l'avez installé par exemple dans "/home/smith/geneweb":  
+*   Sous Unix, si vous l'avez installé par exemple dans "/home/smith/geneweb":
 
     <pre>cd /home/smith/geneweb
     </pre>
 
-*   Sous Windows, si vous l'avez installé par exemple dans "C:\soft\geneweb":  
+*   Sous Windows, si vous l'avez installé par exemple dans "C:\soft\geneweb":
 
     <pre>cd c:\soft\geneweb
     </pre>
 
-Puis allez dans le sous-répertoire "gw", en tapant:  
+Puis allez dans le sous-répertoire "gw", en tapant:
 
 <pre>cd gw
 </pre>
 
-## Les opération courantes[¶](#Les-opération-courantes)
+## Les opération courantes(#Les-opération-courantes)
 
-### Créez votre base de données, les programmes gwc, gwc1, gwc2[¶](#Créez-votre-base-de-données-les-programmes-gwc-gwc1-gwc2)
+### Créez votre base de données, les programmes gwc, gwc1, gwc2(#Créez-votre-base-de-données-les-programmes-gwc-gwc1-gwc2)
 
 Pour utiliser GeneWeb, vous devez créer une base de données. La commande "gwc", dans son utilisation la plus simple, crée une base de données vide: sous GeneWeb, vous allez ensuite pouvoir la remplir.
 
@@ -4074,17 +4069,17 @@ and [options] are:
   -v  verbose
 </pre>
 
-la base définie avec l'option -o doit se trouver dans la même partition que le répertoire courant (pwd).  
-Si ce n'est pas le cas, la compilation se termine avec l'erreur :  
+la base définie avec l'option -o doit se trouver dans la même partition que le répertoire courant (pwd).
+Si ce n'est pas le cas, la compilation se termine avec l'erreur :
 Uncaught exception: Sys_error("Invalid cross-device link")
 
-### Importez un fichier gedcom (ged2gwb)[¶](#Importez-un-fichier-gedcom-ged2gwb)
+### Importez un fichier gedcom (ged2gwb)(#Importez-un-fichier-gedcom-ged2gwb)
 
 La commande "ged2gwb" vous permet de convertir un fichier GEDCOM en base de données GeneWeb.
 
 Le plus simple est d'abord de copier votre fichier GEDCOM dans le répertoire où vous avez installé GeneWeb.
 
-Si votre fichier GEDCOM s'appelle, par exemple, "toto.ged" et que vous voulez créer une base de nom "dupont", tapez:  
+Si votre fichier GEDCOM s'appelle, par exemple, "toto.ged" et que vous voulez créer une base de nom "dupont", tapez:
 
 <pre>ged2gwb toto.ged -o dupont
 </pre>
@@ -4092,7 +4087,7 @@ Si votre fichier GEDCOM s'appelle, par exemple, "toto.ged" et que vous voulez cr
 <pre>Usage: ged2gwb [<ged>] [options] where options are:
   -o <file>
        Output database (default: "a").
-  -f 
+  -f
        Remove database if already existing
   -log <file>
        Redirect log trace to this file.
@@ -4122,9 +4117,9 @@ Si votre fichier GEDCOM s'appelle, par exemple, "toto.ged" et que vous voulez cr
          nobility title,
        * one of the words: "der", "den", "die", "el", "le", "la",
          "the", supposed to be the beginning of a qualifier,
-       then the GEDCOM first name part becomes the person "public name" 
+       then the GEDCOM first name part becomes the person "public name"
        and its first word his "first name".
-  -no_epn 
+  -no_epn
        Cancels the previous option.
   -no_pit  - No public if titles -
        Do not consider persons having titles as public
@@ -4136,26 +4131,26 @@ Si votre fichier GEDCOM s'appelle, par exemple, "toto.ged" et que vous voulez cr
        Set the interval for persons whose death part is undefined:
        - if before x years, they are considered as alive
        - if after y year, they are considered as death
-       - between x and y year, they are considered as "don't know" 
+       - between x and y year, they are considered as "don't know"
        Default x is 80 and y is 120
   -uin  - Untreated in notes -
        Put untreated GEDCOM tags in notes
   -ds  - Default source -
        Set the source field for persons and families without source data
-  -dates_dm 
+  -dates_dm
        Interpret months-numbered dates as day/month/year
-  -dates_md 
+  -dates_md
        Interpret months-numbered dates as month/day/year
   -charset [ANSEL|ASCII|MSDOS] - charset decoding -
        Force given charset decoding, overriding the possible setting in
        GEDCOM
 </pre>
 
-la base définie avec l'option -o doit se trouver dans la même partition que le répertoire courant (pwd).  
-Si ce n'est pas le cas, la compilation se termine avec l'erreur :  
+la base définie avec l'option -o doit se trouver dans la même partition que le répertoire courant (pwd).
+Si ce n'est pas le cas, la compilation se termine avec l'erreur :
 Uncaught exception: Sys_error("Invalid cross-device link")
 
-### Export un gedcom (gwb2ged)[¶](#Export-un-gedcom-gwb2ged)
+### Export un gedcom (gwb2ged)(#Export-un-gedcom-gwb2ged)
 
 Le programme "gwb2ged", permet de reconstituer un fichier GEDCOM à partir d'une base GeneWeb.
 
@@ -4177,11 +4172,11 @@ Options are:
      it is Public. All the spouses and descendants are also censored.
 </pre>
 
-### Export un fichier gw (gwu)[¶](#Export-un-fichier-gw-gwu)
+### Export un fichier gw (gwu)(#Export-un-fichier-gw-gwu)
 
 Cette commande permet d'afficher le contenu de la base sous forme de texte. En redirigeant cet affichage vers un fichier, cela peut constituer une sauvegarde de votre base.
 
-Si votre base s'appelle "dupont", et que vous pouvez la sauvegarder dans le fichier "toto.gw", tapez:  
+Si votre base s'appelle "dupont", et que vous pouvez la sauvegarder dans le fichier "toto.gw", tapez:
 
 <pre>gwu dupont > toto.gw
 </pre>
@@ -4190,7 +4185,7 @@ En sauvegardant dans des fichiers différents, après avoir fait des modificatio
 
 C'est enfin une méthode pour reconstituer votre base quand vous prenez une nouvelle version de GeneWeb, dans le cas où la représention interne des bases a changé.
 
-Pour reconstituer votre base, vous devez utiliser la commande "gwc". Le fichier sauvegardé doit avoir obligatoirement l'extension ".gw". Pour fabriquer une base de nom "durand" à partir du fichier "toto.gw" ci dessus, tapez:  
+Pour reconstituer votre base, vous devez utiliser la commande "gwc". Le fichier sauvegardé doit avoir obligatoirement l'extension ".gw". Pour fabriquer une base de nom "durand" à partir du fichier "toto.gw" ci dessus, tapez:
 
 <pre>gwc toto.gw -o durand
 </pre>
@@ -4231,11 +4226,11 @@ Options are:
      than 21\. The present option changes this limit.
 </pre>
 
-### Calculer les taux de consanguinité (consang)[¶](#Calculer-les-taux-de-consanguinité-consang)
+### Calculer les taux de consanguinité (consang)(#Calculer-les-taux-de-consanguinité-consang)
 
 La commande "consang" calcule les consanguinités dans une base de données. L'affichage des consanguinités se fait à la consultation de la base, dans les fiches personnelles, et au moment des calculs de parenté.
 
-Mais pour y avoir accès, il faut précalculer les consanguinités individuelles des personnes de la base. C'est ce que permet "consang". Si votre base s'appelle toujours "dupont", tapez:  
+Mais pour y avoir accès, il faut précalculer les consanguinités individuelles des personnes de la base. C'est ce que permet "consang". Si votre base s'appelle toujours "dupont", tapez:
 
 <pre>consang -i dupont
 </pre>
@@ -4258,7 +4253,7 @@ NB : L'option "-i" est obligatoire, dans le cas contraire vos index ne sont pas 
   -nolock : do not lock database.
 </pre>
 
-### Indexation des notes diverses (update_nldb)[¶](#Indexation-des-notes-diverses-update_nldb)
+### Indexation des notes diverses (update_nldb)(#Indexation-des-notes-diverses-update_nldb)
 
 Cette commande sert à créer l'index des notes diverses, auquel on accède par la requête m=MISC_NOTES
 
@@ -4271,7 +4266,7 @@ Cette commande sert à créer l'index des notes diverses, auquel on accède par 
 
 <a name="Fr_Merge"></a>
 
-# <a name="Fr_Merge">Fusion de bases de données</a>[¶](#Fusion-de-bases-de-données)
+# <a name="Fr_Merge">Fusion de bases de données</a>(#Fusion-de-bases-de-données)
 
 Cette partie vous indique la procédure pour fusionner des bases de données.
 
@@ -4282,24 +4277,24 @@ La fusion de bases de données se fait en deux temps:
 *   Dans un premier temps on fabrique une base regroupant les deux bases.
 *   Dans un deuxième temps, on fusionne les personnes en double.
 
-## Premier temps: concaténation des bases[¶](#Premier-temps-concaténation-des-bases)
+## Premier temps: concaténation des bases(#Premier-temps-concaténation-des-bases)
 
 Cela ne peut se faire que dans une fenêtre intéractive (voir "Comment [démarrer](#démarrer) avec GeneWeb").
 
-*   Si vous avez une base qui s'appelle "toto" et une autre qui s'appelle "titi", extrayez ces deux bases sous forme de source avec la commande "gwu". Tapez:  
+*   Si vous avez une base qui s'appelle "toto" et une autre qui s'appelle "titi", extrayez ces deux bases sous forme de source avec la commande "gwu". Tapez:
 
     <pre>gwu toto > toto.gw
     gwu titi > titi.gw
     </pre>
 
-*   Fabriquez une base commune "tutu". Tapez:  
+*   Fabriquez une base commune "tutu". Tapez:
 
     <pre>gwc toto.gw -sep titi.gw -o tutu
     </pre>
 
     L'option "-sep" permet de traiter "titi.gw" séparément: si une personne de "titi.gw" est déjà définie avec la même clé (prénom/patronyme/numéro) dans "toto.gw", le numéro de sa clé est automatiquement décalé pour éviter le conflit.
 
-## Deuxième temps: fusion des personnes[¶](#Deuxième-temps-fusion-des-personnes)
+## Deuxième temps: fusion des personnes(#Deuxième-temps-fusion-des-personnes)
 
 Vous disposez maintenant d'une base de données "tutu" contenant "toto" et "titi" avec des personnes en double.
 
@@ -4307,17 +4302,17 @@ Vous allez pouvoir fusionner ces personnes dans votre navigateur. Si "gwd" n'est
 
 Appliquez alors la [fusion de personnes](#fusion de personnes), qui se trouve dans la partie "Comment faire des modifications dans la base de données" (ignorez le commentaire disant qu'il ne s'agit pas de fusions de bases de données).
 
-## Nettoyage final[¶](#Nettoyage-final)
+## Nettoyage final(#Nettoyage-final)
 
 À la fin de la fusion, il est bon de faire un nettoyage final de la base. En effet, quand on supprime des personnes ou des familles (ce qui se passe quand on fait des fusions), la place des personnes et familles supprimées n'est pas récupérée. En particulier, la page d'accueil indique toujours le même nombre de personnes de départ.
 
-Pour faire le nettoyage de la base "tutu" (que vous pouvez faire à n'importe quel moment, et plusieurs fois), reprenez une fenêtre intéractive, et tapez:  
+Pour faire le nettoyage de la base "tutu" (que vous pouvez faire à n'importe quel moment, et plusieurs fois), reprenez une fenêtre intéractive, et tapez:
 
 <pre>gwu tutu > tutu.gw
 gwc tutu.gw -o tutu
 </pre>
 
-Notez que si vous voulez écraser l'ancienne base "toto", mettez simplement "-o toto -f" dans cette deuxième commande:  
+Notez que si vous voulez écraser l'ancienne base "toto", mettez simplement "-o toto -f" dans cette deuxième commande:
 
 <pre>gwc tutu.gw -o toto -f
 </pre>
@@ -4328,33 +4323,33 @@ Retour vers [Mode d'Emploi](#Mode d'Emploi)
 
 <a name="Fr_Mul"></a>
 
-# <a name="Fr_Mul">Mode d’emploi de GeneWeb</a>[¶](#Mode-d’emploi-de-GeneWeb)
+# <a name="Fr_Mul">Mode d’emploi de GeneWeb</a>(#Mode-d’emploi-de-GeneWeb)
 
 <div style="float:right">![](http://opensource.geneanet.org/attachments/39/manuel_support.jpg)</div>
 
 La présente documentation est en cours de réecriture, merci de votre compréhension.
 
-## Démarrer[¶](#Démarrer)
+## Démarrer(#Démarrer)
 
 *   Importer une base de données GEDCOM ou GeneWeb :
     *   avec le programme [gwsetup](#gwsetup)
     *   en [ligne de commandes](#ligne de commandes)
 *   [Saisir des données](#Saisir des données)
 
-## Aller plus loin[¶](#Aller-plus-loin)
+## Aller plus loin(#Aller-plus-loin)
 
 *   Utiliser la [syntaxe wiki des notes](#syntaxe wiki des notes)
 *   Créer des [liens vers une base de données](#liens vers une base de données)
 *   Utiliser les [raccourcis clavier](#raccourcis clavier)
 
-## Maintenance des bases de donnée[¶](#Maintenance-des-bases-de-donnée)
+## Maintenance des bases de donnée(#Maintenance-des-bases-de-donnée)
 
 *   [Récupérer](#Récupérer) une base de données pour nouvelle version de GeneWeb
 *   [Fusionner](#Fusionner) deux bases de données
 *   [Séparer les données](#Séparer les données) d’une base de données
 *   Nettoyer, renommer, sauvegarder des bases de données : [maintenance](#maintenance)
 
-## Annexes techniques[¶](#Annexes-techniques)
+## Annexes techniques(#Annexes-techniques)
 
 *   Personnaliser la mise en page via la [feuille de style](#feuille de style) (.css) ou avec les [templates](#templates)
     *   Documentation du [template m](#template m)
@@ -4368,13 +4363,13 @@ La présente documentation est en cours de réecriture, merci de votre compréhe
 
 <a name="Fr_Options_Base"></a>
 
-# <a name="Fr_Options_Base">Configurer votre base : le fichier a.gwf</a>[¶](#Configurer-votre-base-le-fichier-agwf)
+# <a name="Fr_Options_Base">Configurer votre base : le fichier a.gwf</a>(#Configurer-votre-base-le-fichier-agwf)
 
 Ce fichier contient une configuration-type pour une base de données. Si votre base s'appelle "dupont", faites une copie de "a.gwf" en l'appelant "dupont.gwf" et éditez le fichier "dupont.gwf". Il doit se trouver a la racine de votre fichier "base" (avec le dossier .gwb)
 
 Les valeurs configurables sont les suivantes:
 
-*   **body_prop** permet de configurer les couleurs de fond, ou d'y mettre un motif et de changer la couleur du texte et des liens. Sa syntaxe est la syntaxe HTML acceptée dans le tag "<body>" avant le ">". Voyez votre documentation HTML. Exemple:  
+*   **body_prop** permet de configurer les couleurs de fond, ou d'y mettre un motif et de changer la couleur du texte et des liens. Sa syntaxe est la syntaxe HTML acceptée dans le tag "<body>" avant le ">". Voyez votre documentation HTML. Exemple:
 
     <pre>body_prop=background=monfond.jpg vlink=yellow
     </pre>
@@ -4399,7 +4394,7 @@ Notez que, quelle que soit la langue sélectionnée par défaut, vous pouvez en 
 
 Attention: les images seront enregistrées sur votre ordinateur, et peuvent donc consommer beaucoup d'espace disque, s'il y a beaucoup d' images envoyées.
 
-*   **renamed** (renommée) permet d'indiquer qu'une base a été renommée. Si votre site a beaucoup éte consulté et que votre base a été mise dans beaucoup de signets de beaucoup de personnes, c'est un moyen pour les rediriger vers votre base, avec son nouveau nom.   
+*   **renamed** (renommée) permet d'indiquer qu'une base a été renommée. Si votre site a beaucoup éte consulté et que votre base a été mise dans beaucoup de signets de beaucoup de personnes, c'est un moyen pour les rediriger vers votre base, avec son nouveau nom.
     S'ils essaient d'accéder à l'ancien nom, ils verront une page avec un lien de la même requête vers le nouveau nom.
 
 *   **history** permet d’indiquer si vous souhaitez archiver un historique des modifications. Il est stocké dans bases\nomdemabase.gwb\history et s’affiche un lien s’affiche sur la page d’accueil lorsqu’il existe.
@@ -4412,7 +4407,7 @@ Attention: les images seront enregistrées sur votre ordinateur, et peuvent donc
 
 <a name="Fr_Problem"></a>
 
-# <a name="Fr_Problem">Problèmes fréquemment rencontrés</a>[¶](#Problèmes-fréquemment-rencontrés)
+# <a name="Fr_Problem">Problèmes fréquemment rencontrés</a>(#Problèmes-fréquemment-rencontrés)
 
 Voici quelques problèmes fréquemment rencontrés avec "gwd".
 
@@ -4420,7 +4415,7 @@ Vous avez lancé le démon GeneWeb, "gwd", et il répond normalement comme indiq
 
 Puis...
 
-## Message "socket failed"[¶](#Message-socket-failed)
+## Message "socket failed"(#Message-socket-failed)
 
 Sous Windows, si ce message apparait dans la fenêtre interactive, et que vous n'arrivez pas à vous connecter dans votre navigateur à l'adresse indiquée, il se peut que le protocole internet (TCP/IP) ne soit pas installé sur votre ordinateur.
 
@@ -4428,9 +4423,9 @@ Dans ce cas, installez-le. Il se trouve dans le "panneau de configuration", doss
 
 Puis relancez "gwd" et essayez à nouveau.
 
-## Tentative de connexion au réseau[¶](#Tentative-de-connexion-au-réseau)
+## Tentative de connexion au réseau(#Tentative-de-connexion-au-réseau)
 
-*   Au moment d'entrer l'adresse dans votre navigateur, par exemple:  
+*   Au moment d'entrer l'adresse dans votre navigateur, par exemple:
 
     <pre>http://localhost:2317/dupont
     </pre>
@@ -4441,24 +4436,24 @@ Ce problème se rencontre avec certaines versions d'Internet Explorer.
 
 *   Nous avons reçu plusieurs réponses de la part des utilisateurs GeneWeb (merci). Cela dépend peut-être du numéro de version utilisé:
     *   Sous Internet Explorer, sélectionnez le menu "Affichage", "Options Internet". Puis dans l'onglet "Connexion", activer "ne pas utiliser de serveur proxy pour les adresses locales".
-    *   [Version 3.02] Soux Internet Explorer, sélectionnez le menu "Affichage", "Options", "Connexion". Ensuite allez à "Serveur proxy" et sélectionnez "Installation", ajouter sous "Exceptions" et "Ne pas utiliser le serveur proxy pour les adresses commençant par" les adresses données quand vous demarrez gwd.exe. Par exemple (notez les points-virgules entre les noms):  
+    *   [Version 3.02] Soux Internet Explorer, sélectionnez le menu "Affichage", "Options", "Connexion". Ensuite allez à "Serveur proxy" et sélectionnez "Installation", ajouter sous "Exceptions" et "Ne pas utiliser le serveur proxy pour les adresses commençant par" les adresses données quand vous demarrez gwd.exe. Par exemple (notez les points-virgules entre les noms):
 
         <pre>127.0.0.1;localhost;ordinateur
         </pre>
 
 Si cela ne fonctionne toujours pas, nous vous suggérons d'utiliser un autre navigateur, par exemple Firefox (lequel est distribué gratuitement).
 
-## Cannot access file "start.txt "[¶](#Cannot-access-file-starttxt-)
+## Cannot access file "start.txt "(#Cannot-access-file-starttxt-)
 
 *   Un autre problème fréquent est le message: "Cannot access file start.txt".
-*   Si vous utilisez GeneWeb sous Windows, vous ayez peut-être décompressé l'archive avec "pkunzip". Il est important de la décompresser avec les options "-e -d":  
+*   Si vous utilisez GeneWeb sous Windows, vous ayez peut-être décompressé l'archive avec "pkunzip". Il est important de la décompresser avec les options "-e -d":
 
     <pre>pkunzip -d -e geneweb.zip
     </pre>
 
 Si vous ne l'avez pas décompressé ainsi, recommencez, avec les bonnes options.
 
-## Ça ne marche pas sous Windows![¶](#Ça-ne-marche-pas-sous-Windows)
+## Ça ne marche pas sous Windows!(#Ça-ne-marche-pas-sous-Windows)
 
 La première chose à vérifier: est-ce que le programme gwsetup que vous avez lancé est toujours là. Car pour que ça fonctionne, il faut que gwsetup reste présent. Si ce programme tournait dans une fenêtre et que vous avez fermé la fenêtre, ça ne peut pas fonctionner. Si c'est votre problème, double-cliquez à nouveau sur gwsetup.
 
@@ -4487,7 +4482,7 @@ Information d'un utilisateur (Paul Laredo, merci à lui):
 
 Autre conseil (Patrick Texier, merci Patrick!):
 
-Tout dépend de la version d'IE.  
+Tout dépend de la version d'IE.
 Au dessous de 5 :
 
 *   Soit laisser ouverte la fenêtre qui demande la connection internet sans se connecter.
@@ -4499,11 +4494,11 @@ Avec la version 5 :
 
 Avec Netscape toute version, cela marche sans bidouilles.
 
-## Mon logiciel de généalogie dit que ma base de données contient 3000 personnes, mais GeneWeb dit: 3050\. Pourquoi cette différence?[¶](#Mon-logiciel-de-généalogie-dit-que-ma-base-de-données-contient-3000-personnes-mais-GeneWeb-dit-3050-Pourquoi-cette-différence)
+## Mon logiciel de généalogie dit que ma base de données contient 3000 personnes, mais GeneWeb dit: 3050\. Pourquoi cette différence?(#Mon-logiciel-de-généalogie-dit-que-ma-base-de-données-contient-3000-personnes-mais-GeneWeb-dit-3050-Pourquoi-cette-différence)
 
 Dans GeneWeb, les parents sont toujours enregistrés en couple. S'il n'y a que le père ou que la mère dans le fichier GEDCOM, GeneWeb ajoute l'autre parent, en lui donnant un point d'interrogation comme prénom et comme nom. La différence est dûe à ces parents manquants (mais qui ont existé).
 
-## À l'affichage des liens de parenté, il en manque.[¶](#À-laffichage-des-liens-de-parenté-il-en-manque)
+## À l'affichage des liens de parenté, il en manque.(#À-laffichage-des-liens-de-parenté-il-en-manque)
 
 Pour éviter que la liste des liens de parenté ne soit trop grande, GeneWeb en supprime à l'affichage. Pour cela, il utilise la méthode suivante: quand un lien de parenté avec un ancêtre commun est trouvé, tous les ancêtres de cet ancêtre sont éliminés de la recherche.
 
@@ -4515,11 +4510,11 @@ L'élagage est nécessaire: sans lui, pour les familles un peu "entremêlées", 
 
 Les liens non affichés sont des liens réels pourtant, et ils sont tout de même comptabilisés dans le calcul de la consanguinité.
 
-## En mode CGI, j'ai juste le message "Internal Server Error"[¶](#En-mode-CGI-jai-juste-le-message-Internal-Server-Error)
+## En mode CGI, j'ai juste le message "Internal Server Error"(#En-mode-CGI-jai-juste-le-message-Internal-Server-Error)
 
 Un problème fréquent concerne les droits d'accès. Le serveur Web exécute souvent les CGI en tant qu'utilisateur avec très peu de droits (typiquement l'utilisateur "nobody" sous Unix). Il se peut qu'il n'ait pas le droit d'exécuter "gwd". Vérifiez les droits d'accès de "gwd" et de tous les fichiers GeneWeb!
 
-## Pourquoi l'âge des personnes de plus de 80 ans n'est-il pas affiché ? Pourquoi ne sont-elles pas dans les statistiques des personnes les plus âgées ?[¶](#Pourquoi-lâge-des-personnes-de-plus-de-80-ans-nest-il-pas-affiché-Pourquoi-ne-sont-elles-pas-dans-les-statistiques-des-personnes-les-plus-âgées-)
+## Pourquoi l'âge des personnes de plus de 80 ans n'est-il pas affiché ? Pourquoi ne sont-elles pas dans les statistiques des personnes les plus âgées ?(#Pourquoi-lâge-des-personnes-de-plus-de-80-ans-nest-il-pas-affiché-Pourquoi-ne-sont-elles-pas-dans-les-statistiques-des-personnes-les-plus-âgées-)
 
 Dans GeneWeb, l'indication de décès a trois états: "vivant", "décédé" et "ne sais pas". L'âge n'est affiché que pour les personnes "vivantes". Si l'âge n'y est pas, c'est que soit la personne est décédée (sans indication de date), soit que l'indication est à "ne sais pas".
 
@@ -4531,7 +4526,7 @@ Si vous avez ajouté cette personne avec GeneWeb et que vous n'avez pas précis�
 
 À vous de corriger ces indications si elles sont incorrectes.
 
-## Les personnes ayant ? (point d'interrogation) comme prénom et/ou comme patronyme semblent avoir un statut particulier. Lequel et pourquoi?[¶](#Les-personnes-ayant-point-dinterrogation-comme-prénom-etou-comme-patronyme-semblent-avoir-un-statut-particulier-Lequel-et-pourquoi)
+## Les personnes ayant ? (point d'interrogation) comme prénom et/ou comme patronyme semblent avoir un statut particulier. Lequel et pourquoi?(#Les-personnes-ayant-point-dinterrogation-comme-prénom-etou-comme-patronyme-semblent-avoir-un-statut-particulier-Lequel-et-pourquoi)
 
 Ces personnes sont considérées par GeneWeb comme des "culs-de-sac": si elles sont enfants, elles ne peuvent pas être conjoints, si elles sont conjoints, elles ne peuvent pas avoir de parents. Et elles ne peuvent pas avoir de notes associées.
 
@@ -4541,19 +4536,19 @@ Il est possible, en bricolant un peu, de leur associer quand même des notes ou 
 
 Le prénom/patronyme "?" étant donc "réservé" dans GeneWeb, il ne faut pas appeler les gens comme ça si on veut que ce soient des personnes qu'on veut relier au reste de la base ou auxquelles on veut attacher des notes ou des relations (parrains, enfants ou parents adoptifs, etc). La solution est d'éditer ces personnes et de changer leur nom ou leur prénom par autre chose: mettez "N", "Ne", "N...", "x", "??", ce que vous voulez, mais pas juste "?".
 
-## Pourriez-vous améliorer la "requête évoluée" avec tel ou tel truc?[¶](#Pourriez-vous-améliorer-la-requête-évoluée-avec-tel-ou-tel-truc)
+## Pourriez-vous améliorer la "requête évoluée" avec tel ou tel truc?(#Pourriez-vous-améliorer-la-requête-évoluée-avec-tel-ou-tel-truc)
 
 La "requête évoluée" est un bricolage que j'ai fait mais que je ne trouve pas très satisfaisant. GeneWeb n'utilisant pas un vrai système de bases de données, toute amélioration dans cette partie-là reviendrait à réécrire un nouveau système de bases de données, ce que je n'ai pas l'intention de faire, car ça représente un travail gigantesque.
 
 Si GeneWeb utilise un jour un vrai système de bases de données (ça fait partie des orientations possibles), cette requête évoluée sera certainement réécrite, et sera beaucoup plus puissante et plus pratique.
 
-## Pourrait-on avoir un affichage complet des ancêtres, même avec les répétitions des numéros Sosa?[¶](#Pourrait-on-avoir-un-affichage-complet-des-ancêtres-même-avec-les-répétitions-des-numéros-Sosa)
+## Pourrait-on avoir un affichage complet des ancêtres, même avec les répétitions des numéros Sosa?(#Pourrait-on-avoir-un-affichage-complet-des-ancêtres-même-avec-les-répétitions-des-numéros-Sosa)
 
 Je comprends que ce serait utile, mais cela pose de gros problèmes. J'ai déjà expérimenté ce trait mais je me suis rendu compte que pour les personnes qui ont beaucoup d'ancêtres, l'affichage était noyé par des références à d'autres ancêtres et devenait illisible. Sans compter que cela provoque beaucoup de calculs ("algorithme exponentiel").
 
 Si vous voulez savoir si une lignée d'ancêtre est pleine, regardez le problème à l'envers avec "ascendants manquants".
 
-## Quelle est la convention d'affichage des dates courtes ?[¶](#Quelle-est-la-convention-daffichage-des-dates-courtes-)
+## Quelle est la convention d'affichage des dates courtes ?(#Quelle-est-la-convention-daffichage-des-dates-courtes-)
 
 <pre>Dupont 1935-1950 = né en 1935, mort en 1950
 Dupont 1935-     = né en 1935, décédé date inconnue
@@ -4571,13 +4566,13 @@ Dupont †         = date de naissance inconnue, décédé date inconnue
 
 Cette convention ne se refère pas un un "standard" particulier. Si vous connaissez une meilleure convention, plus connue, plus standard, n'hésitez pas à m'en faire part. Merci.
 
-## Dans un formulaire de mise à jour, j'ai rempli certains champs mais ils disparaissent[¶](#Dans-un-formulaire-de-mise-à-jour-jai-rempli-certains-champs-mais-ils-disparaissent)
+## Dans un formulaire de mise à jour, j'ai rempli certains champs mais ils disparaissent(#Dans-un-formulaire-de-mise-à-jour-jai-rempli-certains-champs-mais-ils-disparaissent)
 
 Certains champs ne sont pris en compte que dans certaines circonstances. Ainsi si une personne est notée "vivante", les champs "date" et "lieu" de décès sont ignorés. Si, dans un formulaire "famille", le champ "séparé" est sélectionné, le champ "date de divorce" est ignoré. Si l'indication d'une personne est "Relier" (au lieu de "Créer"), les champs de sexe, de date et de lieu sont ignorés. Etc.
 
 Généralement, dans des formulaires de ce genre, les choix sont automatiquement invalidés ou revalidés quand on sélectionne tel ou tel bouton. Il n'est pas possible de programmer cela du fait que GeneWeb se limite au HTML pur: il faudrait pour cela utiliser du JavaScript ce qui est contraire à mes principes (voir la question sur les formulaires de mise à jour des familles).
 
-## Lorsqu'on fait une recherche par lieu/patronyme, si le résultat donne plusieurs personnes pour un patronyme, seule la première personne est accessible[¶](#Lorsquon-fait-une-recherche-par-lieupatronyme-si-le-résultat-donne-plusieurs-personnes-pour-un-patronyme-seule-la-première-personne-est-accessible)
+## Lorsqu'on fait une recherche par lieu/patronyme, si le résultat donne plusieurs personnes pour un patronyme, seule la première personne est accessible(#Lorsquon-fait-une-recherche-par-lieupatronyme-si-le-résultat-donne-plusieurs-personnes-pour-un-patronyme-seule-la-première-personne-est-accessible)
 
 En effet. Dans une première version, j'avais mis un lien vers le patronyme lui-même, et non pas vers une personne, mais quand le patronyme contient beaucoup de gens, on ne sait pas du tout qui parmi ces personnes est concerné par ce "lieu" et il est difficile de voir lesquels.
 
@@ -4585,13 +4580,13 @@ Donner la première personne est plus "informatif". Certes, c'est incomplet, et 
 
 Vous pouvez accéder à la liste des personnes de ce patronyme en cliquant sur le patronyme dans la page de la personne affichée.
 
-## Quand je navigue dans ma base de données, il m'arrive d'avoir le message "boucle probable dans la base de données: quelqu'un est son propre ancêtre"[¶](#Quand-je-navigue-dans-ma-base-de-données-il-marrive-davoir-le-message-boucle-probable-dans-la-base-de-données-quelquun-est-son-propre-ancêtre)
+## Quand je navigue dans ma base de données, il m'arrive d'avoir le message "boucle probable dans la base de données: quelqu'un est son propre ancêtre"(#Quand-je-navigue-dans-ma-base-de-données-il-marrive-davoir-le-message-boucle-probable-dans-la-base-de-données-quelquun-est-son-propre-ancêtre)
 
 Votre base de données vient probablement d'un GEDCOM (ça ne peut pas arriver avec une base de données créée sous GeneWeb). Au moment de l'import GEDCOM, cette erreur a été détectée mais la base a quand même été construite. Néanmoins, certaines fonctionnalités ne peuvent pas fonctionner, comme le calcul de parenté ou, simplement l'affichage d'ancêtres.
 
 Pour réparer ce problème, il faut savoir de quelle personne ou de quelles personnes il s'agit. Recréez votre base à partir du GEDCOM (si vous avez fait des changements dans votre base, pour éviter de l'écraser, vous pouvez créer une autre base en choisissant un nom différent). Si vous utilisez des commandes intéractives, regardez ce qui est affiché par "ged2gwb". Si vous utilisez [gwsetup](#gwsetup), après l'import, allez dans le menu principal et cliquez sur "traces de la dernière commande". Les personnes qui sont leur propre ancêtre y sont indiquées sous le message (en anglais): " **_Untel_** is his/her own ancestor".
 
-## J'ai cherché "Lemieux" et ça m'a répondu "Louis Maheux"[¶](#Jai-cherché-Lemieux-et-ça-ma-répondu-Louis-Maheux)
+## J'ai cherché "Lemieux" et ça m'a répondu "Louis Maheux"(#Jai-cherché-Lemieux-et-ça-ma-répondu-Louis-Maheux)
 
 GeneWeb fait une correction d'orthographe qui peut parfois donner des résultats étranges, en effet. Cette correction s'applique pour les prénoms, pour les patronymes, et pour les noms complets.
 
@@ -4608,21 +4603,21 @@ Ainsi, le prénom "Jean Charles" a pour signature: "JN CRL", qui est la même qu
 
 Pour l'exemple donné en titre, "Lemieux", la signature est "LMX" qui est la même, à l'espace près, que "Louis Maheux": "L MX". Si vous voulez une recherche par le patronyme "Lemieux", cliquez sur le bouton "patronyme" avant le bouton "ok".
 
-## Pourquoi les champs "source" dans les gedcom ne sont-ils pas pris en compte?[¶](#Pourquoi-les-champs-source-dans-les-gedcom-ne-sont-ils-pas-pris-en-compte)
+## Pourquoi les champs "source" dans les gedcom ne sont-ils pas pris en compte?(#Pourquoi-les-champs-source-dans-les-gedcom-ne-sont-ils-pas-pris-en-compte)
 
 En fait, les sources ne sont pris en compte que s'ils sont sous forme de texte, car GeneWeb n'a pas prévu de les enregistrer autrement. S'ils sont représentés par une structure source, GeneWeb ne sait pas les traiter car il ne sait pas à quoi correspondent les éléments de cette structure.
 
 Astuces : importez votre Gedcom sur GeneaNet puis exporter le fichier gw sur GeneaNet pour le réimporter sur Geneweb
 
-## Je souhaites récupérer les sources de GeneWeb comment faire ?[¶](#Je-souhaites-récupérer-les-sources-de-GeneWeb-comment-faire-)
+## Je souhaites récupérer les sources de GeneWeb comment faire ?(#Je-souhaites-récupérer-les-sources-de-GeneWeb-comment-faire-)
 
-installer subversion  
-svn co [http://opensource.geneanet.org/svn/geneweb/trunk](http://opensource.geneanet.org/svn/geneweb/trunk)  
+installer subversion
+svn co [http://opensource.geneanet.org/svn/geneweb/trunk](http://opensource.geneanet.org/svn/geneweb/trunk)
 svn update trunk
 
 Le lieu de dépôt a changé; il semble que le dépôt actuel soit à l'adresse [https://github.com/geneanet/geneweb.git/trunk](https://github.com/geneanet/geneweb.git/trunk)
 
-## Je suis sous Linux 64bit et cela ne fonctionne pas[¶](#Je-suis-sous-Linux-64bit-et-cela-ne-fonctionne-pas)
+## Je suis sous Linux 64bit et cela ne fonctionne pas(#Je-suis-sous-Linux-64bit-et-cela-ne-fonctionne-pas)
 
     Vous devez installer les packages ia32-libs & util-linux
 
@@ -4630,7 +4625,7 @@ Le lieu de dépôt a changé; il semble que le dépôt actuel soit à l'adresse 
 
 <a name="Fr_Recover"></a>
 
-# <a name="Fr_Recover">Récupérer une base</a>[¶](#Récupérer-une-base)
+# <a name="Fr_Recover">Récupérer une base</a>(#Récupérer-une-base)
 
 En installant une nouvelle version de GeneWeb, vous voulez probablement récupérer votre base de données.
 
@@ -4646,14 +4641,14 @@ Par contre, si vous étiez parti d'une base vide ou d'un fichier GEDCOM et que v
 *   Lancez le nouveau "gwd" et regardez si votre base est acceptée ou non en la consultant dans le navigateur.
 *   Si elle ne l'est pas, vous devez la recréer. Effectuez les opérations suivantes:
     *   Remettez "dupont.gwb" dans l'ancien répertoire.
-    *   Lancez une fenêtre de commandes interactives. Allez dans l'ancien répertoire (commande "cd") et tapez:  
+    *   Lancez une fenêtre de commandes interactives. Allez dans l'ancien répertoire (commande "cd") et tapez:
 
-        <pre>gwu dupont.gwb > toto.gw 
+        <pre>gwu dupont.gwb > toto.gw
         </pre>
 
         Remarque: cette commande s'appelait "gwb2gw" dans de précédentes versions. Si vous l'avez sous ce nom-là, c'est bien elle qu'il faut utiliser.
     *   Copiez le fichier "toto.gw" dans le nouveau répertoire.
-    *   Dans la fenêtre de commande interactive, allez dans le nouveau répertoire (commande "cd") et tapez:  
+    *   Dans la fenêtre de commande interactive, allez dans le nouveau répertoire (commande "cd") et tapez:
 
         <pre>gwc -nc toto.gw -o dupont
         </pre>
@@ -4669,7 +4664,7 @@ Retour vers [Mode d'Emploi](#Mode d'Emploi)
 
 <a name="Fr_Server"></a>
 
-# <a name="Fr_Server">Serveur ou CGI</a>[¶](#Serveur-ou-CGI)
+# <a name="Fr_Server">Serveur ou CGI</a>(#Serveur-ou-CGI)
 
 **Gwd**, quand il est lancé, est un serveur. En principe, la troisième adresse: "http://ordinateur:2317/base" est celle à utiliser pour les gens de l'extérieur.
 
@@ -4685,26 +4680,26 @@ Si vous êtes sous Unix ou Windows NT (donc pas Windows 95), vous avez dû entre
 
 Vous avez alors deux solutions pour résoudre ce problème: l'installation en "service" et en l'installation en "cgi".
 
-## Installation en "service "[¶](#Installation-en-service-)
+## Installation en "service "(#Installation-en-service-)
 
 Dans ce mode de fonctionnement, vous n'avez pas besoin qu'un serveur Web soit installé sur votre ordinateur. **Gwd** **_est_** un serveur Web à lui tout seul. Sa seule différence avec les autres serveurs, c'est qu'il ne sert que de la généalogie.
 
-*   Si vous êtes sous Unix, au lieu de taper juste " **Gwd** ", tapez:  
+*   Si vous êtes sous Unix, au lieu de taper juste " **Gwd** ", tapez:
 
     <pre>nohup gwd 2>&1 &             (sous "sh", "ksh", "bash")
     nohup gwd >& nohup.out &     (sous "csh", "tcsh")
     </pre>
 
     Vous pourrez alors vous déconnecter. **Gwd** continuera à tourner et enverra sa trace sur le fichier "nohup.out" que vous pourrez consulter plus tard. Pour l'arrêter, il faut regarder quel est son numéro de processus, avec la commande "ps" et le tuer avec la commande "kill".
-*   Si vous êtes sous Windows NT, vous pouvez installer "gwd" en "service" en utilisant l'utilitaire "srvany.exe", en étant connecté en tant qu'administrateur. À partir de Windows NT Ressource Kit, vous avez besoin de: srvany.exe, instsrv.exe, peut-être srvinstw.exe et delsrv.exe, too. D'abord, copiez srvany.exe dans un répertoire (dossier) de votre ordinateur (par exemple C:\GeneWeb) et installez-le en service (un utilitaire graphique sympa pour ça est srvinstw.exe):  
+*   Si vous êtes sous Windows NT, vous pouvez installer "gwd" en "service" en utilisant l'utilitaire "srvany.exe", en étant connecté en tant qu'administrateur. À partir de Windows NT Ressource Kit, vous avez besoin de: srvany.exe, instsrv.exe, peut-être srvinstw.exe et delsrv.exe, too. D'abord, copiez srvany.exe dans un répertoire (dossier) de votre ordinateur (par exemple C:\GeneWeb) et installez-le en service (un utilitaire graphique sympa pour ça est srvinstw.exe):
 
     <pre>instsrv GeneWebServer c:\GeneWeb\srvany.exe
     </pre>
 
-    Dans Services dans le panneau de configuration, cliquez GeneWebServer, puis sur Startup et choisissez Automatique ou Manuel. Dans la boite "se connecter comme", choisissez le compte sous lequel le service sera lancé et son mot de passe (c'est nécessaire pour avoir accès au réseau). GeneWeb sera lancé en présisant les clés "registry" avec regedt32:  
+    Dans Services dans le panneau de configuration, cliquez GeneWebServer, puis sur Startup et choisissez Automatique ou Manuel. Dans la boite "se connecter comme", choisissez le compte sous lequel le service sera lancé et son mot de passe (c'est nécessaire pour avoir accès au réseau). GeneWeb sera lancé en présisant les clés "registry" avec regedt32:
 
     <pre>1\. sous HKLM\System\CurrentControlSet\Services\GeneWebServer créez
-       une nouvelle clé "Parameters" 
+       une nouvelle clé "Parameters"
     </pre>
 
     <pre>2\. créez là deux nouvelles valeurs (type REG_SZ) Application et
@@ -4715,11 +4710,11 @@ Dans ce mode de fonctionnement, vous n'avez pas besoin qu'un serveur Web soit in
 
     Maintenant, vous pouvez contrôler le service GeneWeb dans le panneau de configuration -> Services -> GeneWebServer "Startup"/"Stop" ou en tapant "net start GeneWebServer" ou "net stop GeneWebServer" à l'invite de commandes. Pour enlever GeneWebServer, l'arrêter et taper "delsrv GeneWebServer" ou "instsrv GeneWebServer remove".
 
-## Installation en "cgi"[¶](#Installation-en-cgi)
+## Installation en "cgi"(#Installation-en-cgi)
 
 Dans ce mode de fonctionnement, il faut qu'un serveur Web soit installé sur votre ordinateur. Les "cgi" sont des programmes que le serveur Web peut lancer. Seul l'administrateur système est autorisé à ajouter des "cgi". Il faut donc préalablement lui demander la permission.
 
-*   Sous Unix, si vous avez par exemple installé GeneWeb dans le répertoire "/home/dupont/geneweb", fabriquez un fichier que vous allez nommer "geneweb" et contenant les lignes suivantes:  
+*   Sous Unix, si vous avez par exemple installé GeneWeb dans le répertoire "/home/dupont/geneweb", fabriquez un fichier que vous allez nommer "geneweb" et contenant les lignes suivantes:
 
     <pre>#!/bin/sh
     DIR=/home/dupont/geneweb/gw
@@ -4727,25 +4722,25 @@ Dans ce mode de fonctionnement, il faut qu'un serveur Web soit installé sur vot
     $DIR/gwd -cgi 2>/dev/null
     </pre>
 
-    Rendez ce shell script exécutable (chmod +x geneweb) et demandez à votre administrateur système d'installer ce fichier dans le répertoire des "cgi". Demandez-lui également quelle est l'adresse Web à utiliser. Ce sera sûrement quelque chose du genre:  
+    Rendez ce shell script exécutable (chmod +x geneweb) et demandez à votre administrateur système d'installer ce fichier dans le répertoire des "cgi". Demandez-lui également quelle est l'adresse Web à utiliser. Ce sera sûrement quelque chose du genre:
 
     <pre>http://gnagna.xx.fr/cgi-bin/geneweb
     </pre>
 
-    Si vous ouvrez l'adresse URL ci-dessus dans votre navigateur, vous verrez apparaître une page qui vous demandera juste "Base:". Entrez le nom de votre base. Vous pouvez aussi ajouter directement "?b=durand" à cet URL, si "durand" est le nom de votre base.  
+    Si vous ouvrez l'adresse URL ci-dessus dans votre navigateur, vous verrez apparaître une page qui vous demandera juste "Base:". Entrez le nom de votre base. Vous pouvez aussi ajouter directement "?b=durand" à cet URL, si "durand" est le nom de votre base.
     Remarques:
-    *   Si cette dernière commande ne fonctionne pas, il est possible que le serveur Web n'ait pas le droit d'accès à la base ni aux autres répertoires. Effectuez les opérations suivantes:  
+    *   Si cette dernière commande ne fonctionne pas, il est possible que le serveur Web n'ait pas le droit d'accès à la base ni aux autres répertoires. Effectuez les opérations suivantes:
 
         <pre>cd /home/dupont/geneweb/gw
         chmod 777 . lang images base.gwb
         </pre>
 
-    *   Si cela répond mais est très lent, il se peut que ce soit dû au fait que le répertoire de la base est monté par NFS (Network File System). Il est préférable que ce ne soit pas le cas: si c'est possible, copiez donc le répertoire geneweb sur un disque local du serveur Web. Si cela ne vous est pas possible, ajoutez l'option "-nolock" dans l'appel de la commande Gwd du fichier "geneweb" ci-dessus:  
+    *   Si cela répond mais est très lent, il se peut que ce soit dû au fait que le répertoire de la base est monté par NFS (Network File System). Il est préférable que ce ne soit pas le cas: si c'est possible, copiez donc le répertoire geneweb sur un disque local du serveur Web. Si cela ne vous est pas possible, ajoutez l'option "-nolock" dans l'appel de la commande Gwd du fichier "geneweb" ci-dessus:
 
         <pre>$DIR/gwd -cgi -nolock
         </pre>
 
-*   Sous Windows NT, si vous avez par exemple installé GeneWeb dans le répertoire "c:\home\dupont\geneweb", créez un fichier que vous allez nommer "gwd.arg" et contenant les lignes suivantes:  
+*   Sous Windows NT, si vous avez par exemple installé GeneWeb dans le répertoire "c:\home\dupont\geneweb", créez un fichier que vous allez nommer "gwd.arg" et contenant les lignes suivantes:
 
     <pre>-hd
     c:\home\dupont\geneweb\gw
@@ -4754,11 +4749,11 @@ Dans ce mode de fonctionnement, il faut qu'un serveur Web soit installé sur vot
     -cgi
     </pre>
 
-    Ce sont les options que l'on peut passer à la commande "Gwd". Faire "gwd -help" pour voir l'ensemble de ces options.  
+    Ce sont les options que l'on peut passer à la commande "Gwd". Faire "gwd -help" pour voir l'ensemble de ces options.
     Demandez ensuite à votre administrateur système:
     *   D'installer le fichier "gwd.arg" dans le répertoire des "cgi".
-    *   De copier le fichier "gwd.exe" du répertoire "geneweb" dans ce même répertoire des "cgi".   
-        Demandez-lui l'adresse à utiliser. Ce sera sûrement quelque chose du genre:  
+    *   De copier le fichier "gwd.exe" du répertoire "geneweb" dans ce même répertoire des "cgi".
+        Demandez-lui l'adresse à utiliser. Ce sera sûrement quelque chose du genre:
 
         <pre>http://gnagna.xx.fr/cgi-bin/gwd.exe
         </pre>
@@ -4767,24 +4762,24 @@ Si vous ouvrez cette adresse URL dans votre navigateur, vous verrez apparaître 
 
 Remarque: si cette dernière commande ne fonctionne pas, il est possible que le serveur Web n'ait pas le droit d'accès à la base ni aux autres répertoires. Il faut donner les droits de lecture et d'écriture au répertoire "geneweb", à son sous-répertoire "gw" et aux sous-répertoires "lang", "durand.gwb", "images" (et "cnt" si ce répertoire existe).
 
-## Installation en "service" ou en "cgi"?[¶](#Installation-en-service-ou-en-cgi)
+## Installation en "service" ou en "cgi"?(#Installation-en-service-ou-en-cgi)
 
 Si vous avez le choix entre installation en "service" ou en "cgi", notez les points suivants:
 
 *   En mode "cgi", les requêtes sont indirectes, puisqu'il faut passer par le serveur Web, ce qui peut ralentir légèrement le traitement.
-*   Sous Unix, l'installation en "service" est plus facile, puisqu'elle ne nécessite pas la permission ni l'intervention de l'administrateur système (après l'installation).  
+*   Sous Unix, l'installation en "service" est plus facile, puisqu'elle ne nécessite pas la permission ni l'intervention de l'administrateur système (après l'installation).
     La plupart des hébergeurs n'autorisent pas l'installation en "service" (ou "daemon"). Il faut alors utiliser le mode "cgi".
 *   Sous Windows NT, vous devrez de toutes façons passer par votre administrateur système, lequel va sûrement préférer le mode "cgi" qui est beaucoup plus simple à installer et plus contrôlable.
 *   Évidemment, s'il n'y a pas de serveur Web sur votre ordinateur, seule l'installation en "service" est possible.
 
-## Connexion en mode "ami" ou "magicien"[¶](#Connexion-en-mode-ami-ou-magicien)
+## Connexion en mode "ami" ou "magicien"(#Connexion-en-mode-ami-ou-magicien)
 
 La connexion ne s'opère pas de la même manière :
 
 *   En mode "service", une fenêtre s'affiche, avec les cases identifiant et mot de passe.
 *   En mode "cgi", il faut rentrer dans la case de la page d'accueil les deux informations sous la forme identifiant:mot_de_ passe
 
-## Les options avancée de gwd[¶](#Les-options-avancée-de-gwd)
+## Les options avancée de gwd(#Les-options-avancée-de-gwd)
 
 <pre>Usage: gwd [options] where options are:
   -hd <dir>
@@ -4795,7 +4790,7 @@ La connexion ne s'opère pas de la même manière :
        Directory where the databases are installed.
   -wd <dir>
        Directory for socket communication (Windows) and access count.
-  -cgi 
+  -cgi
        Force cgi mode.
   -images_url <url>
        URL for GeneWeb images (default: gwd send them)
@@ -4805,7 +4800,7 @@ La connexion ne s'opère pas de la même manière :
        Select a specific address (default = any address of this computer)
   -p <number>
        Select a port number (default = 2317); > 1024 for normal users.
-  -setup_link 
+  -setup_link
        Display a link to local gwsetup in bottom of pages.
   -allowed_tags <file>
        HTML tags which are allowed to be displayed. One tag per line in file.
@@ -4813,39 +4808,39 @@ La connexion ne s'opère pas de la même manière :
        Set a wizard password: access to all dates and updating.
   -friend <passwd>
        Set a friend password: access to all dates.
-  -wjf 
+  -wjf
        Wizard just friend (permanently)
   -lang <lang>
        Set a default language (default: fr).
-  -blang 
+  -blang
        Select the user browser language if any.
   -only <address>
        Only inet address accepted.
   -auth <file>
        Authorization file to restrict access. The file must hold lines
        of the form "user:password".
-  -digest 
+  -digest
        Use Digest authorization scheme (more secure on passwords)
   -log <file>
        Redirect log trace to this file.
   -robot_xcl <cnt>,<sec>
        Exclude connections when more than <cnt> requests in <sec> seconds.
-  -min_disp_req 
+  -min_disp_req
        Minimum number of requests in robot trace (default: 6)
   -login_tmout <sec>
        Login timeout for entries with passwords in CGI mode (default 1800s)
   -redirect <addr>
        Send a message to say that this service has been redirected to <addr>
-  -trace_failed_passwd 
-       Print the failed passwords in log (except if option -digest is set) 
-  -nolock 
+  -trace_failed_passwd
+       Print the failed passwords in log (except if option -digest is set)
+  -nolock
        Do not lock files before writing.
   -max_clients <num>
        Max number of clients treated at the same time (default: no limit)
        (not cgi).
   -conn_tmout <sec>
        Connection timeout (default 120s; 0 means no limit)
-  -daemon 
+  -daemon
        Unix daemon mode.
   -chwd <comm>
        Call command when wdoc changed
@@ -4857,7 +4852,7 @@ La connexion ne s'opère pas de la même manière :
 
 <a name="Fr_shortcut"></a>
 
-# <a name="Fr_shortcut">Raccourcis clavier dans GeneWeb</a>[¶](#Raccourcis-clavier-dans-GeneWeb)
+# <a name="Fr_shortcut">Raccourcis clavier dans GeneWeb</a>(#Raccourcis-clavier-dans-GeneWeb)
 
 **Raccourcis claviers génériques disponibles selon les pages affichées :**
 
@@ -4936,45 +4931,45 @@ Si les raccourcis ne fonctionnent pas avec votre navigateur — ou votre disposi
 
 <a name="Fr_SyntaxeWiki"></a>
 
-# <a name="Fr_SyntaxeWiki">La Syntaxe Wiki de GeneWeb</a>[¶](#La-Syntaxe-Wiki-de-GeneWeb)
+# <a name="Fr_SyntaxeWiki">La Syntaxe Wiki de GeneWeb</a>(#La-Syntaxe-Wiki-de-GeneWeb)
 
 Le texte que vous allez saisir est rédigé avec la syntaxe « wiki » (utilisée notamment dans l’encyclopédie Geneawiki). Cette syntaxe vous permet de mettre en forme de façon simplifiée vos textes, de créer de nouvelles pages, etc.
 
-## Utilisation de la barre d’outils[¶](#Utilisation-de-la-barre-d’outils)
+## Utilisation de la barre d’outils(#Utilisation-de-la-barre-d’outils)
 
 ![](http://opensource.geneanet.org/attachments/30/barre-wiki.png)
 
 Sélectionnez le texte que vous désirez mettre en forme puis cliquez sur l’un des boutons de la barre d’outils. Tous n’y figurent pas, mais vous pourrez facilement utiliser la syntaxe manuelle.
 
-## Utilisation en saisie manuelle[¶](#Utilisation-en-saisie-manuelle)
+## Utilisation en saisie manuelle(#Utilisation-en-saisie-manuelle)
 
-### a) Titre de page :[¶](#a-Titre-de-page-)
+### a) Titre de page :(#a-Titre-de-page-)
 
 Pour donner un titre à votre page, insérez « TITLE= » avant le titre désiré. Le premier saut de ligne équivaut à une fin de titre.
 
-### b) Table des matières :[¶](#b-Table-des-matières-)
+### b) Table des matières :(#b-Table-des-matières-)
 
 Une table des matières est créée automatiquement pour chaque article.
 
-Pour supprimer le sommaire automatique, il suffit de mettre quelque part  
+Pour supprimer le sommaire automatique, il suffit de mettre quelque part
 
 <pre>__NOTOC__</pre>
 
-Pour modifier l’emplacement de la table des matières, il suffit de placer  
+Pour modifier l’emplacement de la table des matières, il suffit de placer
 
 <pre>__TOC__
 </pre>
 
 là où vous désirez la voir apparaître.
 
-Pour afficher une table des matières « courte » utilisez  
+Pour afficher une table des matières « courte » utilisez
 
 <pre>__SHORT_TOC__
 </pre>
 
-### c) Chapitres, sections, paragraphes :[¶](#c-Chapitres-sections-paragraphes-)
+### c) Chapitres, sections, paragraphes :(#c-Chapitres-sections-paragraphes-)
 
-Chaque titre que vous créez sera ajouté dans le sommaire.  
+Chaque titre que vous créez sera ajouté dans le sommaire.
 Il y a plusieurs niveaux de titres :
 
 <pre>= Titre niveau 1 =
@@ -4983,9 +4978,9 @@ Il y a plusieurs niveaux de titres :
 ==== Titre niveau 4 ====
 </pre>
 
-### d) Mise en forme des caractères :[¶](#d-Mise-en-forme-des-caractères-)
+### d) Mise en forme des caractères :(#d-Mise-en-forme-des-caractères-)
 
-Pour mettre en forme vos textes, utilisez les apostrophes et guillemets.  
+Pour mettre en forme vos textes, utilisez les apostrophes et guillemets.
 
 <pre> '' italique ''            : deux apostrophes
  ''' gras '''              : trois apostrophes
@@ -4996,33 +4991,33 @@ Pour décaler un texte, utilisez « : »
 
 Pour forcer un retour à la ligne, utilisez la balise HTML « <BR> » en fin de ligne.
 
-### e) Les listes :[¶](#e-Les-listes-)
+### e) Les listes :(#e-Les-listes-)
 
-Créez une liste en insérant au début de chaque ligne, un astérisque.  
+Créez une liste en insérant au début de chaque ligne, un astérisque.
 
 <pre>*   : Puce 1
 **  : Puce de niveau 2
 *** : Puce de niveau 3
 </pre>
 
-### f) Les liens :[¶](#f-Les-liens-)
+### f) Les liens :(#f-Les-liens-)
 
-Vous pouvez créer un lien vers une page existante sur votre Arbre en ligne, ou bien vers une nouvelle page. La syntaxe est la suivante :  
+Vous pouvez créer un lien vers une page existante sur votre Arbre en ligne, ou bien vers une nouvelle page. La syntaxe est la suivante :
 
 <pre>[[[nom_Page/titre du lien]]]
 </pre>
 
 Si la page n’existe pas, son nom apparaîtra quand même en couleur rouge. En cliquant sur le lien, vous arriverez sur une page vide que vous pourrez alors remplir.
 
-Pour créer un lien vers un individu, utilisez la syntaxe suivante :  
+Pour créer un lien vers un individu, utilisez la syntaxe suivante :
 
 <pre>[[prénom/nom/numéro/Titre du lien]]
 (par exemple : [[estienne/galichon/0/Fiche Estienne Galichon]] )
 </pre>
 
-### g) Les signets :[¶](#g-Les-signets-)
+### g) Les signets :(#g-Les-signets-)
 
-Cette fonction vous permettra de faire apparaître sur les fiches de votre Arbre en Ligne, un lien vers vos différentes notes.  
+Cette fonction vous permettra de faire apparaître sur les fiches de votre Arbre en Ligne, un lien vers vos différentes notes.
 Le principe est le suivant : rédigez votre texte (histoire d’une famille, d’un village, liste de cousinage, etc), en créant des liens vers des individus figurant dans votre arbre (selon le processus indiqué ci-dessus).
 
 Dans cette même note, ajoutez l’une de ces 2 balises (sous le titre de votre note par exemple) :
@@ -5052,14 +5047,14 @@ Remarque: la note doit impérativement comporter un titre, balise « TITLE »
 
 <a name="Fr_telechargement_ancienne_version"></a>
 
-# <a name="Fr_telechargement_ancienne_version">Télécharger une ancienne version</a>[¶](#Télécharger-une-ancienne-version)
+# <a name="Fr_telechargement_ancienne_version">Télécharger une ancienne version</a>(#Télécharger-une-ancienne-version)
 
-## Version 5.02[¶](#Version-502)
+## Version 5.02(#Version-502)
 
-Cette version est disponible depuis le 6 janvier 2011\. Seuls les sources sont distribuées.  
+Cette version est disponible depuis le 6 janvier 2011\. Seuls les sources sont distribuées.
 [GeneWeb - version 5.02](http://opensource.geneanet.org/attachments/download/36/geneweb-5.02.tgz)
 
-Téléchargez également ce [fichier patch](http://opensource.geneanet.org/attachments/download/37/patch-5.02-1) et appliquez-le dans une fenêtre terminal, en tapant:  
+Téléchargez également ce [fichier patch](http://opensource.geneanet.org/attachments/download/37/patch-5.02-1) et appliquez-le dans une fenêtre terminal, en tapant:
 
 <pre>patch -p 0 < patch-5.02-1
 </pre>
@@ -5072,7 +5067,7 @@ _Caractéristiques de compilation_ : Linux debian 2.6.32-5-686-bigmem #1 i686 GN
 
 <a name="Fr_Template"></a>
 
-# <a name="Fr_Template">Personnalisation des bases : les templates</a>[¶](#Personnalisation-des-bases-les-templates)
+# <a name="Fr_Template">Personnalisation des bases : les templates</a>(#Personnalisation-des-bases-les-templates)
 
 Cette partie indique comment personnaliser les pages d'accueil, les autres pages et mettre des pages associées. Elle s'adresse aux personnes ayant déjà un peu manipulé GeneWeb et qui veulent entrer dans les détails.
 
@@ -5082,7 +5077,7 @@ Cette partie indique comment personnaliser les pages d'accueil, les autres pages
 *   [Personnalisation de toutes les pages](#Personnalisation de toutes les pages)
 *   [Personnaliser les fiches individu](#Personnaliser les fiches individu)
 
-## Page d'accueil[¶](#Page-daccueil)
+## Page d'accueil(#Page-daccueil)
 
 La page d'accueil est construite à partir de fichiers texte, les fichiers "start.txt" fournis avec la distribution de GeneWeb. Il est possible de modifier ces fichiers et/ou d'en faire une version spécifique pour une base de données.
 
@@ -5109,7 +5104,7 @@ Les fichiers "hdir/lang/lg/start.txt" sont fournis avec la distribution. Pour vo
 
 Attention cependant : d'une version de GeneWeb à l'autre, les fichiers "start.txt" peuvent être améliorés. Si vous prenez une nouvelle version et voulez profiter des améliorations, regardez si les fichiers "start.txt" ont été modifiés et incluez leurs modifications dans vos fichiers personnalisés.
 
-## Macros[¶](#Macros)
+## Macros(#Macros)
 
 Comme indiqué précédemment, les fichiers de pages d'accueil ne sont pas du pur HTML. Ils contiennent des "macros". Ce sont des séquences commençant par le caractère "%" suivi par une lettre. Exemples : "%s", "%x", etc.
 
@@ -5133,7 +5128,7 @@ Voici le sens des macros "%":
     *   "%c" : nombre d'accès à la page d'accueil.
     *   "%q" : nombre de requêtes.
     *   "%d" : date de la première consultation.
-*   **Conditionnels.**  
+*   **Conditionnels.**
     Les conditionnels commencent par "%I" suivi d'une expression booléenne (vrai ou faux) et se terminent par "%E". Le texte entre ces deux macros est affiché si et seulement si l'expression booléenne est vraie. Une expression booléenne est soit :
     *   "f" : on est "ami"
     *   "w" : on est "magicien"
@@ -5147,7 +5142,7 @@ Voici le sens des macros "%":
     *   "a" : il y a une [restriction globale d'accès](#restriction globale d'accès) à la base de données
     *   "N" : contraire de l'expression qui suit
     *   "|" : "ou" logique entre les deux expressions qui suivent
-    *   "&" : "et" logique entre les deux expressions qui suivent   
+    *   "&" : "et" logique entre les deux expressions qui suivent
         Exemples :
     *   afficher le texte s'il y a une recherche par titre: %It...%E
     *   afficher le texte si on est ni "magicien" ni "ami": %I&NwNf...%E
@@ -5168,13 +5163,13 @@ Certaines macros font référence à des **variables contextuelles**. Ce sont :
 *   lang : langue.
 *   iz : numéro de l'éventuelle personne prise comme référence Sosa.
 
-## Pages associées[¶](#Pages-associées)
+## Pages associées(#Pages-associées)
 
 Dans votre page d'accueil personnalisée, vous pouvez mettre des liens vers des fichiers associés qui seront traités par GeneWeb de la même façon : les macros y seront transformées.
 
 Par exemple, si vous voulez mettre une page spéciale sur les personnes célèbres de votre base, faites un fichier que vous nommerez "celebres.txt" et que vous mettrez dans le répertoire "bdir/lang/lg" ou le répertoire "bdir/lang" (voir première section).
 
-La requête d'accès à "celebres.txt" s'écrit : "m=H;v=celebres". Dans la page d'accueil, vous mettrez donc :  
+La requête d'accès à "celebres.txt" s'écrit : "m=H;v=celebres". Dans la page d'accueil, vous mettrez donc :
 
 <pre>Les gens <a href="%sm=H;v=celebres">célèbres</a>
 de ma base.
@@ -5187,7 +5182,7 @@ Les macros particulièrement intéressantes sont :
 *   "%b" que vous pourrez mettre dans le tag "<body>" en l'écrivant "<body%b>".
 *   "%s" que vous pourrez mettre dans les liens.
 
-Exemple de phrase dans "celebres.txt" :  
+Exemple de phrase dans "celebres.txt" :
 
 <pre>Voyez mon cousin <a href="%sp=louis;n=de+bourbon;oc=5">
 Louis XIV</a> et mes
@@ -5199,7 +5194,7 @@ Voyez également comment faire correctement des [liens](#liens) vers des pages d
 
 Remarquez que la "requête évoluée" fonctionne comme un fichier associé, de nom "advanced.txt".
 
-## Personnalisation de toutes les pages[¶](#Personnalisation-de-toutes-les-pages)
+## Personnalisation de toutes les pages(#Personnalisation-de-toutes-les-pages)
 
 Les pages, y compris la page d'accueil, peuvent être personnalisées à trois endroits :
 
@@ -5207,7 +5202,7 @@ Les pages, y compris la page d'accueil, peuvent être personnalisées à trois e
 *   De même, vous pouvez ajouter un fichier de nom **base.trl** qui sera inséré derrière le copyright de GeneWeb à chaque page.
 *   Enfin, vous avez la possibilité de positionner le fond d'écran et les couleurs utilisés via la [css](#css).
 
-## Personnaliser les fiches individu[¶](#Personnaliser-les-fiches-individu)
+## Personnaliser les fiches individu(#Personnaliser-les-fiches-individu)
 
 Depuis la version 6.04 de Geneweb, il est possible de personnaliser simplement les fiches individu. Voici les éléments disponibles :
 
@@ -5384,7 +5379,7 @@ Par défaut, GeneWeb affichera sur la fiche perso les éléments suivants :
 
 Pour modifier le contenu de votre fiche, il faut modifier le fichier gwf.
 
-Vous devez écrire les éléments (voir la liste des éléments possible ci-dessous) que vous voulez sous cette forme (exemple pris par rapport à l'affichage par défaut) :  
+Vous devez écrire les éléments (voir la liste des éléments possible ci-dessous) que vous voulez sous cette forme (exemple pris par rapport à l'affichage par défaut) :
 
 <pre>perso_module_0=etat_civil
 perso_module_1=parent_simple
@@ -5396,12 +5391,12 @@ perso_module_6=sources
 perso_module_7=arbre_3gen_v_photo
 </pre>
 
-Il faut aussi ajouter une dernière ligne qui dit combien de template il y a en tout :  
+Il faut aussi ajouter une dernière ligne qui dit combien de template il y a en tout :
 
 <pre>perso_module_tplnb=8
 </pre>
 
-Notez bien la syntaxe utilisée :  
+Notez bien la syntaxe utilisée :
 perso_module_ suivi du numéro dans lequel vous voulez que l’élément apparaisse (en commençant à 0), puis le nom de l'élément.
 
 La liste des éléments possibles est la suivante :
@@ -5428,7 +5423,7 @@ La liste des éléments possibles est la suivante :
 
 Bien entendu, les autres templates (a, b, c, d, f, h, m) sont toujours accessibles comme avant.
 
-## Plus d'informations[¶](#Plus-dinformations)
+## Plus d'informations(#Plus-dinformations)
 
 Consultez aussi ces 3 sites :
 
@@ -5442,45 +5437,45 @@ Consultez aussi ces 3 sites :
 
 <a name="Fr_templm"></a>
 
-# <a name="Fr_templm">Fr templm</a>[¶](#Fr-templm)
+# <a name="Fr_templm">Fr templm</a>(#Fr-templm)
 
-## Configuration de templm pour GeneWeb 7.00[¶](#Configuration-de-templm-pour-GeneWeb-700)
+## Configuration de templm pour GeneWeb 7.00(#Configuration-de-templm-pour-GeneWeb-700)
 
-### fichier : ../bases/ _mabase_ .gwf[¶](#fichier-bases-mabase-gwf)
+### fichier : ../bases/ _mabase_ .gwf(#fichier-bases-mabase-gwf)
 
-<pre>css=     
+<pre>css=
 
 # Feuille de style :
 # css=  : affichage sur fond gris (css.txt)
 # css=1 : affichage sur fond noir (css1.txt)
 
-datalist_occu=     
+datalist_occu=
 
 # Liste des professions sur le formulaire individu et famille :
 # datalist_occu=  : ne fait rien
 # datalist_occu=1 : charge toute la liste en une fois
 # datalist_occu=2 : charge une petite liste après la saisie de 3 caractères
 
-datalist_place=     
+datalist_place=
 
 # Liste des lieux sur le formulaire individu et famille :
 # datalist_place=  : ne fait rien
 # datalist_place=1 : charge toute la liste en une fois
 # datalist_place=2 : charge une petite liste après la saisie de 3 caractères
 
-datalist_src=     
+datalist_src=
 
 # Liste des sources sur le formulaire individu et famille :
 # datalist_src=  : ne fait rien
 # datalist_src=1 : charge toute la liste en une fois
 # datalist_src=2 : charge une petite liste après la saisie de 3 caractères
 
-event_age=     
+event_age=
 
-# Sur la page d'une personne, affiche l'âge des parents à la naissance et 
+# Sur la page d'une personne, affiche l'âge des parents à la naissance et
 # l'âge de la personne pour chaque événement.
 
-jquery=     
+jquery=
 
 # Fonctions jquery :
 # 1\. fiche d'une personne :
@@ -5489,51 +5484,51 @@ jquery=
 #     - recherche des lieux, sources, professions
 #     - recherche si les témoins existent
 
-max_dates=     
+max_dates=
 
 # Dans les statistiques, désactive les liens 'chemin le plus court'
 # si plus de n dates
 
-maxlev=     
+maxlev=
 
 # Nombre de générations descendantes affichées sur la page d'une personne.
 # Si maxlev est supérieur à 1, alors les arrière-grands-parents s'affichent.
 
-menu=     
+menu=
 
 # Sur la page d'une personne :
 # menu=  : affiche le menu déroulant en haut de la page
 # menu=1 : affiche le menu non déroulant en bas de la page
 
-misc=     
+misc=
 
 # Sur la page d'une personne, affiche le lien wiki (prenom/patronyme/0/Prénom PATRONYME)
 # et les différentes manières d'appeler la personne.
 
-move_comment=     
+move_comment=
 
-# Sur le formulaire de la famille, si pas de note de mariage, 
+# Sur le formulaire de la famille, si pas de note de mariage,
 # alors la note de l'union se déplace vers la note de mariage.
 
-particles=     
+particles=
 
 # Si uppercase=yes, convertit "DE PATRONYME" en "de PATRONYME".
 
-setup_http=non modifiable ici     
+setup_http=non modifiable ici
 
 # URL de 'gwstp'. Par défaut : http://localhost:2316/
 
-setup_link=     
+setup_link=
 
 # Affiche le menu 'gwstp' sur la page d'une personne.
 
-uppercase=     
+uppercase=
 
 # Dans les formulaires, convertit prénom patronyme en Prénom PATRONYME.
 
-wide=     
+wide=
 
-# Sur la page d'une persone : 
+# Sur la page d'une persone :
 # yes : affichage sur une colonne (÷)
 # no  : affichage sur deux colonnes (·|·)</pre>
 
@@ -5541,7 +5536,7 @@ wide=
 
 <a name="Fr_Translate"></a>
 
-# <a name="Fr_Translate">Interface de traduction</a>[¶](#Interface-de-traduction)
+# <a name="Fr_Translate">Interface de traduction</a>(#Interface-de-traduction)
 
 contient les textes de GeneWeb non traduit dans les langues connues de GeneWeb.
 
@@ -5549,7 +5544,7 @@ contient les textes de GeneWeb non traduit dans les langues connues de GeneWeb.
 
 <a name="Fr_Update"></a>
 
-# <a name="Fr_Update">Modifier sa base de données</a>[¶](#Modifier-sa-base-de-données)
+# <a name="Fr_Update">Modifier sa base de données</a>(#Modifier-sa-base-de-données)
 
 Cette partie vous indique comment faire des modifications dans une base de données en utilisant votre navigateur. Si le propriétaire de la base de données a mis un mot de passe, vous devrez le rentrer dans la page d’accueil pour avoir accès à ces différentes possibilités de mises à jour.
 
@@ -5578,7 +5573,7 @@ Avant d’entrer dans le vif du sujet, il est important de comprendre les notion
     *   8.2\. [Affichage, documentation](#Affichage, documentation)
 *   9\. [Requêtes diverses](#Requêtes diverses)
 
-## 1\. Prénoms, patronymes, numéros[¶](#1-Prénoms-patronymes-numéros)
+## 1\. Prénoms, patronymes, numéros(#1-Prénoms-patronymes-numéros)
 
 Chaque personne de la base est repérée de manière unique par son prénom, son patronyme et un numéro, ce dernier servant à distinguer deux personnes ayant même prénom et même patronyme. Cet ensemble s'appelle la "clé" de la personne.
 
@@ -5610,7 +5605,7 @@ Notez aussi que ce numéro n'a rien à voir avec un numéro de prénom des perso
 
 Mais la plupart du temps, il n'est pas besoin de spécifier un numéro. Ne mettez rien: ce sera 0 par défaut et c'est bien.
 
-## 2\. Personnes et Familles[¶](#2-Personnes-et-Familles)
+## 2\. Personnes et Familles(#2-Personnes-et-Familles)
 
 Les bases de données GeneWeb, en interne, comportent deux notions principales : les personnes et les familles :
 
@@ -5619,7 +5614,7 @@ Les bases de données GeneWeb, en interne, comportent deux notions principales :
 
 Les modifications de la base sont simplement et exclusivement des mises à jour des "personnes" et des "familles" : ajout, modification, suppression.
 
-## 3\. Accès aux mises à jour[¶](#3-Accès-aux-mises-à-jour)
+## 3\. Accès aux mises à jour(#3-Accès-aux-mises-à-jour)
 
 Si vous êtes bien sûrs d'avoir compris les deux sections précédentes, vous allez pouvoir commencer.
 
@@ -5673,11 +5668,11 @@ Ainsi "Supprimer" ne supprimera la personne que si vous faites "Ok" dans la page
 
 Ainsi dans "Ajouter/Parents", le nom de famille du père est prérempli. Mais cela est juste une commodité due au fait qu'il est fréquent qu'un père et son enfant aient le même patronyme : mais si le père porte un autre patronyme, vous pouvez parfaitement le changer.
 
-## 4\. Quelques points particuliers[¶](#4-Quelques-points-particuliers)
+## 4\. Quelques points particuliers(#4-Quelques-points-particuliers)
 
 Ces points sont mis en avant parce que ce sont des pièges possibles : suivez bien la procédure indiquée.
 
-### 4.1\. Comment modifier le prénom ou le patronyme d'un enfant[¶](#41-Comment-modifier-le-prénom-ou-le-patronyme-dun-enfant)
+### 4.1\. Comment modifier le prénom ou le patronyme d'un enfant(#41-Comment-modifier-le-prénom-ou-le-patronyme-dun-enfant)
 
 Exemple : dans la famille de "Jean Dupont" et "Christine Durand", un des enfants a été nommé "Robert", alors qu'il s'appelle en fait "Philippe".
 
@@ -5687,13 +5682,13 @@ Ce qu'il faut faire :
 
 Ce qu'il ne faut surtout pas faire :
 
-*   Il ne faut surtout pas utiliser "Modifier/Famille".  
+*   Il ne faut surtout pas utiliser "Modifier/Famille".
     Si vous le faites et que vous changez "Robert" en "Philippe" dans le formulaire :
     *   Cela coupera la connexion entre "Robert" et ses parents, lequel continuera imperturbablement à s'appeler "Robert Dupont", mais sans parents.
     *   Cela mettra "Philippe Dupont", s'il existe et n'a pas déjà des parents, comme enfant du couple.
     *   Mais si ce "Philippe Dupont" n'existe pas dans la base ou bien s'il existe mais a déjà des parents, il y aura un message d'erreur, et rien ne sera modifié (heureusement).
 
-### 4.2\. Comment ajouter un enfant dans une famille[¶](#42-Comment-ajouter-un-enfant-dans-une-famille)
+### 4.2\. Comment ajouter un enfant dans une famille(#42-Comment-ajouter-un-enfant-dans-une-famille)
 
 Par exemple, dans la famille de "Jean Dupont" et de "Christine Durand", vous voulez ajouter "Hubert", comme enfant :
 
@@ -5709,9 +5704,9 @@ Ce qu'il ne faut surtout pas faire :
 
 Le choix "Ajouter/Parents" est plutôt destiné à ajouter des parents à un de vos ancêtres, pour remonter un peu plus haut. Ce choix crée aussi une nouvelle famille.
 
-## 5\. Formulaires[¶](#5-Formulaires)
+## 5\. Formulaires(#5-Formulaires)
 
-### 5.1\. Ajouter une Famille[¶](#51-Ajouter-une-Famille)
+### 5.1\. Ajouter une Famille(#51-Ajouter-une-Famille)
 
 Vous tomberez sur ce formulaire intitulé "Ajouter/Famille" :
 
@@ -5725,7 +5720,7 @@ Ce qui veut dire que si vous vous rendez compte que êtes trompé après avoir v
 
 Reportez-vous donc au paragraphe suivant pour le fonctionnement du formulaire.
 
-### 5.2\. Modifier une Famille[¶](#52-Modifier-une-Famille)
+### 5.2\. Modifier une Famille(#52-Modifier-une-Famille)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Modifier/Famille". Le formulaire sera prérempli du "patronyme", "prénom", "numéro" du père, de la mère, et des enfants, ainsi que de toutes les autres éventuelles informations relatives à cette famille.
 
@@ -5787,15 +5782,15 @@ Vous y verrez peut-être également des remarques. Elles concernent des incohér
 
 En cliquant sur un des parents, vous verrez apparaître sa fiche personnelle. Mais votre mise à jour ne sera pas forcément visible. Les navigateurs Web conservent fréquemment en mémoire les pages déjà vues, et vous donneront probablement l'ancienne version. Faites alors "recharger la page" dans votre navigateur pour voir réellement vos modifications.
 
-*   Soit : **Erreur**  
-    La page indiquera l'erreur rencontrée. Revenez alors en arrière et corrigez. Vous pouvez aussi abandonner la modification… en ne faisant rien et en vous contentant de vous remettre à naviguer dans la base.  
-    Si l'erreur vous indique qu'une certaine personne existe déjà, c'est que vous avez voulu créer une personne dont la combinaison "prénom", "patronyme", "numéro" est déjà présente dans la base.  
+*   Soit : **Erreur**
+    La page indiquera l'erreur rencontrée. Revenez alors en arrière et corrigez. Vous pouvez aussi abandonner la modification… en ne faisant rien et en vous contentant de vous remettre à naviguer dans la base.
+    Si l'erreur vous indique qu'une certaine personne existe déjà, c'est que vous avez voulu créer une personne dont la combinaison "prénom", "patronyme", "numéro" est déjà présente dans la base.
     Solution :
     *   Si vous vouliez effectivement créer une nouvelle personne, revenez en arrière et changez son numéro. Remarquez que la page d'erreur vous a indiqué le premier numéro libre, donc disponible : choisissez celui-là ou un autre. S'il y a plusieurs personnes ayant ce même nom, leur liste est donnée.
-    *   Si c'est bien de cette personne-là dont vous vouliez parler, revenez en arrière et changez le "Créer" en "Relier".   
+    *   Si c'est bien de cette personne-là dont vous vouliez parler, revenez en arrière et changez le "Créer" en "Relier".
         Si l'erreur vous indique qu'une certaine personne n'existe pas, c'est que vous avez fait "Relier" en regard d'une personne non existante. Peut-être vous êtes-vous trompé sur son numéro? Ou bien vouliez-vous en fait créer une nouvelle personne?
 
-### 5.3\. Supprimer une Famille[¶](#53-Supprimer-une-Famille)
+### 5.3\. Supprimer une Famille(#53-Supprimer-une-Famille)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Supprimer/Famille".
 
@@ -5805,7 +5800,7 @@ Si vous faites "Ok", une nouvelle page apparait avec juste le titre "Famille sup
 
 La famille est supprimée de la base : le père, la mère est les enfants s'éparpillent dans la nature. Cependant, aucun d'entre eux n'est supprimé de la base : Le père et la mère ne sont plus mariés, ils n'ont plus ces enfants-là (ils peuvent en avoir d'autres avec d'autres mariages, lesquels persistent), les enfants n'ont plus de parents.
 
-### 5.4\. Modifier une Personne[¶](#54-Modifier-une-Personne)
+### 5.4\. Modifier une Personne(#54-Modifier-une-Personne)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Modifier". Le formulaire sera prérempli de toutes les informations individuelles de cette personne.
 
@@ -5843,10 +5838,10 @@ Si vous ne précisez pas de nom de fichier, il y a un nom par défaut.
 
 Ce nom est constitué : du prénom, d'un point, du numéro, d'un autre point, du nom de famille, tout en minuscules, sans accents et tous les caractères qui ne sont pas des lettres sont convertis en caractère souligné ("_").
 
-Exemple, la personne nommée "Anne-Cécile Dupont de Nemours" aura pour nom d’image par défaut :  
+Exemple, la personne nommée "Anne-Cécile Dupont de Nemours" aura pour nom d’image par défaut :
 
-<pre> 
-anne_cecile.0.dupont_de_nemours 
+<pre>
+anne_cecile.0.dupont_de_nemours
 </pre>
 
 GeneWeb cherchera un fichier portant ce nom suivi de ".gif", ".jpg" ou ".png" dans le répertoire des images de la base cité ci-dessus.
@@ -5949,7 +5944,7 @@ Si l'erreur vous indique que la personne existe déjà, c'est que vous avez modi
 
 Solution : revenez en arrière et changez le numéro. Remarquez que la page d'erreur vous a indiqué le premier numéro libre, donc disponible. Vous pouvez choisir celui-là ou un autre. S'il y a plusieurs personnes ayant ce même nom, leur liste est donnée.
 
-### 5.5\. Supprimer une Personne[¶](#55-Supprimer-une-Personne)
+### 5.5\. Supprimer une Personne(#55-Supprimer-une-Personne)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Supprimer".
 
@@ -5961,7 +5956,7 @@ La personne n'est en fait pas tout à fait supprimée. Ses informations personne
 
 Mais il subsiste toujours une "entité personne" reliée à son éventuel conjoint et à ses éventuels enfants.
 
-### 5.6\. Envoyer une image[¶](#56-Envoyer-une-image)
+### 5.6\. Envoyer une image(#56-Envoyer-une-image)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Envoyer image", à condition que le propriétaire de la base en ait donné l'[autorisation](#autorisation), et que le champ "image" de la personne soit vide.
 
@@ -5969,13 +5964,13 @@ Il s'agit d'envoyer un fichier "gif", "jpeg" ou "png" qui sera associé à la pe
 
 Note : si le champ "Image" de la personne n'est pas vide, vous n'aurez pas accès à "envoyer image". Si vous voulez le faire, faites "Mise à jour" et "Modifier personne" et effacez le contenu du champ "image".
 
-### 5.7\. Supprimer une image[¶](#57-Supprimer-une-image)
+### 5.7\. Supprimer une image(#57-Supprimer-une-image)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Supprimer image", à condition que le propriétaire de la base en ait donné l'[autorisation](#autorisation).
 
 Si vous cliquez sur "Ok", la image associée à la personne est supprimée.
 
-### 5.8\. Changer les noms des enfants.[¶](#58-Changer-les-noms-des-enfants)
+### 5.8\. Changer les noms des enfants.(#58-Changer-les-noms-des-enfants)
 
 Vous tomberez sur ce formulaire à partir d'une page personnelle après avoir cliqué sur "Mise à jour", puis "Changer noms des enfants".
 
@@ -5987,7 +5982,7 @@ Cela peut être commode pour changer le nom de famille de toute une branche : on
 
 On peut s'en servir aussi pour corriger le prénom d'un enfant d'une famille. Mais si c'est juste pour un enfant, cela peut se faire simplement avec "modifier personne".
 
-### 5.9\. Raccourcis dans les dates.[¶](#59-Raccourcis-dans-les-dates)
+### 5.9\. Raccourcis dans les dates.(#59-Raccourcis-dans-les-dates)
 
 Dans les formulaires "famille", il est possible d'ajouter directement des dates de naissance et de décès pour les personnes créées. Cela permet d'aller plus vite quand on ajoute ces personnes. Vous disposez également des raccourcis suivants concernant la précision des dates :
 
@@ -6004,7 +5999,7 @@ Et pour l'année de la date de la zone "décès" :
 
 [Plus de détails sur le calendrier et la saisie des dates](#Plus de détails sur le calendrier et la saisie des dates)
 
-## 6\. Comment fusionner deux personnes[¶](#6-Comment-fusionner-deux-personnes)
+## 6\. Comment fusionner deux personnes(#6-Comment-fusionner-deux-personnes)
 
 Cette section décrit le moyen de fusionner deux **personnes** dans une base de données, dans le cas où vous auriez mis deux fois la même personne.
 
@@ -6041,23 +6036,23 @@ Voici comment procéder. Suivez les instructions ci-dessous en faisant votre fus
 *   Remarquez que dans les formulaires de fusion de personnes ou de familles, les personnes affichées sont cliquables. Vous pouvez cliquer dessus si vous désirez vérifier que cette fusion est correcte (revenez en arrière ensuite avec votre navigateur).
 *   Notez également que vous pouvez vous arrêter à tout moment : votre base reste cohérente et les fusions que vous avez déjà faites sont enregistrées. Vous pouvez redemander plus tard la fusion de vos deux personnes du début, cela continuera la fusion là où vous l'avez laissée.
 
-## 7\. Comment fusionner deux familles[¶](#7-Comment-fusionner-deux-familles)
+## 7\. Comment fusionner deux familles(#7-Comment-fusionner-deux-familles)
 
 Pour fusionner deux familles, fusionnez d'abord les pères (s'ils sont différents) et les mères (si elles sont différentes) en suivant les directives de la section précédente.
 
 Ensuite, à partir de la page du père ou de la mère, faites "Mise à jour". Si les deux familles sont contiguës, vous verrez qu'il y a un "Fusionner" entre les deux. Cliquez dessus. Si elles ne sont pas contiguës, utilisez "Intervertir" autant de fois que nécessaire.
 
-## 8\. Langues avec déclinaisons[¶](#8-Langues-avec-déclinaisons)
+## 8\. Langues avec déclinaisons(#8-Langues-avec-déclinaisons)
 
 Certaines langues ont des déclinaisons, c'est-à-dire que les noms propres et les noms communs s'écrivent différemment suivant la place qu'ils ont dans la phrase. C'est le cas du tchèque, une des langues fournies par GeneWeb.
 
-Ainsi les expressions en français :  
+Ainsi les expressions en français :
 
 <pre>… marié avec Vladana
 … cousins de Vladana
 </pre>
 
-se traduisent en tchèque par :  
+se traduisent en tchèque par :
 
 <pre>… si vzal Vladanu
 … bratranci Vladany
@@ -6065,17 +6060,17 @@ se traduisent en tchèque par :
 
 Le prénom tchèque "Vladana" a donc plusieurs formes : "Vladana" est le nominatif, "Vladanu" l'accusatif, "Vladany" le génitif.
 
-### 8.1\. Entrée des données[¶](#81-Entrée-des-données)
+### 8.1\. Entrée des données(#81-Entrée-des-données)
 
 Dans le lexique de la langue et dans les données, les cas sont indiqués par une lettre entourée de deux ":".
 
-Ainsi en tchèque, l'accusatif et le génitif sont représentés respectivement par :  
+Ainsi en tchèque, l'accusatif et le génitif sont représentés respectivement par :
 
 <pre>:a:
 :g:
 </pre>
 
-Dans un formulaire de mise à jour, pour entrer un prénom ou un patronyme avec ses déclinaisons, il faut donner le nominatif suivi du code et la forme de chaque cas. Par exemple, pour notre "Vladana" :  
+Dans un formulaire de mise à jour, pour entrer un prénom ou un patronyme avec ses déclinaisons, il faut donner le nominatif suivi du code et la forme de chaque cas. Par exemple, pour notre "Vladana" :
 
 <pre>Vladana:a:Vladanu:g:Vladany
 </pre>
@@ -6085,12 +6080,12 @@ Il existe deux raccourcis possibles :
 *   Une forme commençant par '+' indique qu'il faut partir du nominatif : ainsi "Adler:g:+a" veut dire que le génitif de "Adler" est "Adlera".
 *   Une forme commençant par '-' indique aussi qu'il faut partir du nominatif, mais y enlever la dernière lettre ('--' pour les deux dernières lettres, etc.).
 
-La forme avec '-' peut s'utiliser pour "Vladana" :  
+La forme avec '-' peut s'utiliser pour "Vladana" :
 
 <pre>Vladana:a:-u:g:-y
 </pre>
 
-### 8.2\. Affichage, documentation[¶](#82-Affichage-documentation)
+### 8.2\. Affichage, documentation(#82-Affichage-documentation)
 
 À l'affichage, seul le nominatif est habituellement visible. Les autres formes ne seront utilisées que si les expressions de la langue les demandent.
 
@@ -6100,7 +6095,7 @@ La forme complète (avec la description complète des formes) n'apparait que dan
 
 Il n'y a pas de documentation sur les différents cas utilisés car cela dépend de la langue. Le mieux, c'est de regarder dans le lexique. Celui-ci peut se consulter à partir de la page d'accueil en cliquant sur "lexique" en bas de page. Regardez les expressions correspondant à votre langue.
 
-## 9\. Requêtes diverses[¶](#9-Requêtes-diverses)
+## 9\. Requêtes diverses(#9-Requêtes-diverses)
 
 *   Si vous naviguez sur votre arbre avec le numéro d'index des individus (i), obtenez la clé de l'individu avec ajoutant à l'adresse la séquence suivante : ";opt=no_index" (puis validez)
 *   La requête ";opt=misc" permet quant à elle d'obtenir les différentes appellations par lesquelles l'individu sera accessible par la recherche de nom
@@ -6111,29 +6106,29 @@ Il n'y a pas de documentation sur les différents cas utilisés car cela dépend
 
 <a name="Fr_v5_v6"></a>
 
-# <a name="Fr_v5_v6">Changer de version « majeure » de GeneWeb</a>[¶](#Changer-de-version-« majeure »-de-GeneWeb)
+# <a name="Fr_v5_v6">Changer de version « majeure » de GeneWeb</a>(#Changer-de-version-« majeure »-de-GeneWeb)
 
 Dans le cas d’une mise à jour majeure, il est recommandé de sauvegarder sa base au format « fichier source GW » puis d’importer ce fichier avec votre nouvelle version.
 
 Pour savoir si cette manipulation est nécessaire, il est encouragé de lire le fichier [CHANGES](http://opensource.geneanet.org/projects/geneweb/repository/revisions/master/entry/CHANGES).
 
-### 1/ Sauvegarder la base au format Geneweb[¶](#1-Sauvegarder-la-base-au-format-Geneweb)
+### 1/ Sauvegarder la base au format Geneweb(#1-Sauvegarder-la-base-au-format-Geneweb)
 
 *   Avec votre **ancienne** version de GeneWeb, lancez l’outil gwsetup. Dans le menu principal, cliquez sur « Sauvegarder… un fichier source GeneWeb » et enregistrez ce fichier sur votre ordinateur. Fermez gwsetup.
 
-### 2/ Importer la base sauvegardée[¶](#2-Importer-la-base-sauvegardée)
+### 2/ Importer la base sauvegardée(#2-Importer-la-base-sauvegardée)
 
 *   Avec votre **nouvelle** version de GeneWeb, lancez l’outil gwsetup. Dans le menu principal, cliquez sur « Créer une généalogie… à partir d’un fichier source GeneWeb » ou « à partir d’un fichier source GeneWeb (gwc2) ». Le fichier source GeneWeb à fournir est le fichier GW que vous avez créé à la première étape.
 
-### 3/ Récupérer photos, fichier de configuration et autres données[¶](#3-Récupérer-photos-fichier-de-configuration-et-autres-données)
+### 3/ Récupérer photos, fichier de configuration et autres données(#3-Récupérer-photos-fichier-de-configuration-et-autres-données)
 
 *   Copiez les répertoires **\images** et **\cnt** de votre ancienne version et collez-les dans le répertoire **\bases\…** de la nouvelle version. Copiez y également le fichier de configuration de votre base **nom_de_ma_base.gwf** si vous en utilisez un.
 
-### 4/ Lancer les utilitaires (optionnel)[¶](#4-Lancer-les-utilitaires-optionnel)
+### 4/ Lancer les utilitaires (optionnel)(#4-Lancer-les-utilitaires-optionnel)
 
 *   Dans le menu principal de gwsetup de votre **nouvelle** version, si vous le souhaitez, lancez « l’initialisation des consanguinités » et la « mise à jour des liens fiche/chronique familiale (update_nldb) » pour votre base.
 
-### 5/ Plusieurs bases[¶](#5-Plusieurs-bases)
+### 5/ Plusieurs bases(#5-Plusieurs-bases)
 
 *   Répetez les étapes précédentes pour chaque base que vous souhaitez transférer.
 
@@ -6141,7 +6136,7 @@ Pour savoir si cette manipulation est nécessaire, il est encouragé de lire le 
 
 <a name="Fr_Windows"></a>
 
-# <a name="Fr_Windows">Installer GeneWeb sous Windows</a>[¶](#Installer-GeneWeb-sous-Windows)
+# <a name="Fr_Windows">Installer GeneWeb sous Windows</a>(#Installer-GeneWeb-sous-Windows)
 
 <div class="wiking flash warning">
 
@@ -6205,7 +6200,7 @@ Selon le Windows et l’antivirus que vous utilisez, un ou plusieurs messages d�
 
 <a name="Licence"></a>
 
-# <a name="Licence">Licence</a>[¶](#Licence)
+# <a name="Licence">Licence</a>(#Licence)
 
 <pre>
         GNU GENERAL PUBLIC LICENSE
@@ -6272,7 +6267,7 @@ modification follow.
   0\. This License applies to any program or other work which contains
 a notice placed by the copyright holder saying it may be distributed
 under the terms of this General Public License.  The "Program", below,
-refers to any such program or work, and a "work based on the Program" 
+refers to any such program or work, and a "work based on the Program"
 means either the Program or any derivative work under copyright law:
 that is to say, a work containing the Program or a portion of it,
 either verbatim or with modifications and/or translated into another
@@ -6554,12 +6549,12 @@ Public License instead of this License.
 
 <a name="Nl_Downloaden_old"></a>
 
-### <a name="Nl_Downloaden_old">Versie 5.02</a>[¶](#Versie-502)
+### <a name="Nl_Downloaden_old">Versie 5.02</a>(#Versie-502)
 
-Deze versie is beschikbaar sinds 6 januari 2011\. Er wordt enkel aan de bronnen verdeeld.  
+Deze versie is beschikbaar sinds 6 januari 2011\. Er wordt enkel aan de bronnen verdeeld.
 [GeneWeb - version 5.02](http://opensource.geneanet.org/attachments/download/36/geneweb-5.02.tgz)
 
-Download ook deze [patch-bestand](http://opensource.geneanet.org/attachments/download/37/patch-5.02-1) en bewerk het in een aparte venster, door te tikken:  
+Download ook deze [patch-bestand](http://opensource.geneanet.org/attachments/download/37/patch-5.02-1) en bewerk het in een aparte venster, door te tikken:
 
 <pre>patch -p 0 < patch-5.02-1
 </pre>
@@ -6572,31 +6567,31 @@ _Karakteristieken van de compilatie_ : Linux debian 2.6.32-5-686-bigmem #1 i686 
 
 <a name="Nl_GeneWeb"></a>
 
-# <a name="Nl_GeneWeb">GeneWeb</a>[¶](#GeneWeb)
+# <a name="Nl_GeneWeb">GeneWeb</a>(#GeneWeb)
 
 ![](http://opensource.geneanet.org/attachments/35/logo_main.png)
 
-GeneWeb is een genealogisch programma met een www-interface, dat kan gebruikt worden op computers met of zonder permanente verbinding met het Internet. Het berekenen van verwantschappen gebeurt zeer efficïent, mede dankzij de inspannigen van Didier Rémy, een andere onderzoeker bij INRIA. GeneWeb is beschikbaar voor UNIX en Windows 95/98/NT.  
-Daniel de Rauglaudre  
-Ingénieur de Recherche  
-INRIA - Domaine de Voluceau - Rocquencourt  
+GeneWeb is een genealogisch programma met een www-interface, dat kan gebruikt worden op computers met of zonder permanente verbinding met het Internet. Het berekenen van verwantschappen gebeurt zeer efficïent, mede dankzij de inspannigen van Didier Rémy, een andere onderzoeker bij INRIA. GeneWeb is beschikbaar voor UNIX en Windows 95/98/NT.
+Daniel de Rauglaudre
+Ingénieur de Recherche
+INRIA - Domaine de Voluceau - Rocquencourt
 78153 Le Chesnay Cedex - France
 
 Licentie.
 
 Dit zijn de sterke punten van GeneWeb:
 
-WWW-Interface  
-Dynamisch oproepen van paginas  
-Berekening van verwantschappen  
-Polyglot  
-Schrijfwijze-ongevoelig  
-Adellijke Titels  
-Wijzigen en beschermen van gegevens  
-Volledig individueel instelbaar  
-Gadgets: verjaardagen, laatste geboortes  
-Een voorbeeld: 70.000 personen  
-Inlezen van en uitvoeren naar GEDCOM bestanden  
+WWW-Interface
+Dynamisch oproepen van paginas
+Berekening van verwantschappen
+Polyglot
+Schrijfwijze-ongevoelig
+Adellijke Titels
+Wijzigen en beschermen van gegevens
+Volledig individueel instelbaar
+Gadgets: verjaardagen, laatste geboortes
+Een voorbeeld: 70.000 personen
+Inlezen van en uitvoeren naar GEDCOM bestanden
 Voor details over de implementatie van GeneWeb kan je terecht bij de technische bijlage.
 
 Als je GeneWeb reeds geïnstalleerd hebt op je computer of als je wilt weten hoe het programma werkt, lees dan deze gebruiksaanwijzing.
@@ -6609,8 +6604,8 @@ Als je al eens gesurfd hebt op het Web, zal je geen problemen hebben met GeneWeb
 
 Maar het gebruik van een Web-interface voor GeneWeb vereist niet dat je over een permanente Internet-verbinding beschikt. Je kan GeneWeb op twee manieren gebruiken.
 
-Als een klassiek programma zonder (permanente) Internet-verbnding. Je hebt enkel een browser nodig, maar tegenwoordig hebben zowat alle computers dat.  
-Als Web-server, als je computer een permanente Internet verbinding heeft. Je kan dan je genealogische gegevens wereldwijd beschikbaar maken, net zoals andere web-paginas. Je kan een link plaatsen op je webstek naar je GeneWeb server.  
+Als een klassiek programma zonder (permanente) Internet-verbnding. Je hebt enkel een browser nodig, maar tegenwoordig hebben zowat alle computers dat.
+Als Web-server, als je computer een permanente Internet verbinding heeft. Je kan dan je genealogische gegevens wereldwijd beschikbaar maken, net zoals andere web-paginas. Je kan een link plaatsen op je webstek naar je GeneWeb server.
 Dynamisch oproepen van paginas
 
 De web-paginas die GeneWeb je voorschotelt zijn geen klassieke HTML-bestanden. Bij het opvragen van een pagina zal de GeneWeb server de gevraagde pagina dynamisch en ogenblikkelijk genereren.
@@ -6619,7 +6614,7 @@ Bijgevolg gebruikt GeneWeb niet veel ruimte op de harde schijf. De gegevens word
 
 Hieronder vindt u een link naar de persoonlijke pagina van Juan Carlos, koning van Spanje. De gevraagde paginas worden in dit voorbeeld NIET door de GeneWeb server dynamisch gegenereerd.
 
-Juan Carlos  
+Juan Carlos
 De leeftijd van personen wordt door de GeneWeb server dynamisch uitgerekend. (In dit voorbeeld is dit niet zo, omdat dit gewoon een opgeslagen versie is van een vroeger gegenereerde pagina.)
 
 Als je de pagina van een persoon raadpleegt op zijn verjaardag, krijg je van GeneWeb een leuk berichtje.
@@ -6632,12 +6627,12 @@ Een verwantschap tussen twee personen heeft te maken met het al dan niet bestaan
 
 Je kan van elke mogelijke verwantschap een gedetailleerde tak oproepen . Hier bijvoorbeeld wordt een verband getoond tussen Juan Carlos en prins Charles.
 
-Verwantschap.  
+Verwantschap.
 Verwantschappen kunnen ook aangeduid worden met een getal. Broers en zussen zijn voor 25% aan elkaar verwant. Tussen neven en nichten is er slechts een verband van 6%. De berekeningen hiervoor zijn zeer complex en moeilijk . GeneWeb doet deze berekeningen voor u.
 
 Het is begrijpelijk dat sommige bekende personen een erg grote verwantschap hebben. Zo heeft Charles II, de laatste Habsburg koning van Spanje een verwantschap van meer dan 25%, hoewel zijn ouders niet broer en zus zijn. Dit hoge percentage komt doordat er zoveel verbanden zijn in zijn voorouders. Let op de lijn Verwantschap in de volgende webpagina:
 
-Charles II  
+Charles II
 Er is ons geen enkel ander genealogisch programma bekend dat dergelijke berekeningen uitvoert. Het vereist werken met grote hoeveelheden gegevens en erg efficïente algoritmes.
 
 Zo is bijvoorbeeld Juan Carlos op meer dan 600 miljoen manieren een afstammeling van Karel de Grote, met meer dan 3900 personen in de takken die de verbanden vormen. GeneWeb kan dit berekenen op enkele seconden. Merk op dat de verwantschap tussen Karel de Grote en Juan Carlos desondanks vrij klein is. Er zijn immers soms 51 generaties tussen hen beide, met een totaal aantal mogelijke takken van 2 miljoen miljard.
@@ -6648,7 +6643,7 @@ GeneWeb spreekt meerdere talen. Paginas kunnen worden getoond in het nederlands,
 
 Hieronder vindt u bijvoorbeeld de pagina van Juan Carlos in het engels:
 
-Juan Carlos in het engels.  
+Juan Carlos in het engels.
 Liefhebbers kunnen zelf een nieuwe taal toevoegen. Daarvoor moet u de ontvangstpagina aanpassen (dat is niet zo veel werk) en het lexicon aanpassen (dat is wel veel werk).
 
 Bovendien kan je van een bestaande taal de vertaling van termen veranderen, mocht de voorgestelde vertaling u niet bevallen.
@@ -6659,16 +6654,16 @@ Om iemands persoonlijke pagina te bezoeken kan je zijn voornaam en familienaam i
 
 Soms is het toegelaten een naam in een andere taal in te vullen om iemand te zoeken, bijvoorbeeld:
 
-Juan Carlos de Borbón  
-Jean Charles de Bourbon  
-John Charles of Burbon  
+Juan Carlos de Borbón
+Jean Charles de Bourbon
+John Charles of Burbon
 Opmerking: Dit werkt niet altijd. Soms is het onmogelijk één persoon te vinden, of verschilt uw schrijfwijze te veel van de oorspronkelijke.
 
 Je kan een getrouwde vrouw opzoeken met als familienaam haar meisjesnaam of met de familienaam van haar echtgenoot.
 
 Als een persoon adellijke titels heeft, kan je de plaats van die titel gebruiken in een opzoeking. Je kan ook de plaats van een van de titels van zijn ouders gebruiken bij een opzoeking. Zo kan Juan Carlos, konig van Spanje, opgezocht worden als:
 
-Juan Carlos d'Espagne  
+Juan Carlos d'Espagne
 Adellijke titels
 
 Het is mogelijk een of meerdere adellijke titels toe te kennen aan een persoon, met daarbij telkens een begin- en einddatum. Je kan die persoon daarna opzoeken aan de hand van zijn titel(s).
@@ -6683,7 +6678,7 @@ De personen die het wachtwoord kunnen dan wijzigingen aanbrengen aan de databank
 
 Hieronder vindt u een voorbeeld van een wijzings-pagina van een individu in de databank. Normaalgezien kan je velden invullen, wijzigen ... Hier levert dat niks op (het is slechts een opgeslagen versie van een "echte " GeneWeb pagina).
 
-De gegevens van een persoon wijzigen.  
+De gegevens van een persoon wijzigen.
 Anderzijds wenst u misschien dat informatie (datums...) van nog levende personen niet aan iedereen getoond worden. Een ander wachtwoord laat toe deze "gevoelige" gegevens te beschermen.
 
 U geeft dit tweede wachtwoord dus enkel aan personen waarvan u weet dat ze de gegevens van levende personen niet zullen misbruiken. Deze personen zullen desondanks niet in staat zijn wijzigingen aan te brengen in de databank.
@@ -6704,7 +6699,7 @@ Een voorbeeld: 70.000 personen
 
 Op het Internet kan u GeneWeb aan het werk zien. Deze gegevensbank bevat 70.000 personen. 35.000 van deze personen zijn van koninklijke of adellijke bloede. U vindt er ook links naar andere GeneWeb servers.
 
-[http://pauillac.inria.fr/~ddr/gene.en.html](http://pauillac.inria.fr/~ddr/gene.en.html)  
+[http://pauillac.inria.fr/~ddr/gene.en.html](http://pauillac.inria.fr/~ddr/gene.en.html)
 Er is geen enkele beperking qua grootte van de databank. De enige beperking komt voort uit de beperkte mogelijheden van iedere computer: een grote databank is gewoon iets trager.
 
 Een enkel programma kan meerdere databanken tonen. Voor elke databank is geen aparte GeneWeb server nodig. Het is niet nodig GeneWeb opnieuw op te starten nadat u een databank hebt toegevoegd aan uw systeem.
@@ -6729,9 +6724,9 @@ GeneWeb draait onder <acronym title="incl. Linux">UNIX</acronym> en onder Window
 
 De UNIX versie heeft een aantal extra mogelijkheden die de Windows versie niet heeft:
 
-De rekentijd voor een vraag aan de "daemon" kan beperkt worden.  
-De "daemon" ondersteunt "threading": meerdere aanvragen kunnen gelijktijdijdig worden benatwoord. Je kan een maximum vastleggen voor het aantal "threads". Dit vermijdt dat de server te veel vragen tegelijkertijd beantwoordt.  
-Er is een mechanisme om toegangsconflciten te vermijden wanneer twee personen tegelijkertijd gegevens in een en dezelfde databank wijzigen.  
+De rekentijd voor een vraag aan de "daemon" kan beperkt worden.
+De "daemon" ondersteunt "threading": meerdere aanvragen kunnen gelijktijdijdig worden benatwoord. Je kan een maximum vastleggen voor het aantal "threads". Dit vermijdt dat de server te veel vragen tegelijkertijd beantwoordt.
+Er is een mechanisme om toegangsconflciten te vermijden wanneer twee personen tegelijkertijd gegevens in een en dezelfde databank wijzigen.
 De toegang aan zoekrobots wordt ontzegd. Immers, het aantal te volgen links is gigantisch, schier oneindig.
 
 Het volledige programma (met hulpprogrammas) bevat momenteel zo'n 20000 lijnen code (alles Objective Caml). Het databank formaat is specifiek voor GeneWeb ontworpen.
@@ -6740,34 +6735,34 @@ Het algoritme voor het berekenen van verwantschappen is geschreven door Didier R
 
 Het wijzigen van gegevens kan gebeuren door te werken met een browser, maar je kan ook een ascii bestand wijzigen. Er zijn programmas voorzien om een GeneWeb databank op te slaan in een ascii bestand, dat vrij goed leesbaar en duidelijk is. Je kan in dit bestand wijzigingen aanpassen. Achteraf kan het bestand dan terug worden geconverteerd naar het GeneWeb formaat.
 
-Deze procedure kan ook worden gebruikt bij het opslaan van oude gegevens, verschillende versies (veschillende datums). Op die manier kan je zien wanneer welke wijzigingen zijn aangebracht.  
-Het wijzigen van een ascii file lijkt misschien ongebruiksvriendelijk, maar het kan nuttig zijn als je zeer veel gelijkaardige gegevens moet invoeren in de databank.  
-Je kan deze methode ook gebruiken om een databank op te splitsen in twee verschillende databanken, of om twee databanken samen te voegen.  
+Deze procedure kan ook worden gebruikt bij het opslaan van oude gegevens, verschillende versies (veschillende datums). Op die manier kan je zien wanneer welke wijzigingen zijn aangebracht.
+Het wijzigen van een ascii file lijkt misschien ongebruiksvriendelijk, maar het kan nuttig zijn als je zeer veel gelijkaardige gegevens moet invoeren in de databank.
+Je kan deze methode ook gebruiken om een databank op te splitsen in twee verschillende databanken, of om twee databanken samen te voegen.
 Een dergelijke procedure moet je ook volgen bij het verschijnen van een nieuwe versie van GeneWeb, tenminste als de interne voorstelling van gegevens is gewijzigd. Hierdoor worden je gegevens uit een oude versie van GeneWeb onmiddellijk bruikbaar in een nieuwere versie.
 
 * * *
 
 <a name="Nl_home"></a>
 
-# <a name="Nl_home">Hoofdpagina</a>[¶](#Hoofdpagina)
+# <a name="Nl_home">Hoofdpagina</a>(#Hoofdpagina)
 
-## ![](http://opensource.geneanet.org/attachments/25/img_documentation.png)Documentatie[¶](#Documentatie)
+## ![](http://opensource.geneanet.org/attachments/25/img_documentation.png)Documentatie(#Documentatie)
 
 *   [Presentatie](#Presentatie)
 
-## ![](http://opensource.geneanet.org/attachments/26/img_download.png)Downloaden[¶](#Downloaden)
+## ![](http://opensource.geneanet.org/attachments/26/img_download.png)Downloaden(#Downloaden)
 
-### Versie 6.07[¶](#Versie-607)
+### Versie 6.07(#Versie-607)
 
 [![](http://opensource.geneanet.org/attachments/137/btn_caml.png)](http://opensource.geneanet.org/attachments/download/240/gw-6.07-src.tgz)[![](http://opensource.geneanet.org/attachments/31/btn_lin.png)](http://opensource.geneanet.org/attachments/download/238/gw-6.07-linux.tgz)[![](http://opensource.geneanet.org/attachments/32/btn_mac.png)](http://opensource.geneanet.org/attachments/download/239/gw-6.07-OSXLion.tgz)[![](http://opensource.geneanet.org/attachments/33/btn_win.png)](http://opensource.geneanet.org/attachments/download/241/gw-6.07-win.exe)
 
 De broncode van GeneWeb vindt u [hier](http://opensource.geneanet.org/projects/geneweb/repository)
 
-### Andere bestanden[¶](#Andere-bestanden)
+### Andere bestanden(#Andere-bestanden)
 
 Alle beschikbare bestanden die gedownload kunnen worden vindt u [hier](http://opensource.geneanet.org/projects/geneweb/files)
 
-## ![](http://opensource.geneanet.org/attachments/21/img_support.png)Support[¶](#Support)
+## ![](http://opensource.geneanet.org/attachments/21/img_support.png)Support(#Support)
 
 ![](http://opensource.geneanet.org/attachments/29/fb.gif)Aarzel niet ons te volgen op [Facebook](http://www.facebook.com/geneweb)
 
@@ -6775,26 +6770,26 @@ Alle beschikbare bestanden die gedownload kunnen worden vindt u [hier](http://op
 
 <a name="StyleSheet">
 
-#resize_picture img{  
-width:300px;  
+#resize_picture img{
+width:300px;
 }
 
-#red_warning{  
-color: #ff0000;  
-font-weight: bold;  
+#red_warning{
+color: #ff0000;
+font-weight: bold;
 }
 
-#size_18{  
-font-size: 18px;  
+#size_18{
+font-size: 18px;
 }
 
 * * *
 
 </a><a name="Wiki"></a>
 
-# <a name="Wiki">Support</a>[¶](#Support)
+# <a name="Wiki">Support</a>(#Support)
 
 ![](http://opensource.geneanet.org/attachments/35/logo_main.png)
 
-<div id="size_18">  
+<div id="size_18">
 ![](http://opensource.geneanet.org/attachments/23/france.png)[Version française](#Version française) ![](http://opensource.geneanet.org/attachments/22/english.png)[English version](#English version) ![](http://opensource.geneanet.org/attachments/24/netherlands.png)[Nederlandstalige versie](#Nederlandstalige versie)</div>
