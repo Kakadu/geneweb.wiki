@@ -84,16 +84,11 @@ Daniel de Rauglaudre - Inria, Didier Rémy (Relationship computing), Ludovic Led
 
 ## Translation
 
-| - | Daniel de Rauglaudre, Geneanet |
+|           |                                  |
+|-----------|----------------------------------|
+|           | Daniel de Rauglaudre, Geneanet   |
 | Afrikaans | Louis Kruger, Helge-Mari Loubser |
-
-</tr>
-
-<tr>
-
-<td>Brazilian</td>
-
-<td>Paulo Francisco Sedrez</td>
+|Brazilian | Paulo Francisco Sedrez |
 
 </tr>
 
@@ -413,7 +408,7 @@ Daniel de Rauglaudre - Inria, Didier Rémy (Relationship computing), Ludovic Led
 
 <a name="En_css"></a>
 
-# <a name="En_css">CSS Page Layout</a>(#CSS-Page-Layout)
+# <a name="En_css">CSS Page Layout</a>
 
 The GeneWeb page layout is designed using CSS. The default style sheet is **gw/css/default.css**. Edit the 'ma_base.gwf' file to use your own style sheet:
 
@@ -668,13 +663,9 @@ The 'text-align' property is inherited from the parent section.
 }
 </pre>
 
-**[Back](#Back)**
-
 * * *
 
 <a name="En_Geneweb">
-
-![](http://opensource.geneanet.org/attachments/35/logo_main.png)
 
 GeneWeb is a genealogy software with a web interface created by Daniel de Rauglaudre. It can be installed locally on a stand-alone machine and on any web server. It comes with an efficient relationship and consanguinity calculator developed in collaboration with Didier Rémy, Research Director at INRIA.
 
@@ -682,7 +673,7 @@ GeneWeb is a free software distributed with a GNU General Public License and sup
 
 </a>
 
-<a name="En_Geneweb">See the list of contributors</a> [here](#here).
+<a name="En_Geneweb">See the list of contributors</a> [here].
 
 Overview:
 
@@ -698,7 +689,7 @@ Overview:
 *   [GEDCOM Import/Export](#GEDCOM Import/Export)
 *   [Sample Family Tree](#Sample Family Tree)
 
-## Web Interface(#Web-Interface)
+## Web Interface
 
 GeneWeb can be used on any web-browser including Firefox, Chrome, and Internet Explorer.
 
