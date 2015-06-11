@@ -62,9 +62,9 @@
 
 <a name="En_contribute"></a>
 
-# <a name="En_contribute">Contribute to GeneWeb</a>(#Contribute-to-GeneWeb)
+# <a name="En_contribute">Contribute to GeneWeb</a>
 
-GeneWeb is available with thanks to its [contributors](#contributors).
+GeneWeb is available with thanks to its [contributors].
 
 You can contribute to the development of GeneWeb by:
 
@@ -76,31 +76,16 @@ You can contribute to the development of GeneWeb by:
 
 <a name="En_credits"></a>
 
-# <a name="En_credits">Credits</a>(#Credits)
+# <a name="En_credits">Credits</a>
 
-## Development(#Development)
+## Development
 
 Daniel de Rauglaudre - Inria, Didier Rémy (Relationship computing), Ludovic Ledieu, Louis Granboulan (Relationship), Dominique Deram, Geneanet
 
-## Translation(#Translation)
+## Translation
 
-<table>
-
-<tbody>
-
-<tr>
-
-<td>?</td>
-
-<td>Daniel de Rauglaudre, GeneaNet</td>
-
-</tr>
-
-<tr>
-
-<td>Afrikaans</td>
-
-<td>Louis Kruger, Helge-Mari Loubser</td>
+| - | Daniel de Rauglaudre, Geneanet |
+| Afrikaans | Louis Kruger, Helge-Mari Loubser |
 
 </tr>
 
