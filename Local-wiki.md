@@ -1,6 +1,5 @@
 **Index par titre**
 
-*   [CHANGES](#CHANGES)
 *   [En contribute](#En_contribute)
 *   [En credits](#En_credits)
 *   [En css](#En_css)
@@ -58,38 +57,6 @@
 *   [Nl home](#Nl_home)
 *   [StyleSheet](#StyleSheet)
 *   [Wiki](#Wiki)
-
-* * *
-
-<a name="CHANGES"></a>
-
-# <a name="CHANGES">CHANGES</a>[¶](#CHANGES)
-
-## GeneWeb 6.00[¶](#GeneWeb-600)
-
-**Gwd, Gwsetup**:
-
-*   Add corrections for windows compilation
-*   Add css style sheet
-*   Add notify_key (base old_key_of_person new_key_of_person) like notify_change.
-*   Same access rights on person as in GeneaNet
-*   Add a sosa picture in the results of the search request and on the individual sheet
-*   Add week day
-*   Add first_name_key_strip/surname_key_strip in perso.ml
-*   Change the display in pyramid age
-*   Add is_first for alias in perso
-*   Replace all alt by title
-*   Add favicon and other pictures
-*   Correct the access right in the display of a family
-*   Add toolbar
-*   Change .bat for windows
-
-**Doc**:
-
-*   Change html pages in setup, documents, ...
-*   Delete the note in the LICENSE
-*   Corrected the usage for all second version of program (gwc2, ...)
-*   Add a small explanation for css_prop in a.gwf
 
 * * *
 
