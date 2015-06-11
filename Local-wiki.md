@@ -1,7 +1,6 @@
 **Index par titre**
 
 *   [CHANGES](#CHANGES)
-*   [Choix du logo](#Choix_du_logo)
 *   [En contribute](#En_contribute)
 *   [En credits](#En_credits)
 *   [En css](#En_css)
@@ -91,39 +90,6 @@
 *   Delete the note in the LICENSE
 *   Corrected the usage for all second version of program (gwc2, ...)
 *   Add a small explanation for css_prop in a.gwf
-
-* * *
-
-<a name="Choix_du_logo"></a>
-
-# <a name="Choix_du_logo">Choix du logo</a>[¶](#Choix-du-logo)
-
-Nous vous invitons a voter pour un "refresh" du logo de GeneWeb.
-
-![](/attachments/download/13)
-
-Pour voter, cliquez sur le lien de votre logo préféré.  
-**Attention**, vous pouvez votez une fois pour chacun des logos, merci de ne voter que pour votre préféré.
-
-<span class="wikiext-vote">[Logo 1](#) <span id="wikiext-vote-9047709">43</span></span>
-
-<span class="wikiext-vote">[Logo 2](#) <span id="wikiext-vote-2630106">19</span></span>
-
-<span class="wikiext-vote">[Logo 3](#) <span id="wikiext-vote-2565969">22</span></span>
-
-<span class="wikiext-vote">[Logo 4](#) <span id="wikiext-vote-2588767">30</span></span>
-
-<span class="wikiext-vote">[Logo 5](#) <span id="wikiext-vote-1043578">72</span></span>
-
-<span class="wikiext-vote">[Logo 6](#) <span id="wikiext-vote-2482526">25</span></span>
-
-<span class="wikiext-vote">[Logo 7](#) <span id="wikiext-vote-55209">18</span></span>
-
-<span class="wikiext-vote">[Logo 8](#) <span id="wikiext-vote-3827961">40</span></span>
-
-<span class="wikiext-vote">[Logo 9](#) <span id="wikiext-vote-6754964">24</span></span>
-
-Merci de votre participation.
 
 * * *
 
