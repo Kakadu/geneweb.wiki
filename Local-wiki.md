@@ -56,7 +56,7 @@
 *   [Nl GeneWeb](#Nl_GeneWeb)
 *   [Nl home](#Nl_home)
 *   [StyleSheet](#StyleSheet)
-*   [Wiki](#Wiki)
+
 
 * * *
 
@@ -6759,13 +6759,3 @@ font-weight: bold;
 font-size: 18px;
 }
 
-* * *
-
-</a><a name="Wiki"></a>
-
-# <a name="Wiki">Support</a>(#Support)
-
-![](http://opensource.geneanet.org/attachments/35/logo_main.png)
-
-<div id="size_18">
-![](http://opensource.geneanet.org/attachments/23/france.png)[Version française](#Version française) ![](http://opensource.geneanet.org/attachments/22/english.png)[English version](#English version) ![](http://opensource.geneanet.org/attachments/24/netherlands.png)[Nederlandstalige versie](#Nederlandstalige versie)</div>
