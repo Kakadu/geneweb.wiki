@@ -1,4 +1,4 @@
-2 . Adding persons to Gimaldi with years of birth.
+2 . Adding persons to Gimaldi with years of birth. (issue #330)
 
     #!/usr/bin/env bash
     
