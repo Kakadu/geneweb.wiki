@@ -1,4 +1,4 @@
-Adding persons to Gimaldi with years of birth.
+1. Adding persons to Gimaldi with years of birth.
 
     #!/usr/bin/env bash
     
@@ -32,7 +32,7 @@ Adding persons to Gimaldi with years of birth.
 
 ----
 
-Adding data for #330 in bash
+2. Adding data for #330 in bash (1st, simplified version)
 
     #!/usr/bin/env bash
     
