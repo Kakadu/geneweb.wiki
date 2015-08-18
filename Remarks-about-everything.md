@@ -1,4 +1,4 @@
-3.
+### 3 Adding test facts.
 
     #!/usr/bin/env sh
     
@@ -20,7 +20,7 @@
     
     send
 
-2 . Adding persons to Gimaldi with years of birth. (issue #330)
+### 2 Adding persons to Gimaldi with years of birth. (issue #330)
 
     #!/usr/bin/env bash
     
@@ -54,7 +54,7 @@
 
 ----
 
-1 . Adding data for #330 in bash (1st, simplified version)
+### 1 Adding data for #330 in bash (1st, simplified version)
 
     #!/usr/bin/env bash
     
